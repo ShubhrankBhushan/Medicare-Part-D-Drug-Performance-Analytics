@@ -1,0 +1,5 @@
+// Create each measure separately in Power BI.
+Total Gross Spending = SUM(drug_year_fact[spending_usd])
+Total Claims = SUM(drug_year_fact[claims])
+Reported Drugs = DISTINCTCOUNT(drug_year_fact[drug_id])
+Gross Spending per Claim = DIVIDE([Total Gross Spending], [Total Claims])

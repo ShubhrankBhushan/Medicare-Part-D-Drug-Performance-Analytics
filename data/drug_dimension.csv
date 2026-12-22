@@ -1,0 +1,3626 @@
+drug_id,brand_name,generic_name
+1,1st Tier Unifine Pentips,"Pen Needle, Diabetic"
+2,1st Tier Unifine Pentips Plus,"Pen Needle, Diabetic"
+3,Abacavir,Abacavir Sulfate
+4,Abacavir-Lamivudine,Abacavir Sulfate/Lamivudine
+5,Abilify,Aripiprazole
+6,Abilify Asimtufii,Aripiprazole
+7,Abilify Maintena,Aripiprazole
+8,Abilify Mycite,Aripiprazole
+9,Abiraterone Acetate,Abiraterone Acetate
+10,Abraxane,Paclitaxel Protein-Bound
+11,Abrysvo,"Rsv Vacc, Pref A And Pref B/PF"
+12,Absorica,Isotretinoin
+13,Absorica Ld,"Isotretinoin, Micronized"
+14,Acamprosate Calcium,Acamprosate Calcium
+15,Acanya,Clindamycin Phos/Benzoyl Perox
+16,Acarbose,Acarbose
+17,Accutane,Isotretinoin
+18,Acebutolol HCl,Acebutolol HCl
+19,Acetamin-Caff-Dihydrocodeine,Acetaminophen/Caff/Dihydrocod
+20,Acetaminophen,Acetaminophen
+21,Acetaminophen-Codeine,Acetaminophen With Codeine
+22,Acetazolamide,Acetazolamide
+23,Acetazolamide ER,Acetazolamide
+24,Acetic Acid*,Acetic Acid
+25,Acetylcysteine*,Acetylcysteine
+26,Aciphex,Rabeprazole Sodium
+27,Acitretin,Acitretin
+28,Actemra Actpen,Tocilizumab
+29,Actemra*,Tocilizumab
+30,Acthar,Corticotropin
+31,Acthar Selfject,Corticotropin
+32,Acthib,Haemoph B Poly Conj-Tet Tox/PF
+33,Actimmune,"Interferon Gamma-1b,Recomb."
+34,Activella,Estradiol/Norethindrone Acet
+35,Actonel,Risedronate Sodium
+36,Actoplus Met,Pioglitazone HCl/Metformin HCl
+37,Actos,Pioglitazone HCl
+38,Acular,Ketorolac Tromethamine
+39,Acular Ls,Ketorolac Tromethamine
+40,Acuvail,Ketorolac Tromethamine/PF
+41,Acyclovir Sodium,Acyclovir Sodium
+42,Acyclovir*,Acyclovir
+43,Aczone,Dapsone
+44,Adacel Tdap,"Diph,Pertuss(Acell),Tet Vac/PF"
+45,Adakveo,Crizanlizumab-Tmca
+46,Adalimumab-Aacf(Cf) Pen (2 Pk),Adalimumab-Aacf
+47,Adalimumab-Aaty(Cf) Autoinj(2),Adalimumab-Aaty
+48,Adalimumab-Adaz(Cf),Adalimumab-Adaz
+49,Adalimumab-Adaz(Cf) Pen,Adalimumab-Adaz
+50,Adalimumab-Adbm(Cf),Adalimumab-Adbm
+51,Adalimumab-Adbm(Cf) Pen,Adalimumab-Adbm
+52,Adalimumab-Adbm(Cf)pen,Adalimumab-Adbm
+53,Adalimumab-Fkjp(Cf),Adalimumab-Fkjp
+54,Adalimumab-Fkjp(Cf) Pen,Adalimumab-Fkjp
+55,Adalimumab-Ryvk(Cf) Autoinject,Adalimumab-Ryvk
+56,Adapalene,Adapalene
+57,Adapalene-Benzoyl Peroxide,Adapalene/Benzoyl Peroxide
+58,Adbry,Tralokinumab-Ldrm
+59,Adbry Autoinjector,Tralokinumab-Ldrm
+60,Adcetris,Brentuximab Vedotin
+61,Adcirca,Tadalafil
+62,Adderall,Dextroamphetamine/Amphetamine
+63,Adderall XR,Dextroamphetamine/Amphetamine
+64,Adefovir Dipivoxil,Adefovir Dipivoxil
+65,Adempas,Riociguat
+66,Adlarity,Donepezil HCl
+67,Admelog,Insulin Lispro
+68,Admelog Solostar,Insulin Lispro
+69,Adrenalin,Epinephrine
+70,Adstiladrin,Nadofaragene Firadenovec-Vncg
+71,Adthyza,"Thyroid,Pork"
+72,Advair Diskus,Fluticasone Propion/Salmeterol
+73,Advair HFA,Fluticasone Propion/Salmeterol
+74,Advocate Pen Needle,"Pen Needle, Diabetic"
+75,Advocate Pen Needles,"Pen Needle, Diabetic"
+76,Advocate Syringes,"Syring-Needl,Disp,Insul,0.3 Ml"
+77,Advocate Syringes,"Syringe And Needle,Insulin,1ml"
+78,Advocate Syringes,"Syringe-Needle,Insulin,0.5 Ml"
+79,Adzenys XR-ODT,Amphetamine
+80,Adzynma,"Adamts13, Recombinant-Krhn"
+81,Aemcolo,Rifamycin Sodium
+82,Afinitor,Everolimus
+83,Afinitor Disperz,Everolimus
+84,Afrezza,"Insulin Regular, Human"
+85,Agamree,Vamorolone
+86,Agrylin,Anagrelide HCl
+87,Aimovig Autoinjector,Erenumab-Aooe
+88,Airduo Digihaler,Fluticasone Propion/Salmeterol
+89,Airduo Respiclick,Fluticasone Propion/Salmeterol
+90,Airsupra,Albuterol Sulfate/Budesonide
+91,Ajovy Autoinjector,Fremanezumab-Vfrm
+92,Ajovy Syringe,Fremanezumab-Vfrm
+93,Ak-Poly-Bac,Bacitracin/Polymyxin B Sulfate
+94,Akeega,Niraparib/Abiraterone
+95,Aklief,Trifarotene
+96,Akten,Lidocaine HCl/PF
+97,Akynzeo,Fosnetupitant/Palonosetron
+98,Akynzeo,Netupitant/Palonosetron HCl
+99,Ala-Cort,Hydrocortisone
+100,Ala-Scalp,Hydrocortisone
+101,Albendazole,Albendazole
+102,Albuked-25,Albumin Human
+103,Albumin (Human),Albumin Human
+104,Alburx,Albumin Human
+105,Albutein,Albumin Human
+106,Albuterol Sulfate HFA,Albuterol Sulfate
+107,Albuterol Sulfate*,Albuterol Sulfate
+108,Alclometasone Dipropionate,Alclometasone Dipropionate
+109,Alcohol Pads,Alcohol Antiseptic Pads
+110,Alcohol Prep Pads,Alcohol Antiseptic Pads
+111,Alcohol Swab,Alcohol Antiseptic Pads
+112,Alcohol Swabs,Alcohol Antiseptic Pads
+113,Alcohol Wipes,Alcohol Antiseptic Pads
+114,Aldactazide,Spironolact/Hydrochlorothiazid
+115,Aldactone,Spironolactone
+116,Aldurazyme,Laronidase
+117,Alecensa,Alectinib HCl
+118,Alendronate Sodium,Alendronate Sodium
+119,Alfuzosin HCl ER,Alfuzosin HCl
+120,Alimta,Pemetrexed Disodium
+121,Aliskiren,Aliskiren Hemifumarate
+122,Allopurinol,Allopurinol
+123,Almotriptan Malate,Almotriptan Malate
+124,Alogliptin,Alogliptin Benzoate
+125,Alogliptin-Metformin,Alogliptin Benz/Metformin HCl
+126,Alogliptin-Pioglitazone,Alogliptin Benz/Pioglitazone
+127,Alomide,Lodoxamide Tromethamine
+128,Alosetron HCl,Alosetron HCl
+129,Alphagan P,Brimonidine Tartrate
+130,Alprazolam,Alprazolam
+131,Alprazolam ER,Alprazolam
+132,Alprazolam Intensol,Alprazolam
+133,Alprazolam ODT,Alprazolam
+134,Alprazolam XR,Alprazolam
+135,Alrex,Loteprednol Etabonate
+136,Altabax,Retapamulin
+137,Altace,Ramipril
+138,Altavera,Levonorgestrel/Ethin.Estradiol
+139,Altoprev,Lovastatin
+140,Altreno,Tretinoin
+141,Alunbrig,Brigatinib
+142,Alvaiz,Eltrombopag Choline
+143,Alvesco,Ciclesonide
+144,Alyacen,Norethindrone-Ethin. Estradiol
+145,Alyglo,"Immune Globulin,Gamma(IgG)stwk"
+146,Alymsys,Bevacizumab-Maly
+147,Alyq,Tadalafil
+148,Amantadine,Amantadine HCl
+149,Ambien,Zolpidem Tartrate
+150,Ambien Cr,Zolpidem Tartrate
+151,Ambisome,Amphotericin B Liposome
+152,Ambrisentan,Ambrisentan
+153,Amcinonide,Amcinonide
+154,Amethyst,Levonorgestrel/Ethin.Estradiol
+155,Amikacin Sulfate,Amikacin Sulfate
+156,Amiloride HCl,Amiloride HCl
+157,Amiloride-Hydrochlorothiazide,Amiloride/Hydrochlorothiazide
+158,Aminocaproic Acid*,Aminocaproic Acid
+159,Amiodarone HCl*,Amiodarone HCl
+160,Amitiza,Lubiprostone
+161,Amitriptyline HCl,Amitriptyline HCl
+162,Amjevita(Cf),Adalimumab-Atto
+163,Amjevita(Cf) Autoinjector,Adalimumab-Atto
+164,Amlodipine Besylate,Amlodipine Besylate
+165,Amlodipine Besylate-Benazepril,Amlodipine Besylate/Benazepril
+166,Amlodipine-Atorvastatin,Amlodipine/Atorvastatin
+167,Amlodipine-Olmesartan,Amlodipine Bes/Olmesartan Med
+168,Amlodipine-Valsartan,Amlodipine Besylate/Valsartan
+169,Amlodipine-Valsartan-HCTZ,Amlodipine/Valsartan/HCThiazid
+170,Ammonium Lactate,Ammonium Lactate
+171,Amnesteem,Isotretinoin
+172,Amondys-45,Casimersen
+173,Amoxapine,Amoxapine
+174,Amoxicillin,Amoxicillin
+175,Amoxicillin-Clavulanate Pot ER,Amoxicillin/Potassium Clav
+176,Amoxicillin-Clavulanate Potass,Amoxicillin/Potassium Clav
+177,Amphetamine Sulfate,Amphetamine Sulfate
+178,Amphotericin B,Amphotericin B
+179,Amphotericin B Liposome,Amphotericin B Liposome
+180,Ampicillin Sodium*,Ampicillin Sodium
+181,Ampicillin Trihydrate,Ampicillin Trihydrate
+182,Ampicillin-Sulbactam*,Ampicillin Sod/Sulbactam Sod
+183,Ampyra,Dalfampridine
+184,Amrix,Cyclobenzaprine HCl
+185,Amvuttra,Vutrisiran Sodium
+186,Amzeeq,Minocycline HCl
+187,Anafranil,Clomipramine HCl
+188,Anagrelide HCl,Anagrelide HCl
+189,Analpram HC*,Hydrocortisone/Pramoxine
+190,Anastrozole,Anastrozole
+191,Androderm,Testosterone
+192,Androgel,Testosterone
+193,Angeliq,Drospirenone/Estradiol
+194,Anktiva,Nogapendekin Alfa Inbakic-PMln
+195,Annovera,Segesterone Ac/Ethin Estradiol
+196,Anoro Ellipta,Umeclidinium Brm/Vilanterol Tr
+197,Anusol-HC,Hydrocortisone
+198,Apexicon E,Diflorasone Diacet/Emollient
+199,Apidra,Insulin Glulisine
+200,Apidra Solostar,Insulin Glulisine
+201,Aplenzin,Bupropion HBr
+202,Apokyn,Apomorphine HCl
+203,Apomorphine HCl,Apomorphine HCl
+204,Apraclonidine HCl,Apraclonidine HCl
+205,Aprepitant,Aprepitant
+206,Apretude,Cabotegravir
+207,Apri,Desogestrel-Ethinyl Estradiol
+208,Apriso,Mesalamine
+209,Aptensio XR,Methylphenidate HCl
+210,Aptiom,Eslicarbazepine Acetate
+211,Aptivus,Tipranavir
+212,Aralast NP,Alpha-1-Proteinase Inhibitor
+213,Aranelle,Norethindrone-Ethin. Estradiol
+214,Aranesp,Darbepoetin Alfa In Polysorbat
+215,Arava,Leflunomide
+216,Arazlo,Tazarotene
+217,Arcalyst,Rilonacept
+218,Arestin,Minocycline HCl Microspheres
+219,Arexvy,Rsvpref3 Antigen/As01e/PF
+220,Arformoterol Tartrate,Arformoterol Tartrate
+221,Aricept,Donepezil HCl
+222,Arikayce,Amikacin Liposomal/Neb.Accessr
+223,Arimidex,Anastrozole
+224,Aripiprazole,Aripiprazole
+225,Aripiprazole ODT,Aripiprazole
+226,Aristada,Aripiprazole Lauroxil
+227,Aristada Initio,"Aripiprazole Lauroxil,Submicr."
+228,Arixtra,Fondaparinux Sodium
+229,Armodafinil,Armodafinil
+230,Armonair Digihaler,Fluticasone Propionate
+231,Armour Thyroid,"Thyroid,Pork"
+232,Arnuity Ellipta,Fluticasone Furoate
+233,Aromasin,Exemestane
+234,Arthrotec 50,Diclofenac Sodium/Misoprostol
+235,Arthrotec 75,Diclofenac Sodium/Misoprostol
+236,Asa-Butalb-Caffeine-Codeine,Codeine/Butalbital/Asa/Caffein
+237,Asceniv,"Immune Globulin,Gamma(IgG)slra"
+238,Ascomp With Codeine,Codeine/Butalbital/Asa/Caffein
+239,Asenapine Maleate,Asenapine Maleate
+240,Ashlyna,L-Norgest/E.Estradiol-E.Estrad
+241,Asmanex,Mometasone Furoate
+242,Asmanex HFA,Mometasone Furoate
+243,Aspirin-Dipyridamole ER,Aspirin/Dipyridamole
+244,Aspruzyo Sprinkle,Ranolazine
+245,Assure Id Insulin Safety,"Syringe,Needle,Insuln,Safe,1ml"
+246,Assure Id Insulin Safety,"Syringe,Needle,Insuln,Sf 0.5ml"
+247,Assure Id Pen Needle,"Pen Needle, Diabetic, Safety"
+248,Astagraf XL,Tacrolimus
+249,Atacand,Candesartan Cilexetil
+250,Atacand HCT,Candesartan/Hydrochlorothiazid
+251,Atazanavir Sulfate,Atazanavir Sulfate
+252,Atelvia,Risedronate Sodium
+253,Atenolol,Atenolol
+254,Atenolol-Chlorthalidone,Atenolol/Chlorthalidone
+255,Ativan*,Lorazepam
+256,Atomoxetine HCl,Atomoxetine HCl
+257,Atorvaliq,Atorvastatin Calcium
+258,Atorvastatin Calcium,Atorvastatin Calcium
+259,Atovaquone,Atovaquone
+260,Atovaquone-Proguanil HCl,Atovaquone/Proguanil HCl
+261,Atralin,Tretinoin
+262,Atropine Sulfate,Atropine Sulfate/PF
+263,Atropine Sulfate*,Atropine Sulfate
+264,Atrovent HFA,Ipratropium Bromide
+265,Attruby,Acoramidis HCl
+266,Aubagio,Teriflunomide
+267,Aubra Eq,Levonorgestrel/Ethin.Estradiol
+268,Augmentin,Amoxicillin/Potassium Clav
+269,Augtyro,Repotrectinib
+270,Aurovela,Norethindrone Ac/Eth Estradiol
+271,Aurovela 24 Fe,Norethindrone-E.Estradiol-Iron
+272,Aurovela Fe,Norethindrone-E.Estradiol-Iron
+273,Auryxia,Ferric Citrate
+274,Austedo,Deutetrabenazine
+275,Austedo XR,Deutetrabenazine
+276,Austedo XR Titration Kt(Wk1-4),Deutetrabenazine
+277,Autoshield Duo Pen Needle,"Pen Needle,Dual Safety,Diabetc"
+278,Auvelity,Dextromethorphan HBr/Bupropion
+279,Auvi-Q,Epinephrine
+280,Avalide,Irbesartan/Hydrochlorothiazide
+281,Avapro,Irbesartan
+282,Avastin,Bevacizumab
+283,Aveed,Testosterone Undecanoate
+284,Aviane,Levonorgestrel/Ethin.Estradiol
+285,Avodart,Dutasteride
+286,Avonex (4 Pack),Interferon Beta-1a
+287,Avonex Pen (4 Pack),Interferon Beta-1a
+288,Avsola,Infliximab-Axxq
+289,Avycaz,Ceftazidime/Avibactam
+290,Ayuna,Levonorgestrel/Ethin.Estradiol
+291,Ayvakit,Avapritinib
+292,Azacitidine,Azacitidine
+293,Azactam,Aztreonam
+294,Azasan,Azathioprine
+295,Azasite,Azithromycin
+296,Azathioprine,Azathioprine
+297,Azathioprine Sodium,Azathioprine Sodium
+298,Azelaic Acid,Azelaic Acid
+299,Azelastine HCl*,Azelastine HCl
+300,Azelastine-Fluticasone,Azelastine/Fluticasone
+301,Azelex,Azelaic Acid
+302,Azesco,Prenatal 147/Iron/Folic Acid
+303,Azilect,Rasagiline Mesylate
+304,Azithromycin*,Azithromycin
+305,Azopt,Brinzolamide
+306,Azor,Amlodipine Bes/Olmesartan Med
+307,Azstarys,Serdexmethylphen/Dexmethylphen
+308,Aztreonam,Aztreonam
+309,Azulfidine,Sulfasalazine
+310,Azurette,Desog-E.Estradiol/E.Estradiol
+311,B-D Single Use Alcohol Swab,Alcohol Antiseptic Pads
+312,BCG (Tice Strain),BCG Live
+313,BCG Vaccine (Tice Strain),"BCG Vaccine, Live/PF"
+314,Bacitracin*,Bacitracin
+315,Bacitracin-Polymyxin,Bacitracin/Polymyxin B Sulfate
+316,Baclofen*,Baclofen
+317,Bactrim,Sulfamethoxazole/Trimethoprim
+318,Bactrim Ds,Sulfamethoxazole/Trimethoprim
+319,Bafiertam,Monomethyl Fumarate
+320,Balcoltra,Levonorgest/Eth.Estradiol/Iron
+321,Balsalazide Disodium,Balsalazide Disodium
+322,Balversa,Erdafitinib
+323,Balziva,Norethindrone-Ethin. Estradiol
+324,Band-Aid Gauze Pads,Gauze Bandage
+325,Banzel,Rufinamide
+326,Baqsimi,Glucagon
+327,Baraclude,Entecavir
+328,Basaglar Kwikpen U-100,"Insulin Glargine,Hum.Rec.Anlog"
+329,Basaglar Tempo Pen U-100,"Insulin Glargine,Hum.Rec.Anlog"
+330,Bavencio,Avelumab
+331,Baxdela*,Delafloxacin Meglumine
+332,Bd Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+333,Bd Insulin Syringe Ult-Fine II,"Syring-Needl,Disp,Insul,0.3 Ml"
+334,Bd Insulin Syringe Ult-Fine II,"Syringe And Needle,Insulin,1ml"
+335,Bd Insulin Syringe Ult-Fine II,"Syringe-Needle,Insulin,0.5 Ml"
+336,Bd Insulin Syringe Ultra-Fine,"Syring-Needl,Disp,Insul,0.3 Ml"
+337,Bd Insulin Syringe Ultra-Fine,"Syringe-Needle,Insulin,0.5 Ml"
+338,Beconase Aq,Beclomethasone Dipropionate
+339,Belbuca,Buprenorphine HCl
+340,Belsomra,Suvorexant
+341,Benazepril HCl,Benazepril HCl
+342,Benazepril-Hydrochlorothiazide,Benazepril/Hydrochlorothiazide
+343,Bendamustine HCl,Bendamustine HCl
+344,Bendeka,Bendamustine HCl
+345,Benicar,Olmesartan Medoxomil
+346,Benicar HCT,Olmesartan/Hydrochlorothiazide
+347,Benlysta*,Belimumab
+348,Bensal HP,Salicylic Acid
+349,Bentyl,Dicyclomine HCl
+350,Benzonatate,Benzonatate
+351,Benztropine Mesylate*,Benztropine Mesylate
+352,Beovu,Brolucizumab-Dbll
+353,Bepotastine Besilate,Bepotastine Besilate
+354,Bepreve,Bepotastine Besilate
+355,Berinert,C1 Esterase Inhibitor
+356,Besivance,Besifloxacin HCl
+357,Besremi,Ropeginterferon Alfa-2b-Njft
+358,Betadine,Povidone-Iodine
+359,Betaine Anhydrous,Betaine
+360,Betamethasone Diprop Augmented,Betamethasone Dipropionate
+361,Betamethasone Diprop Augmented,Betamethasone/Propylene Glyc
+362,Betamethasone Dipropionate,Betamethasone Dipropionate
+363,Betamethasone Sod Phos-Acetate,"Betamethasone Acetate,Sod Phos"
+364,Betamethasone Valerate,Betamethasone Valerate
+365,Betapace,Sotalol HCl
+366,Betapace Af,Sotalol HCl
+367,Betaseron,Interferon Beta-1b
+368,Betaxolol HCl*,Betaxolol HCl
+369,Bethanechol Chloride,Bethanechol Chloride
+370,Betimol,Timolol
+371,Betoptic S,Betaxolol HCl
+372,Bevespi Aerosphere,Glycopyrrolate/Formoterol Fum
+373,Bexarotene*,Bexarotene
+374,Bexsero,"Meningococcal B Vaccine,4-Comp"
+375,Beyaz,Drospir/Eth Estra/Levomefol Ca
+376,Bicalutamide,Bicalutamide
+377,Bicillin L-A,Penicillin G Benzathine
+378,Bidil,Isosorbide Dinit/Hydralazine
+379,Bijuva,Estradiol/Progesterone
+380,Biktarvy,Bictegrav/Emtricit/Tenofov Ala
+381,Bimatoprost*,Bimatoprost
+382,Bimzelx,Bimekizumab-Bkzx
+383,Bimzelx Autoinjector,Bimekizumab-Bkzx
+384,Binosto,Alendronate Sodium
+385,Bismuth-Metronidazole-Tetracyc,Bismuth/Metronid/Tetracycline
+386,Bisoprolol Fumarate,Bisoprolol Fumarate
+387,Bisoprolol-Hydrochlorothiazide,Bisoprolol/Hydrochlorothiazide
+388,Bivigam,Immun Glob G(IgG)/Gly/IgA Ov50
+389,Bleomycin Sulfate,Bleomycin Sulfate
+390,Blincyto,Blinatumomab
+391,Blisovi 24 Fe,Norethindrone-E.Estradiol-Iron
+392,Blisovi Fe,Norethindrone-E.Estradiol-Iron
+393,Bonjesta,Doxylamine Succinate/Vit B6
+394,Boostrix Tdap,"Diphth,Pertuss(Acell),Tet Vac"
+395,Bortezomib*,Bortezomib
+396,Bosentan,Bosentan
+397,Bosulif,Bosutinib
+398,Botox,Onabotulinumtoxina
+399,Braftovi,Encorafenib
+400,Breo Ellipta,Fluticasone/Vilanterol
+401,Breyna,Budesonide/Formoterol Fumarate
+402,Breztri Aerosphere,Budesonide/Glycopyr/Formoterol
+403,Briellyn,Norethindrone-Ethin. Estradiol
+404,Brilinta,Ticagrelor
+405,Brimonidine Tartrate*,Brimonidine Tartrate
+406,Brimonidine Tartrate-Timolol,Brimonidine Tartrate/Timolol
+407,Brinzolamide,Brinzolamide
+408,Briumvi,Ublituximab-Xiiy
+409,Briviact*,Brivaracetam
+410,Brixadi,Buprenorphine
+411,Bromfenac Sodium,Bromfenac Sodium
+412,Bromocriptine Mesylate,Bromocriptine Mesylate
+413,Brompheniramine-Pseudoephed-DM,Brompheniramine/Pseudoephed/DM
+414,Bromsite,Bromfenac Sodium
+415,Bronchitol,Mannitol
+416,Brovana,Arformoterol Tartrate
+417,Brukinsa,Zanubrutinib
+418,Bryhali,Halobetasol Propionate
+419,Bss,Balanced Salt Irrig Soln No.2
+420,Budesonide Dr,Budesonide
+421,Budesonide EC,Budesonide
+422,Budesonide ER,Budesonide
+423,Budesonide*,Budesonide
+424,Budesonide-Formoterol Fumarate,Budesonide/Formoterol Fumarate
+425,Bumetanide*,Bumetanide
+426,Buphenyl,Sodium Phenylbutyrate
+427,Bupivacaine HCl,Bupivacaine HCl
+428,Bupivacaine HCl,Bupivacaine HCl/PF
+429,Buprenorphine,Buprenorphine
+430,Buprenorphine HCl*,Buprenorphine HCl
+431,Buprenorphine-Naloxone,Buprenorphine HCl/Naloxone HCl
+432,Bupropion HCl,Bupropion HCl
+433,Bupropion HCl SR,Bupropion HCl
+434,Bupropion XL,Bupropion HCl
+435,Buspirone HCl,Buspirone HCl
+436,Butalb-Acetaminoph-Caff-Codein,Butalbit/Acetamin/Caff/Codeine
+437,Butalbital Compound-Codeine,Codeine/Butalbital/Asa/Caffein
+438,Butalbital-Acetaminophen,Butalbital/Acetaminophen
+439,Butalbital-Acetaminophen-Caffe,Butalb/Acetaminophen/Caffeine
+440,Butalbital-Aspirin-Caffeine,Butalbital/Aspirin/Caffeine
+441,Butorphanol Tartrate*,Butorphanol Tartrate
+442,Butrans,Buprenorphine
+443,Bydureon Bcise,Exenatide Microspheres
+444,Byetta,Exenatide
+445,Bylvay,Odevixibat
+446,Byooviz,Ranibizumab-Nuna
+447,Bystolic,Nebivolol HCl
+448,C-Nate DHA,PNV 11/Iron Fum/Folic Acid/Om3
+449,Cabenuva,Cabotegravir/Rilpivirine
+450,Cabergoline,Cabergoline
+451,Cablivi,Caplacizumab-Yhdp
+452,Cabometyx,Cabozantinib S-Malate
+453,Cabtreo,Adapalene/Benzoyl/Clindamycin
+454,Caduet,Amlodipine/Atorvastatin
+455,Calcipotriene,Calcipotriene
+456,Calcipotriene-Betamethasone,Calcipotriene/Betamethasone
+457,Calcitonin-Salmon*,"Calcitonin,Salmon,Synthetic"
+458,Calcitriol*,Calcitriol
+459,Calcium Acetate,Calcium Acetate
+460,Calcium Gluconate,Calcium Gluconate
+461,Caldolor,Ibuprofen
+462,Calquence,Acalabrutinib
+463,Calquence,Acalabrutinib Maleate
+464,Cambia,Diclofenac Potassium
+465,Camila,Norethindrone
+466,Camrese,L-Norgest/E.Estradiol-E.Estrad
+467,Camrese Lo,L-Norgest/E.Estradiol-E.Estrad
+468,Camzyos,Mavacamten
+469,Canasa,Mesalamine
+470,Cancidas,Caspofungin Acetate
+471,Candesartan Cilexetil,Candesartan Cilexetil
+472,Candesartan-Hydrochlorothiazid,Candesartan/Hydrochlorothiazid
+473,Capecitabine,Capecitabine
+474,Caplyta,Lumateperone Tosylate
+475,Caprelsa,Vandetanib
+476,Captopril,Captopril
+477,Captopril-Hydrochlorothiazide,Captopril/Hydrochlorothiazide
+478,Carafate,Sucralfate
+479,Carbaglu,Carglumic Acid
+480,Carbamazepine,Carbamazepine
+481,Carbamazepine ER,Carbamazepine
+482,Carbatrol,Carbamazepine
+483,Carbidopa,Carbidopa
+484,Carbidopa-Levodopa,Carbidopa/Levodopa
+485,Carbidopa-Levodopa ER,Carbidopa/Levodopa
+486,Carbidopa-Levodopa-Entacapone,Carbidopa/Levodopa/Entacapone
+487,Carbinoxamine Maleate,Carbinoxamine Maleate
+488,Carboplatin,Carboplatin
+489,Cardizem,Diltiazem HCl
+490,Cardizem CD,Diltiazem HCl
+491,Cardizem La,Diltiazem HCl
+492,Cardura,Doxazosin Mesylate
+493,Cardura XL,Doxazosin Mesylate
+494,Carefine Pen Needle,"Pen Needle, Diabetic"
+495,Caretouch Alcohol Prep Pad,Alcohol Antiseptic Pads
+496,Caretouch Pen Needle,"Pen Needle, Diabetic"
+497,Carglumic Acid,Carglumic Acid
+498,Carisoprodol,Carisoprodol
+499,Carnitor,Levocarnitine (With Sugar)
+500,Carnitor SF,Levocarnitine
+501,Carnitor*,Levocarnitine
+502,Carospir,Spironolactone
+503,Carteolol HCl,Carteolol HCl
+504,Cartia Xt,Diltiazem HCl
+505,Carvedilol,Carvedilol
+506,Carvedilol ER,Carvedilol Phosphate
+507,Casodex,Bicalutamide
+508,Caspofungin Acetate,Caspofungin Acetate
+509,Cayston,Aztreonam Lysine
+510,Cefaclor,Cefaclor
+511,Cefaclor ER,Cefaclor
+512,Cefadroxil,Cefadroxil
+513,Cefazolin Sodium*,Cefazolin Sodium
+514,Cefazolin Sodium-Dextrose,"Cefazolin Sodium/Dextrose,Iso"
+515,Cefdinir,Cefdinir
+516,Cefepime,Cefepime In Iso-Osm Dextrose
+517,Cefepime HCl*,Cefepime HCl
+518,Cefepime-Dextrose,Cefepime HCl In Dextrose 5 %
+519,Cefixime,Cefixime
+520,Cefoxitin,Cefoxitin Sodium
+521,Cefoxitin Sodium,"Cefoxitin Sodium/Dextrose,Iso"
+522,Cefpodoxime Proxetil,Cefpodoxime Proxetil
+523,Cefprozil,Cefprozil
+524,Ceftazidime,Ceftazidime
+525,Ceftriaxone,Ceftriaxone In Is-Osm Dextrose
+526,Ceftriaxone*,Ceftriaxone Sodium
+527,Cefuroxime,Cefuroxime Axetil
+528,Cefuroxime Sodium*,Cefuroxime Sodium
+529,Celebrex,Celecoxib
+530,Celecoxib,Celecoxib
+531,Celestone,"Betamethasone Acetate,Sod Phos"
+532,Celexa,Citalopram Hydrobromide
+533,Cellcept,Mycophenolate Mofetil
+534,Celontin,Methsuximide
+535,Cephalexin,Cephalexin
+536,Cequa,Cyclosporine
+537,Cequr Simplicity,"Bolus Insulin Pump, 200 Unit"
+538,Cequr Simplicity Inserter,"Diabetic Supplies,Miscell"
+539,Cerdelga,Eliglustat Tartrate
+540,Cerebyx,Fosphenytoin Sodium
+541,Cerezyme,Imiglucerase
+542,Cetirizine HCl,Cetirizine HCl
+543,Cevimeline HCl,Cevimeline HCl
+544,Chantix,Varenicline Tartrate
+545,Charlotte 24 Fe,Norethindrone-E.Estradiol-Iron
+546,Chateal Eq,Levonorgestrel/Ethin.Estradiol
+547,Chemet,Succimer
+548,Chenodal,Chenodiol
+549,Children'S Multivitamin,Pediatric Multivitamin No.17
+550,Chlordiazepoxide HCl,Chlordiazepoxide HCl
+551,Chlordiazepoxide-Amitriptyline,Amitriptyline/Chlordiazepoxide
+552,Chlordiazepoxide-Clidinium,Chlordiazepoxide/Clidinium Br
+553,Chlorhexidine Gluconate,Chlorhexidine Gluconate
+554,Chloroquine Phosphate,Chloroquine Phosphate
+555,Chlorpromazine HCl*,Chlorpromazine HCl
+556,Chlorthalidone,Chlorthalidone
+557,Chlorzoxazone,Chlorzoxazone
+558,Cholbam,Cholic Acid
+559,Cholestyramine,Cholestyramine (With Sugar)
+560,Cholestyramine Light,Cholestyramine
+561,Chorionic Gonadotropin,"Chorionic Gonadotropin, Human"
+562,Cialis,Tadalafil
+563,Cibinqo,Abrocitinib
+564,Ciclodan,Ciclopirox
+565,Ciclopirox,Ciclopirox
+566,Ciclopirox,Ciclopirox Olamine
+567,Ciclopirox,Ciclopirox/Urea/Camph/Men/Euc
+568,Cidofovir,Cidofovir
+569,Cilostazol,Cilostazol
+570,Ciloxan,Ciprofloxacin HCl
+571,Cimduo,Lamivudine/Tenofovir Disop Fum
+572,Cimerli,Ranibizumab-Eqrn
+573,Cimetidine,Cimetidine
+574,Cimzia,Certolizumab PEGol
+575,Cimzia (2 Pack),Certolizumab PEGol
+576,Cinacalcet HCl,Cinacalcet HCl
+577,Cinqair,Reslizumab
+578,Cinryze,C1 Esterase Inhibitor
+579,Cinvanti,Aprepitant
+580,Cipro,Ciprofloxacin
+581,Cipro,Ciprofloxacin HCl
+582,Cipro HC,Ciprofloxacin/Hydrocortisone
+583,Ciprodex,Ciprofloxacin HCl/Dexameth
+584,Ciprofloxacin,Ciprofloxacin
+585,Ciprofloxacin HCl*,Ciprofloxacin HCl
+586,Ciprofloxacin HCl-Fluocinolone,Ciprofloxacin HCl/Fluocinolone
+587,Ciprofloxacin-D5W,Ciprofloxacin In 5 % Dextrose
+588,Ciprofloxacin-Dexamethasone,Ciprofloxacin HCl/Dexameth
+589,Cisplatin,Cisplatin
+590,Citalopram HBr,Citalopram Hydrobromide
+591,Citranatal B-Calm,Prenatal 48/Iron/Folic Acid/B6
+592,Cladribine,Cladribine
+593,Claravis,Isotretinoin
+594,Clarinex,Desloratadine
+595,Clarinex-D 12 Hour,Desloratadine/Pseudoephedrine
+596,Clarithromycin,Clarithromycin
+597,Clarithromycin ER,Clarithromycin
+598,Clemastine Fumarate,Clemastine Fumarate
+599,Clenpiq,Sod Picosulf/Mag Ox/Citric Ac
+600,Cleocin,Clindamycin Phosphate
+601,Cleocin HCl,Clindamycin HCl
+602,Cleocin Phosphate,Clindamycin Phosphate
+603,Cleocin T,Clindamycin Phosphate
+604,Clickfine,"Pen Needle, Diabetic"
+605,Climara,Estradiol
+606,Climara Pro,Estradiol/Levonorgestrel
+607,Clindacin,Clindamycin Phosphate
+608,Clindacin Etz,Clindamycin Phosphate
+609,Clindacin P,Clindamycin Phosphate
+610,Clindagel,Clindamycin Phosphate
+611,Clindamycin (Pediatric),Clindamycin Palmitate HCl
+612,Clindamycin HCl,Clindamycin HCl
+613,Clindamycin Phos-Benzoyl Perox,Clindamycin Phos/Benzoyl Perox
+614,Clindamycin Phos-Tretinoin,Clindamycin/Tretinoin
+615,Clindamycin Phosphate*,Clindamycin Phosphate
+616,Clindamycin Phosphate-D5W,Clindamycin Phosphate/D5W
+617,Clindamycin-0.9% NaCl,Clindamycin In 0.9 % Sod Chlor
+618,Clindamycin-Benzoyl Peroxide,Clindamycin Phos/Benzoyl Perox
+619,Clindesse,Clindamycin Phosphate
+620,Clinimix,Aa 4.25 % No.1/Dextrose 5 %
+621,Clinimix,Aa 5 % No.6/Dextrose 15 %
+622,Clinimix,Amino Acid 8 % In D14w
+623,Clinimix E,Aa 4.25 % No.1/D5W/Lytes No.39
+624,Clinimix E,Aa 4.25% No.1/D10w/Lytes No.39
+625,Clinimix E,Aa 5 % No.6/D15w/Lytes No.23
+626,Clinimix E,Aa 5 % No.6/D20w/Lytes No.23
+627,Clinimix E,Amino Ac 8 %/D14w/Electrolytes
+628,Clinisol,Parenteral Amino Acid 15% No.5
+629,Clinolipid,Fat Emulsion/Olive/Soy/Phospho
+630,Clinpro 5000,Fluoride (Sodium)
+631,Clobazam,Clobazam
+632,Clobetasol Emollient,Clobetasol Propionate/Emoll
+633,Clobetasol Emulsion,Clobetasol Propionate/Emoll
+634,Clobetasol Propionate,Clobetasol Propionate
+635,Clobex,Clobetasol Propionate
+636,Clocortolone Pivalate,Clocortolone Pivalate
+637,Clodan,Clobetasol Propionate
+638,Cloderm,Clocortolone Pivalate
+639,Clomid,Clomiphene Citrate
+640,Clomiphene Citrate,Clomiphene Citrate
+641,Clomipramine HCl,Clomipramine HCl
+642,Clonazepam,Clonazepam
+643,Clonidine,Clonidine
+644,Clonidine HCl,Clonidine HCl
+645,Clonidine HCl ER,Clonidine HCl
+646,Clopidogrel,Clopidogrel Bisulfate
+647,Clorazepate Dipotassium,Clorazepate Dipotassium
+648,Clotrimazole*,Clotrimazole
+649,Clotrimazole-Betamethasone,Clotrimazole/Betamethasone Dip
+650,Clozapine,Clozapine
+651,Clozapine ODT,Clozapine
+652,Clozaril,Clozapine
+653,Coartem,Artemether/Lumefantrine
+654,Cobenfy,Xanomeline Tart/Trospium Chlor
+655,Cobenfy Starter Pack,Xanomeline Tart/Trospium Chlor
+656,Codeine Sulfate,Codeine Sulfate
+657,Codeine-Guaifenesin,Codeine Phosphate/Guaifenesin
+658,Colazal,Balsalazide Disodium
+659,Colchicine,Colchicine
+660,Colcrys,Colchicine
+661,Colesevelam HCl,Colesevelam HCl
+662,Colestid,Colestipol HCl
+663,Colestipol HCl,Colestipol HCl
+664,Colistimethate,Colistin (Colistimethate Na)
+665,Coly-Mycin M Parenteral,Colistin (Colistimethate Na)
+666,Combigan,Brimonidine Tartrate/Timolol
+667,Combipatch,Estradiol/Norethindrone Acet
+668,Combivent Respimat,Ipratropium/Albuterol Sulfate
+669,Combivir,Lamivudine/Zidovudine
+670,Cometriq,Cabozantinib S-Malate
+671,Comfort Ez Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+672,Comfort Ez Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+673,Comfort Ez Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+674,Comfort Ez Pen Needle,"Pen Needle, Diabetic"
+675,Comfort Ez Pro Safety Pen Ndl,"Pen Needle, Diabetic, Safety"
+676,Comfort Touch Pen Needle,"Pen Needle, Diabetic"
+677,Complera,Emtricita/Rilpivirine/Tenof Df
+678,Complete Natal DHA,PNV Cmb 52/Iron/FA/Omega-3/DHA
+679,Completenate,Prenatal Vit 14/Iron Fum/Folic
+680,Compro,Prochlorperazine
+681,Concept DHA,Mvn-Min75/Iron/Iron Ps/Om3/DHA
+682,Concerta,Methylphenidate HCl
+683,Condylox,Podofilox
+684,Constulose,Lactulose
+685,Contrave,Naltrexone HCl/Bupropion HCl
+686,Conzip,Tramadol HCl
+687,Copaxone,Glatiramer Acetate
+688,Copiktra,Duvelisib
+689,Cordran,Flurandrenolide
+690,Coreg,Carvedilol
+691,Coreg Cr,Carvedilol Phosphate
+692,Corgard,Nadolol
+693,Corlanor,IVabradine HCl
+694,Cortef,Hydrocortisone
+695,Cortenema,Hydrocortisone
+696,Cortifoam,Hydrocortisone Acetate
+697,Cortisporin-Tc,Neomyc/Colist/Hydrocort/Thonzn
+698,Cortrophin,Corticotropin
+699,Cosela,Trilaciclib Dihydrochloride
+700,Cosentyx,Secukinumab
+701,Cosentyx (2 Syringes),Secukinumab
+702,Cosentyx Sensoready (2 Pens),Secukinumab
+703,Cosentyx Sensoready Pen,Secukinumab
+704,Cosentyx Syringe,Secukinumab
+705,Cosentyx Unoready Pen,Secukinumab
+706,Cosopt,Dorzolamide HCl/Timolol Maleat
+707,Cosopt PF,Dorzolamide/Timolol/PF
+708,Cotellic,Cobimetinib Fumarate
+709,Cotempla XR-ODT,Methylphenidate
+710,Cozaar,Losartan Potassium
+711,Creon,Lipase/Protease/Amylase
+712,Cresemba*,Isavuconazonium Sulfate
+713,Crestor,Rosuvastatin Calcium
+714,Crexont,Carbidopa/Levodopa
+715,Crinone,"Progesterone, Micronized"
+716,Cromolyn Sodium*,Cromolyn Sodium
+717,Crotan,Crotamiton
+718,Cryselle,Norgestrel-Ethinyl Estradiol
+719,Crysvita,Burosumab-Twza
+720,Cuprimine,Penicillamine
+721,Curity,Gauze Bandage
+722,Curity Alcohol Preps,Alcohol Antiseptic Pads
+723,Cutaquig,Immun Glob G(IgG)-Hipp/Maltose
+724,Cuvitru,Immun Glob G(IgG)/Gly/IgA Ov50
+725,Cuvposa,Glycopyrrolate
+726,Cuvrior,Trientine Tetrahydrochloride
+727,Cyanocobalamin Injection,Cyanocobalamin (Vitamin B-12)
+728,Cyclobenzaprine HCl,Cyclobenzaprine HCl
+729,Cyclobenzaprine HCl ER,Cyclobenzaprine HCl
+730,Cyclogyl,Cyclopentolate HCl
+731,Cyclomydril,Cyclopentolate/Phenylephrine
+732,Cyclopentolate HCl,Cyclopentolate HCl
+733,Cyclophosphamide*,Cyclophosphamide
+734,Cycloset,Bromocriptine Mesylate
+735,Cyclosporine Modified,"Cyclosporine, Modified"
+736,Cyclosporine*,Cyclosporine
+737,Cyltezo(Cf),Adalimumab-Adbm
+738,Cyltezo(Cf) Pen,Adalimumab-Adbm
+739,Cyltezo(Cf) Pen Crohn'S-Uc-Hs,Adalimumab-Adbm
+740,Cyltezo(Cf) Pen Psoriasis-Uv,Adalimumab-Adbm
+741,Cymbalta,Duloxetine HCl
+742,CyproHEPtadine HCl,CyproHEPtadine HCl
+743,Cyramza,Ramucirumab
+744,Cyred Eq,Desogestrel-Ethinyl Estradiol
+745,Cystadane,Betaine
+746,Cystadrops,Cysteamine HCl
+747,Cystagon,Cysteamine Bitartrate
+748,Cystaran,Cysteamine HCl
+749,Cytarabine,Cytarabine
+750,Cytarabine,Cytarabine/PF
+751,Cytogam,Cytomegalovirus Immune Globuln
+752,Cytomel,Liothyronine Sodium
+753,Cytotec,Misoprostol
+754,Dabigatran Etexilate,Dabigatran Etexilate Mesylate
+755,Dacarbazine,Dacarbazine
+756,Dalfampridine ER,Dalfampridine
+757,Daliresp,Roflumilast
+758,Dalvance,Dalbavancin HCl
+759,Danazol,Danazol
+760,Dantrium,Dantrolene Sodium
+761,Dantrolene Sodium,Dantrolene Sodium
+762,Dapagliflozin,Dapagliflozin Propanediol
+763,Dapagliflozin-Metformin ER,Dapaglifloz Propaned/Metformin
+764,Dapsone*,Dapsone
+765,Daptacel DTaP,"Diph,Pertuss(Acell),Tet Ped/PF"
+766,Daptomycin,Daptomycin
+767,Daptomycin-0.9% NaCl,Daptomycin In 0.9 % Sod Chlor
+768,Darifenacin ER,Darifenacin Hydrobromide
+769,Darunavir,Darunavir
+770,Darzalex,Daratumumab
+771,Darzalex Faspro,Daratumumab-Hyaluronidase-Fihj
+772,Dasatinib,Dasatinib
+773,Dasetta,Norethindrone-Ethin. Estradiol
+774,Daurismo,Glasdegib Maleate
+775,Daybue,Trofinetide
+776,Daypro,Oxaprozin
+777,Daysee,L-Norgest/E.Estradiol-E.Estrad
+778,Daytrana,Methylphenidate
+779,Dayvigo,Lemborexant
+780,Ddavp*,Desmopressin Acetate
+781,Deblitane,Norethindrone
+782,Decitabine,Decitabine
+783,Deferasirox,Deferasirox
+784,Deferiprone,Deferiprone
+785,Deferiprone (3 Times A Day),Deferiprone
+786,Deferoxamine Mesylate,Deferoxamine Mesylate
+787,Deflazacort,Deflazacort
+788,Delestrogen,Estradiol Valerate
+789,Delstrigo,Doravirine/Lamivu/Tenofov Diso
+790,Delzicol,Mesalamine
+791,Demeclocycline HCl,Demeclocycline HCl
+792,Demerol,Meperidine HCl/PF
+793,Demser,Metyrosine
+794,Denavir,Penciclovir
+795,Denta 5000 Plus,Fluoride (Sodium)
+796,Denta 5000 Plus Sensitive,Sodium Fluoride/Potassium Nit
+797,Dentagel,Fluoride (Sodium)
+798,Depakote,Divalproex Sodium
+799,Depakote ER,Divalproex Sodium
+800,Depakote Sprinkle,Divalproex Sodium
+801,Depo-Estradiol,Estradiol Cypionate
+802,Depo-Medrol,Methylprednisolone Acetate
+803,Depo-Provera,Medroxyprogesterone Acetate
+804,Depo-Subq Provera 104,Medroxyprogesterone Acetate
+805,Depo-Testosterone,Testosterone Cypionate
+806,Derma-Smoothe-FS,Fluocinolone Acetonide
+807,Derma-Smoothe-FS,Fluocinolone/Shower Cap
+808,Dermacinrx Lidocan,Lidocaine
+809,Dermacinrx Lidogel,Lidocaine HCl
+810,Dermacinrx Prenatrix,Prenatal Vit No.170/Iron/Folic
+811,Dermacinrx Pretrate,Prenatal Vit No.170/Iron/Folic
+812,Dermotic,Fluocinolone Acetonide Oil
+813,Descovy,Emtricitabine/Tenofov Alafenam
+814,Desferal Mesylate,Deferoxamine Mesylate
+815,Desipramine HCl,Desipramine HCl
+816,Desloratadine,Desloratadine
+817,Desmopressin Acetate,Desmopressin (Nonrefrigerated)
+818,Desmopressin Acetate*,Desmopressin Acetate
+819,Desogestr-Eth Estrad Eth Estra,Desog-E.Estradiol/E.Estradiol
+820,Desonide,Desonide
+821,Desoximetasone,Desoximetasone
+822,Desvenlafaxine ER,Desvenlafaxine
+823,Desvenlafaxine Succinate ER,Desvenlafaxine Succinate
+824,Detrol,Tolterodine Tartrate
+825,Detrol La,Tolterodine Tartrate
+826,Dexamethasone,Dexamethasone
+827,Dexamethasone Intensol,Dexamethasone
+828,Dexamethasone Sodium Phosphate,Dexamethasone Sodium Phosp/PF
+829,Dexamethasone Sodium Phosphate*,Dexamethasone Sodium Phosphate
+830,Dexedrine,Dextroamphetamine Sulfate
+831,Dexilant,Dexlansoprazole
+832,Dexlansoprazole Dr,Dexlansoprazole
+833,Dexmethylphenidate HCl,Dexmethylphenidate HCl
+834,Dexmethylphenidate HCl ER,Dexmethylphenidate HCl
+835,Dextroamphetamine Sulfate,Dextroamphetamine Sulfate
+836,Dextroamphetamine Sulfate ER,Dextroamphetamine Sulfate
+837,Dextroamphetamine-Amphet ER,Dextroamphetamine/Amphetamine
+838,Dextroamphetamine-Amphetamine,Dextroamphetamine/Amphetamine
+839,Dextrose 10%-0.45% NaCl,Dextrose 10 % And 0.45 % NaCl
+840,Dextrose 5%-0.2% NaCl,Dextrose 5 %-0.2 % Sod Chlorid
+841,Dextrose 5%-0.45% NaCl,Dextrose 5 %-0.45 % Sod Chlord
+842,Dextrose 5%-0.9% NaCl,Dextrose 5 % And 0.9 % NaCl
+843,Dextrose In Lactated Ringers,Dextrose 5%-Lactated Ringers
+844,Dextrose In Water,Dextrose 10 % In Water
+845,Dextrose In Water,Dextrose 5 % In Water
+846,Dextrose In Water,Dextrose 50 % In Water
+847,Dextrose In Water,Dextrose 70 % In Water
+848,Dhivy,Carbidopa/Levodopa
+849,Diacomit,Stiripentol
+850,Diazepam*,Diazepam
+851,Diazoxide,Diazoxide
+852,Dichlorphenamide,Dichlorphenamide
+853,Diclegis,Doxylamine Succinate/Vit B6
+854,Diclofenac Epolamine,Diclofenac Epolamine
+855,Diclofenac Potassium,Diclofenac Potassium
+856,Diclofenac Sodium ER,Diclofenac Sodium
+857,Diclofenac Sodium*,Diclofenac Sodium
+858,Diclofenac Sodium-Misoprostol,Diclofenac Sodium/Misoprostol
+859,Dicloxacillin Sodium,Dicloxacillin Sodium
+860,Dicyclomine HCl*,Dicyclomine HCl
+861,Differin,Adapalene
+862,Dificid,Fidaxomicin
+863,Diflorasone Diacetate,Diflorasone Diacetate
+864,Diflucan,Fluconazole
+865,Diflunisal,Diflunisal
+866,Difluprednate,Difluprednate
+867,Digoxin*,Digoxin
+868,Dihydroergotamine Mesylate*,Dihydroergotamine Mesylate
+869,Dilantin,Phenytoin
+870,Dilantin,Phenytoin Sodium Extended
+871,Dilantin-125,Phenytoin
+872,Dilaudid,Hydromorphone HCl
+873,Dilt-XR,Diltiazem HCl
+874,Diltiazem 12hr ER,Diltiazem HCl
+875,Diltiazem 24hr ER,Diltiazem HCl
+876,Diltiazem 24hr ER (Cd),Diltiazem HCl
+877,Diltiazem 24hr ER (La),Diltiazem HCl
+878,Diltiazem 24hr ER (XR),Diltiazem HCl
+879,Diltiazem HCl*,Diltiazem HCl
+880,Dimenhydrinate,Dimenhydrinate
+881,Dimethyl Fumarate,Dimethyl Fumarate
+882,Diovan,Valsartan
+883,Diovan HCT,Valsartan/Hydrochlorothiazide
+884,Dipentum,Olsalazine Sodium
+885,Diphenhydramine HCl*,Diphenhydramine HCl
+886,Diphenoxylate-Atropine,Diphenoxylate HCl/Atropine
+887,Diphtheria-Tetanus Toxoids-Ped,"Tetanus,Diphtheria Toxd Ped/PF"
+888,Diprolene,Betamethasone/Propylene Glyc
+889,Dipyridamole,Dipyridamole
+890,Diskets,Methadone HCl
+891,Disopyramide Phosphate,Disopyramide Phosphate
+892,Disulfiram,Disulfiram
+893,Diuril,Chlorothiazide
+894,Divalproex Sodium,Divalproex Sodium
+895,Divalproex Sodium ER,Divalproex Sodium
+896,Divigel,Estradiol
+897,Dobutamine HCl,Dobutamine HCl
+898,Dobutamine HCl-D5W,Dobutamine HCl In Dextrose 5 %
+899,Docetaxel,Docetaxel
+900,Dodex,Cyanocobalamin (Vitamin B-12)
+901,Dofetilide,Dofetilide
+902,Dojolvi,TriHEPtanoin
+903,Dolishale,Levonorgestrel/Ethin.Estradiol
+904,Dolobid,Diflunisal
+905,Donepezil HCl,Donepezil HCl
+906,Donepezil HCl ODT,Donepezil HCl
+907,Doptelet,Avatrombopag Maleate
+908,Doryx Mpc,Doxycycline Hyclate
+909,Dorzolamide HCl,Dorzolamide HCl
+910,Dorzolamide-Timolol,Dorzolamide HCl/Timolol Maleat
+911,Dorzolamide-Timolol,Dorzolamide/Timolol/PF
+912,Dotti,Estradiol
+913,Dovato,Dolutegravir Sodium/Lamivudine
+914,Doxazosin Mesylate,Doxazosin Mesylate
+915,Doxepin HCl*,Doxepin HCl
+916,Doxercalciferol*,Doxercalciferol
+917,Doxorubicin HCl,Doxorubicin HCl
+918,Doxorubicin HCl Liposome,Doxorubicin HCl PEG-Liposomal
+919,Doxy 100,Doxycycline Hyclate
+920,Doxycycline Hyclate*,Doxycycline Hyclate
+921,Doxycycline Ir-Dr,Doxycycline Monohydrate
+922,Doxycycline Monohydrate,Doxycycline Monohydrate
+923,Doxylamine Succ-Pyridoxine HCl,Doxylamine Succinate/Vit B6
+924,Drizalma Sprinkle,Duloxetine HCl
+925,Dronabinol,Dronabinol
+926,Droperidol,Droperidol
+927,Droplet Insulin Syringe,"Syrge-Ndl,Ins 0.5 Ml Half Mark"
+928,Droplet Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+929,Droplet Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+930,Droplet Micron Pen Needle,"Pen Needle, Diabetic"
+931,Droplet Pen Needle,"Pen Needle, Diabetic"
+932,Dropsafe Pen Needle,"Pen Needle, Diabetic, Safety"
+933,Dropsafe Prep Pads,Alcohol Antiseptic Pads
+934,Drospirenone-Eth Estra-Levomef,Drospir/Eth Estra/Levomefol Ca
+935,Drospirenone-Ethinyl Estradiol,Ethinyl Estradiol/Drospirenone
+936,Droxia,Hydroxyurea
+937,Droxidopa,Droxidopa
+938,Duaklir Pressair,Aclidinium Brom/Formoterol Fum
+939,Duavee,"Estrogens,Conj/Bazedoxifene"
+940,Duexis,Ibuprofen/FAmotidine
+941,Dulera,Mometasone/Formoterol
+942,Duloxetine HCl,Duloxetine HCl
+943,Duobrii,Halobetasol Propion/Tazarotene
+944,Duopa,Carbidopa/Levodopa
+945,Dupixent Pen,Dupilumab
+946,Dupixent Syringe,Dupilumab
+947,Durezol,Difluprednate
+948,Durysta,Bimatoprost
+949,Dutasteride,Dutasteride
+950,Dutasteride-Tamsulosin,Dutasteride/Tamsulosin HCl
+951,Duvyzat,Givinostat Hydrochloride
+952,Dyanavel XR,Amphetamine
+953,Dymista,Azelastine/Fluticasone
+954,Dyrenium,Triamterene
+955,Dysport,Abobotulinumtoxina
+956,E.E.S. 200,Erythromycin Ethylsuccinate
+957,E.E.S. 400,Erythromycin Ethylsuccinate
+958,Easy Comfort Alcohol Pad,Alcohol Antiseptic Pads
+959,Easy Comfort Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+960,Easy Comfort Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+961,Easy Comfort Pen Needle,"Pen Needle, Diabetic"
+962,Easy Comfort Pen Needles,"Pen Needle, Diabetic"
+963,Easy Comfort Safety Pen Needle,"Pen Needle, Diabetic, Safety"
+964,Easy Glide Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+965,Easy Glide Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+966,Easy Glide Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+967,Easy Glide Pen Needle,"Pen Needle, Diabetic"
+968,Easy Touch,"Syring-Needl,Disp,Insul,0.3 Ml"
+969,Easy Touch,"Syringe And Needle,Insulin,1ml"
+970,Easy Touch,"Syringe-Needle,Insulin,0.5 Ml"
+971,Easy Touch Alcohol Prep Pads,Alcohol Antiseptic Pads
+972,Easy Touch Fliplock Insulin,"Syringe,Needle,Insuln,Safe,1ml"
+973,Easy Touch Insulin Safety,"Syringe,Needle,Insuln,Safe,1ml"
+974,Easy Touch Insulin Safety,"Syringe,Needle,Insuln,Sf 0.5ml"
+975,Easy Touch Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+976,Easy Touch Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+977,Easy Touch Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+978,Easy Touch Luer Lock Insulin,"Syringe,Insulin,Needless 1 Ml"
+979,Easy Touch Pen Needle,"Pen Needle, Diabetic"
+980,Easy Touch Safety Pen Needle,"Pen Needle, Diabetic, Safety"
+981,Easy-Touch Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+982,Ebglyss Pen,Lebrikizumab-Lbkz
+983,Ec-Naproxen,Naproxen
+984,Eclipse Syringe,"Syringe And Needle,Insulin,1ml"
+985,Econazole Nitrate,Econazole Nitrate
+986,Edarbi,Azilsartan Medoxomil
+987,Edarbyclor,Azilsartan Med/Chlorthalidone
+988,Edecrin,Ethacrynic Acid
+989,Edluar,Zolpidem Tartrate
+990,Edurant,Rilpivirine HCl
+991,Efavirenz,Efavirenz
+992,Efavirenz-Emtric-Tenofov Disop,Efavirenz/Emtricit/Tenofovr Df
+993,Efavirenz-Lamivu-Tenofov Disop,Efavirenz/Lamivu/Tenofov Disop
+994,Effer-K,Potassium Bicarbonate/Cit Ac
+995,Effexor XR,Venlafaxine HCl
+996,Effient,Prasugrel HCl
+997,Efudex,Fluorouracil
+998,Egrifta Sv,Tesamorelin Acetate
+999,Elaprase,Idursulfase
+1000,Elelyso,Taliglucerase Alfa
+1001,Elestrin,Estradiol
+1002,Eletriptan HBr,Eletriptan Hydrobromide
+1003,Elfabrio,PEGunigalsidase Alfa-Iwxj
+1004,Elfolate,Levomefolate Calcium
+1005,Elidel,Pimecrolimus
+1006,Eligard,Leuprolide Acetate
+1007,Elinest,Norgestrel-Ethinyl Estradiol
+1008,Eliquis,Apixaban
+1009,Elite-Ob,Multivit-Min69/Iron/Folic Acid
+1010,Elite-Thin,"Syringe And Needle,Insulin,1ml"
+1011,Elitek,Rasburicase
+1012,Elmiron,Pentosan Polysulfate Sodium
+1013,Elrexfio,Elranatamab-Bcmm
+1014,Eluryng,Etonogestrel/Ethinyl Estradiol
+1015,Elyxyb,Celecoxib
+1016,Embrace Pen Needle,"Pen Needle, Diabetic"
+1017,Emcyt,Estramustine Phosphate Sodium
+1018,Emend,Aprepitant
+1019,Emend,Fosaprepitant Dimeglumine
+1020,Emflaza,Deflazacort
+1021,Emgality Pen,Galcanezumab-Gnlm
+1022,Emgality Syringe,Galcanezumab-Gnlm
+1023,Empaveli,PEGcetacoplan
+1024,Empliciti,Elotuzumab
+1025,Emsam,Selegiline
+1026,Emtricitabine,Emtricitabine
+1027,Emtricitabine-Tenofovir Disop,Emtricitabine/Tenofovir (Tdf)
+1028,Emtriva,Emtricitabine
+1029,Emverm,Mebendazole
+1030,Enalapril Maleate,Enalapril Maleate
+1031,Enalapril-Hydrochlorothiazide,Enalapril/Hydrochlorothiazide
+1032,Enalaprilat,Enalaprilat Dihydrate
+1033,Enbrace Hr,Multivit41/Iron/Folate8/Ps-DHA
+1034,Enbrel,Etanercept
+1035,Enbrel Mini,Etanercept
+1036,Enbrel Sureclick,Etanercept
+1037,Endari,Glutamine
+1038,Endocet,Oxycodone HCl/Acetaminophen
+1039,Endometrin,"Progesterone, Micronized"
+1040,Engerix-B Adult,Hepatitis B Virus Vaccine/PF
+1041,Engerix-B Pediatric-Adolescent,Hepatitis B Virus Vaccine/PF
+1042,Enhertu,Fam-Trastuzumab Deruxtecn-Nxki
+1043,Enilloring,Etonogestrel/Ethinyl Estradiol
+1044,Enjaymo,Sutimlimab-Jome
+1045,Enoxaparin Sodium,Enoxaparin Sodium
+1046,Enpresse,Levonorgestrel/Ethin.Estradiol
+1047,Enskyce,Desogestrel-Ethinyl Estradiol
+1048,Enspryng,Satralizumab-Mwge
+1049,Enstilar,Calcipotriene/Betamethasone
+1050,Entacapone,Entacapone
+1051,Entecavir,Entecavir
+1052,Entresto,Sacubitril/Valsartan
+1053,Entresto Sprinkle,Sacubitril/Valsartan
+1054,Entyvio,Vedolizumab
+1055,Entyvio Pen,Vedolizumab
+1056,Enulose,Lactulose
+1057,Envarsus XR,Tacrolimus
+1058,Eohilia,Budesonide
+1059,Epaned,Enalapril Maleate
+1060,Epclusa,Sofosbuvir/Velpatasvir
+1061,Ephedrine Sulfate,Ephedrine Sulfate
+1062,Epidiolex,Cannabidiol (Cbd)
+1063,Epiduo Forte,Adapalene/Benzoyl Peroxide
+1064,Epifoam,Hydrocortisone/Pramoxine
+1065,Epinastine HCl,Epinastine HCl
+1066,Epinephrine,Epinephrine
+1067,Epipen 2-Pak,Epinephrine
+1068,Epitol,Carbamazepine
+1069,Epivir,Lamivudine
+1070,Epkinly,Epcoritamab-Bysp
+1071,Eplerenone,Eplerenone
+1072,Epogen,Epoetin Alfa
+1073,Epoprostenol Sodium,Epoprostenol Sodium
+1074,Eprontia,Topiramate
+1075,Epsolay,Benzoyl Peroxide
+1076,Epzicom,Abacavir Sulfate/Lamivudine
+1077,Equetro,Carbamazepine
+1078,Eraxis,Anidulafungin
+1079,Erbitux,Cetuximab
+1080,Ergomar,Ergotamine Tartrate
+1081,Ergotamine-Caffeine,Ergotamine Tartrate/Caffeine
+1082,Erivedge,Vismodegib
+1083,Erleada,Apalutamide
+1084,Erlotinib HCl,Erlotinib HCl
+1085,Ermeza,Levothyroxine Sodium
+1086,Errin,Norethindrone
+1087,Ertaczo,Sertaconazole Nitrate
+1088,Ertapenem,Ertapenem Sodium
+1089,Ery,Erythromycin Base In Ethanol
+1090,Ery-Tab,Erythromycin Base
+1091,Eryped 400,Erythromycin Ethylsuccinate
+1092,Erythrocin Lactobionate,Erythromycin Lactobionate
+1093,Erythromycin,Erythromycin Base In Ethanol
+1094,Erythromycin Ethylsuccinate,Erythromycin Ethylsuccinate
+1095,Erythromycin*,Erythromycin Base
+1096,Erythromycin-Benzoyl Peroxide,Erythromycin/Benzoyl Peroxide
+1097,Esbriet,Pirfenidone
+1098,Escitalopram Oxalate,Escitalopram Oxalate
+1099,Esgic,Butalb/Acetaminophen/Caffeine
+1100,Esomeprazole Magnesium,Esomeprazole Magnesium
+1101,Esomeprazole Sodium,Esomeprazole Sodium
+1102,Estarylla,Norgestimate-Ethinyl Estradiol
+1103,Estazolam,Estazolam
+1104,Estrace*,Estradiol
+1105,Estradiol (Once Weekly),Estradiol
+1106,Estradiol (Twice Weekly),Estradiol
+1107,Estradiol Valerate,Estradiol Valerate
+1108,Estradiol*,Estradiol
+1109,Estradiol-Norethindrone Acetat,Estradiol/Norethindrone Acet
+1110,Estring,Estradiol
+1111,Estrogel,Estradiol
+1112,Eszopiclone,Eszopiclone
+1113,Ethacrynate Sodium,Ethacrynate Sodium
+1114,Ethacrynic Acid,Ethacrynic Acid
+1115,Ethambutol HCl,Ethambutol HCl
+1116,Ethosuximide,Ethosuximide
+1117,Ethynodiol-Ethinyl Estradiol,Ethynodiol D-Ethinyl Estradiol
+1118,Etodolac,Etodolac
+1119,Etodolac ER,Etodolac
+1120,Etonogestrel-Ethinyl Estradiol,Etonogestrel/Ethinyl Estradiol
+1121,Etopophos,Etoposide Phosphate
+1122,Etoposide*,Etoposide
+1123,Etravirine,Etravirine
+1124,Eucrisa,Crisaborole
+1125,Eulexin,Flutamide
+1126,Euthyrox,Levothyroxine Sodium
+1127,Evamist,Estradiol
+1128,Evekeo,Amphetamine Sulfate
+1129,Evenity,Romosozumab-Aqqg
+1130,Evenity (2 Syringes),Romosozumab-Aqqg
+1131,Everolimus,Everolimus
+1132,Evista,Raloxifene HCl
+1133,Evkeeza,Evinacumab-Dgnb
+1134,Evotaz,Atazanavir Sulfate/Cobicistat
+1135,Evoxac,Cevimeline HCl
+1136,Evrysdi,Risdiplam
+1137,Excilon,Non-Adherent Bandage
+1138,Exelderm,Sulconazole Nitrate
+1139,Exelon,Rivastigmine
+1140,Exemestane,Exemestane
+1141,Exforge,Amlodipine Besylate/Valsartan
+1142,Exforge HCT,Amlodipine/Valsartan/HCThiazid
+1143,Exjade,Deferasirox
+1144,Exkivity,Mobocertinib Succinate
+1145,Exondys-51,Eteplirsen
+1146,Exservan,Riluzole
+1147,Extavia,Interferon Beta-1b
+1148,Eylea,Aflibercept
+1149,Eylea Hd,Aflibercept
+1150,Eysuvis,Loteprednol Etabonate
+1151,Ezallor Sprinkle,Rosuvastatin Calcium
+1152,Ezetimibe,Ezetimibe
+1153,Ezetimibe-Simvastatin,Ezetimibe/Simvastatin
+1154,Fabhalta,Iptacopan HCl
+1155,Fabior,Tazarotene
+1156,Fabrazyme,Agalsidase Beta
+1157,Falmina,Levonorgestrel/Ethin.Estradiol
+1158,Famciclovir,Famciclovir
+1159,Famotidine,"Famotidine In NaCl,Iso-Osm/PF"
+1160,Famotidine,Famotidine/PF
+1161,Famotidine*,Famotidine
+1162,Fanapt,Iloperidone
+1163,Fareston,Toremifene Citrate
+1164,Farxiga,Dapagliflozin Propanediol
+1165,Fasenra,Benralizumab
+1166,Fasenra Pen,Benralizumab
+1167,Faslodex,Fulvestrant
+1168,Febuxostat,Febuxostat
+1169,Felbamate,Felbamate
+1170,Felbatol,Felbamate
+1171,Felodipine ER,Felodipine
+1172,Femara,Letrozole
+1173,Femring,Estradiol Acetate
+1174,Fenofibrate,Fenofibrate
+1175,Fenofibrate,Fenofibrate Nanocrystallized
+1176,Fenofibrate,"Fenofibrate,Micronized"
+1177,Fenofibric Acid,Fenofibric Acid (Choline)
+1178,Fenoprofen Calcium,Fenoprofen Calcium
+1179,Fentanyl,Fentanyl
+1180,Fentanyl Citrate,Fentanyl Citrate
+1181,Fentanyl Citrate*,Fentanyl Citrate/PF
+1182,Fentora,Fentanyl Citrate
+1183,Ferriprox,Deferiprone
+1184,Ferriprox (2 Times A Day),Deferiprone
+1185,Ferriprox (3 Times A Day),Deferiprone
+1186,Fesoterodine Fumarate ER,Fesoterodine Fumarate
+1187,Fetroja,Cefiderocol Sulfate Tosylate
+1188,Fetzima,Levomilnacipran HCl
+1189,Fiasp,Insulin Aspart (Niacinamide)
+1190,Fiasp Flextouch,Insulin Aspart (Niacinamide)
+1191,Fiasp Penfill,Insulin Aspart (Niacinamide)
+1192,Fiasp Pumpcart,Insulin Aspart/B3/Pump Cart
+1193,Filspari,Sparsentan
+1194,Filsuvez,Birch Bark Extract
+1195,Finacea,Azelaic Acid
+1196,Finasteride,Finasteride
+1197,Fingolimod,Fingolimod HCl
+1198,Fintepla,Fenfluramine HCl
+1199,Finzala,Norethindrone-E.Estradiol-Iron
+1200,Fioricet,Butalb/Acetaminophen/Caffeine
+1201,Fioricet With Codeine,Butalbit/Acetamin/Caff/Codeine
+1202,Firazyr,Icatibant Acetate
+1203,Firdapse,Amifampridine Phosphate
+1204,Firmagon,Degarelix Acetate
+1205,Firvanq,Vancomycin HCl
+1206,Flac Otic Oil,Fluocinolone Acetonide Oil
+1207,Flagyl,Metronidazole
+1208,Flarex,Fluorometholone Acetate
+1209,Flavoxate HCl,Flavoxate HCl
+1210,Flecainide Acetate,Flecainide Acetate
+1211,Flector,Diclofenac Epolamine
+1212,Fleqsuvy,Baclofen
+1213,Flexbumin,Albumin Human
+1214,Flolipid,Simvastatin
+1215,Flomax,Tamsulosin HCl
+1216,Flovent Diskus,Fluticasone Propionate
+1217,Flovent HFA,Fluticasone Propionate
+1218,Fluconazole,Fluconazole
+1219,Fluconazole-NaCl,"Fluconazole In NaCl,Iso-Osm"
+1220,Flucytosine,Flucytosine
+1221,Fludrocortisone Acetate,Fludrocortisone Acetate
+1222,Flumazenil,Flumazenil
+1223,Flunisolide,Flunisolide
+1224,Fluocinolone Acetonide,Fluocinolone Acetonide
+1225,Fluocinolone Acetonide,Fluocinolone/Shower Cap
+1226,Fluocinolone Acetonide Oil,Fluocinolone Acetonide Oil
+1227,Fluocinonide,Fluocinonide
+1228,Fluocinonide-E,Fluocinonide/Emollient Base
+1229,Fluoride,Fluoride (Sodium)
+1230,Fluoridex,Fluoride (Sodium)
+1231,Fluorometholone,Fluorometholone
+1232,Fluorouracil*,Fluorouracil
+1233,Fluoxetine Dr,Fluoxetine HCl
+1234,Fluoxetine HCl,Fluoxetine HCl
+1235,Fluphenazine Decanoate,Fluphenazine Decanoate
+1236,Fluphenazine HCl*,Fluphenazine HCl
+1237,Flurandrenolide,Flurandrenolide
+1238,Flurazepam HCl,Flurazepam HCl
+1239,Flurbiprofen,Flurbiprofen
+1240,Flurbiprofen Sodium,Flurbiprofen Sodium
+1241,Fluticasone Propionate HFA,Fluticasone Propionate
+1242,Fluticasone Propionate*,Fluticasone Propionate
+1243,Fluticasone-Salmeterol,Fluticasone Propion/Salmeterol
+1244,Fluticasone-Salmeterol HFA,Fluticasone Propion/Salmeterol
+1245,Fluticasone-Vilanterol,Fluticasone/Vilanterol
+1246,Fluvastatin ER,Fluvastatin Sodium
+1247,Fluvastatin Sodium,Fluvastatin Sodium
+1248,Fluvoxamine Maleate,Fluvoxamine Maleate
+1249,Fluvoxamine Maleate ER,Fluvoxamine Maleate
+1250,Fml,Fluorometholone
+1251,Fml Forte,Fluorometholone
+1252,Focalin,Dexmethylphenidate HCl
+1253,Focalin XR,Dexmethylphenidate HCl
+1254,Folic Acid*,Folic Acid
+1255,Folivane-Ob,Mvn-Min 74/Iron Fum/Iron/FA
+1256,Fondaparinux Sodium,Fondaparinux Sodium
+1257,Forfivo XL,Bupropion HCl
+1258,Formoterol Fumarate,Formoterol Fumarate
+1259,Forteo,Teriparatide
+1260,Fosamax,Alendronate Sodium
+1261,Fosamax Plus D,Alendronate Sodium/Vitamin D3
+1262,Fosamprenavir Calcium,Fosamprenavir Calcium
+1263,Fosaprepitant Dimeglumine,Fosaprepitant Dimeglumine
+1264,Foscarnet Sodium,Foscarnet Sodium
+1265,Fosfomycin Tromethamine,Fosfomycin Tromethamine
+1266,Fosinopril Sodium,Fosinopril Sodium
+1267,Fosinopril-Hydrochlorothiazide,Fosinopril/Hydrochlorothiazide
+1268,Fosphenytoin Sodium,Fosphenytoin Sodium
+1269,Fosrenol,Lanthanum Carbonate
+1270,Fotivda,Tivozanib HCl
+1271,Fragmin,"Dalteparin Sodium,Porcine"
+1272,Freestyle Libre 3 Sensor,Blood-Glucose Sensor
+1273,Frova,Frovatriptan Succinate
+1274,Frovatriptan Succinate,Frovatriptan Succinate
+1275,Fruzaqla,Fruquintinib
+1276,Fulphila,PEGfilgrastim-Jmdb
+1277,Fulvestrant,Fulvestrant
+1278,Furoscix,Furosemide
+1279,Furosemide*,Furosemide
+1280,Fuzeon,Enfuvirtide
+1281,Fyavolv,Norethindrone Ac/Eth Estradiol
+1282,Fycompa,Perampanel
+1283,Fylnetra,PEGfilgrastim-Pbbk
+1284,Gabapentin,Gabapentin
+1285,Gabapentin ER,Gabapentin
+1286,Gablofen,Baclofen
+1287,Galafold,Migalastat HCl
+1288,Galantamine ER,Galantamine HBr
+1289,Galantamine HBr,Galantamine HBr
+1290,Galantamine Hydrobromide,Galantamine HBr
+1291,Gallifrey,Norethindrone Acetate
+1292,Gamastan,Immune Globul G (IgG)/Glycine
+1293,Gammagard Liquid,Immun Glob G(IgG)/Gly/IgA Ov50
+1294,Gammagard S-D,Immun Glob G/Gly/Gluc/IgA 0-50
+1295,Gammaked,Immune Globul G/Gly/IgA Avg 46
+1296,Gammaplex,Immun Glob G(IgG)/Gly/IgA 0-50
+1297,Gammaplex,Immun Glob G/Sorb/Gly/IgA 0-50
+1298,Gamunex-C,Immune Globul G/Gly/IgA Avg 46
+1299,Ganciclovir Sodium,Ganciclovir Sodium
+1300,Gardasil 9,HPv Vaccine 9-Valent/PF
+1301,Gastrocrom,Cromolyn Sodium
+1302,Gatifloxacin,Gatifloxacin
+1303,Gattex,Teduglutide
+1304,Gauze Bandage,Gauze Bandage
+1305,Gauze Pad,Gauze Bandage
+1306,Gauze Pads,Gauze Bandage
+1307,Gavilyte-C,"PEG3350/Sod Sulf,Bicarb,Cl/KCl"
+1308,Gavilyte-G,"PEG3350/Sod Sulf,Bicarb,Cl/KCl"
+1309,Gavilyte-N,Sodium Chloride/NaHCO3/KCl/PEG
+1310,Gavreto,Pralsetinib
+1311,Gazyva,Obinutuzumab
+1312,Gefitinib,Gefitinib
+1313,Gelnique,Oxybutynin Chloride
+1314,Gemcitabine HCl,Gemcitabine HCl
+1315,Gemfibrozil,Gemfibrozil
+1316,Gemmily,Norethindrone-E.Estradiol-Iron
+1317,Gemtesa,Vibegron
+1318,Generlac,Lactulose
+1319,Gengraf,"Cyclosporine, Modified"
+1320,Genotropin,Somatropin
+1321,Gentak,Gentamicin Sulfate
+1322,Gentamicin Sulfate,Gentamicin Sulfate/PF
+1323,Gentamicin Sulfate In Ns,"Gentamicin In NaCl, Iso-Osm"
+1324,Gentamicin Sulfate*,Gentamicin Sulfate
+1325,Genvoya,Elviteg/Cob/Emtri/Tenof Alafen
+1326,Geodon,Ziprasidone HCl
+1327,Geodon,Ziprasidone Mesylate
+1328,Gilenya,Fingolimod HCl
+1329,Gilotrif,Afatinib Dimaleate
+1330,Gimoti,Metoclopramide HCl
+1331,Givlaari,Givosiran Sodium
+1332,Glassia,Alpha-1-Proteinase Inhibitor
+1333,Glatiramer Acetate,Glatiramer Acetate
+1334,Glatopa,Glatiramer Acetate
+1335,Gleevec,Imatinib Mesylate
+1336,Gleostine,Lomustine
+1337,Glimepiride,Glimepiride
+1338,Glipizide,Glipizide
+1339,Glipizide ER,Glipizide
+1340,Glipizide XL,Glipizide
+1341,Glipizide-Metformin,Glipizide/Metformin HCl
+1342,Gloperba,Colchicine
+1343,Glucagen,Glucagon
+1344,Glucagon Emergency Kit,Glucagon
+1345,Glucagon Emergency Kit,Glucagon HCl
+1346,Glucotrol XL,Glipizide
+1347,Glumetza,Metformin HCl
+1348,Glyburide,Glyburide
+1349,Glyburide Micronized,"Glyburide,Micronized"
+1350,Glyburide-Metformin HCl,Glyburide/Metformin HCl
+1351,Glycate,Glycopyrrolate
+1352,Glycopyrrolate*,Glycopyrrolate
+1353,Glydo,Lidocaine HCl
+1354,Glyxambi,Empagliflozin/Linagliptin
+1355,Gocovri,Amantadine HCl
+1356,Golytely,"PEG3350/Sod Sulf,Bicarb,Cl/KCl"
+1357,Gralise,Gabapentin
+1358,Granisetron HCl,Granisetron HCl/PF
+1359,Granisetron HCl*,Granisetron HCl
+1360,Granix,Tbo-Filgrastim
+1361,Grastek,"Grass Pollen-Timothy, Standard"
+1362,Griseofulvin,"Griseofulvin, Microsize"
+1363,Griseofulvin Ultramicrosize,Griseofulvin Ultramicrosize
+1364,Guanfacine HCl,Guanfacine HCl
+1365,Guanfacine HCl ER,Guanfacine HCl
+1366,Gvoke,Glucagon
+1367,Gvoke Hypopen 1-Pack,Glucagon
+1368,Gvoke Hypopen 2-Pack,Glucagon
+1369,Gvoke PFS 1-Pack Syringe,Glucagon
+1370,Gvoke PFS 2-Pack Syringe,Glucagon
+1371,Gynazole 1,Butoconazole Nitrate
+1372,Hadlima,Adalimumab-Bwwd
+1373,Hadlima Pushtouch,Adalimumab-Bwwd
+1374,Hadlima(Cf),Adalimumab-Bwwd
+1375,Hadlima(Cf) Pushtouch,Adalimumab-Bwwd
+1376,Haegarda,C1 Esterase Inhibitor
+1377,Hailey,Norethindrone Ac/Eth Estradiol
+1378,Hailey 24 Fe,Norethindrone-E.Estradiol-Iron
+1379,Hailey Fe,Norethindrone-E.Estradiol-Iron
+1380,Halaven,Eribulin Mesylate
+1381,Halcinonide,Halcinonide
+1382,Halcion,Triazolam
+1383,Haldol Decanoate 100,Haloperidol Decanoate
+1384,Haldol Decanoate 50,Haloperidol Decanoate
+1385,Halobetasol Propionate,Halobetasol Propionate
+1386,Haloette,Etonogestrel/Ethinyl Estradiol
+1387,Haloperidol,Haloperidol
+1388,Haloperidol Decanoate,Haloperidol Decanoate
+1389,Haloperidol Decanoate 100,Haloperidol Decanoate
+1390,Haloperidol Lactate*,Haloperidol Lactate
+1391,Harvoni,Ledipasvir/Sofosbuvir
+1392,Havrix,Hepatitis A Virus Vaccine/PF
+1393,Healthwise Pen Needle,"Pen Needle, Diabetic"
+1394,Heather,Norethindrone
+1395,Hemady,Dexamethasone
+1396,Heparin Sodium,"Heparin Sodium,Porcine"
+1397,Heparin Sodium In 0.45% NaCl,"Heparin Sod,Pork In 0.45% NaCl"
+1398,Heparin Sodium*,"Heparin Sodium,Porcine/PF"
+1399,Heplisav-B,Hepatitis B Vaccine/Cpg1018/PF
+1400,Herceptin,Trastuzumab
+1401,Herceptin Hylecta,Trastuzumab-Hyaluronidase-Oysk
+1402,Herzuma,Trastuzumab-Pkrb
+1403,Hetlioz,Tasimelteon
+1404,Hetlioz Lq,Tasimelteon
+1405,Hiberix,Haemoph B Poly Conj-Tet Tox/PF
+1406,Hizentra,Immun Glob G(IgG)/Pro/IgA 0-50
+1407,Horizant,Gabapentin Enacarbil
+1408,Hulio(Cf),Adalimumab-Fkjp
+1409,Hulio(Cf) Pen,Adalimumab-Fkjp
+1410,Humalog,Insulin Lispro
+1411,Humalog Junior Kwikpen,Insulin Lispro
+1412,Humalog Kwikpen U-100,Insulin Lispro
+1413,Humalog Kwikpen U-200,Insulin Lispro
+1414,Humalog Mix 50-50,Insulin Lispro Protamin/Lispro
+1415,Humalog Mix 50-50 Kwikpen,Insulin Lispro Protamin/Lispro
+1416,Humalog Mix 75-25,Insulin Lispro Protamin/Lispro
+1417,Humalog Mix 75-25 Kwikpen,Insulin Lispro Protamin/Lispro
+1418,Humalog Tempo Pen U-100,Insulin Lispro
+1419,Humatin,Paromomycin Sulfate
+1420,Humatrope,Somatropin
+1421,Humira,Adalimumab
+1422,Humira Pen,Adalimumab
+1423,Humira(Cf),Adalimumab
+1424,Humira(Cf) Pen,Adalimumab
+1425,Humira(Cf) Pen Crohn'S-Uc-Hs,Adalimumab
+1426,Humira(Cf) Pen Psor-Uv-Adol Hs,Adalimumab
+1427,Humulin 70-30,Insulin NPh Hum/Reg Insulin Hm
+1428,Humulin 70/30 Kwikpen,Insulin NPh Hum/Reg Insulin Hm
+1429,Humulin N,Insulin NPh Human Isophane
+1430,Humulin N Kwikpen,Insulin NPh Human Isophane
+1431,Humulin R,"Insulin Regular, Human"
+1432,Humulin R U-500,"Insulin Regular, Human"
+1433,Humulin R U-500 Kwikpen,"Insulin Regular, Human"
+1434,Hydralazine HCl*,Hydralazine HCl
+1435,Hydrea,Hydroxyurea
+1436,Hydrochlorothiazide,Hydrochlorothiazide
+1437,Hydrocodone Bitartrate ER,Hydrocodone Bitartrate
+1438,Hydrocodone-Acetaminophen,Hydrocodone/Acetaminophen
+1439,Hydrocodone-Chlorpheniramne ER,Hydrocodone/Chlorphen P-Stirex
+1440,Hydrocodone-Homatropine Mbr,Hydrocodone Bit/Homatrop Me-Br
+1441,Hydrocodone-Ibuprofen,Hydrocodone/Ibuprofen
+1442,Hydrocortisone Acetate,Hydrocortisone Acetate
+1443,Hydrocortisone Butyrate,Hydrocortisone Butyrate
+1444,Hydrocortisone Butyrate,Hydrocortisone Butyrate/Emoll
+1445,Hydrocortisone Sod Succinate,Hydrocortisone Sod Succinate
+1446,Hydrocortisone Valerate,Hydrocortisone Valerate
+1447,Hydrocortisone*,Hydrocortisone
+1448,Hydrocortisone-Acetic Acid,Hydrocortisone/Acetic Acid
+1449,Hydrocortisone-Pramoxine,Hydrocortisone/Pramoxine
+1450,Hydromet,Hydrocodone Bit/Homatrop Me-Br
+1451,Hydromorphone ER,Hydromorphone HCl
+1452,Hydromorphone HCl,Hydromorphone HCl/PF
+1453,Hydromorphone HCl*,Hydromorphone HCl
+1454,Hydroxychloroquine Sulfate,Hydroxychloroquine Sulfate
+1455,Hydroxyurea,Hydroxyurea
+1456,Hydroxyzine HCl*,Hydroxyzine HCl
+1457,Hydroxyzine Pamoate,Hydroxyzine Pamoate
+1458,Hyftor,Sirolimus
+1459,Hyoscyamine Sulfate ER,Hyoscyamine Sulfate
+1460,Hyoscyamine Sulfate*,Hyoscyamine Sulfate
+1461,Hyqvia,"IgG/Hyaluronidase,Recombinant"
+1462,Hyrimoz Pen,Adalimumab-Adaz
+1463,Hyrimoz(Cf),Adalimumab-Adaz
+1464,Hyrimoz(Cf) Pen,Adalimumab-Adaz
+1465,Hyrimoz(Cf) Pen Crohn-Uc Start,Adalimumab-Adaz
+1466,Hyrimoz(Cf) Pen Psoriasis,Adalimumab-Adaz
+1467,Hysingla ER,Hydrocodone Bitartrate
+1468,Hyzaar,Losartan/Hydrochlorothiazide
+1469,IVabradine HCl,IVabradine HCl
+1470,IVermectin*,IVermectin
+1471,Ibandronate Sodium*,Ibandronate Sodium
+1472,Ibrance,Palbociclib
+1473,Ibsrela,Tenapanor HCl
+1474,Ibu,Ibuprofen
+1475,Ibuprofen,Ibuprofen
+1476,Ibuprofen-Famotidine,Ibuprofen/FAmotidine
+1477,Icatibant,Icatibant Acetate
+1478,Iclusig,Ponatinib HCl
+1479,Icosapent Ethyl,Icosapent Ethyl
+1480,Idacio(Cf) (2 Pack),Adalimumab-Aacf
+1481,Idacio(Cf) Pen (2 Pack),Adalimumab-Aacf
+1482,Idhifa,Enasidenib Mesylate
+1483,Igalmi,Dexmedetomidine HCl
+1484,Ilaris,Canakinumab/PF
+1485,Ilevro,Nepafenac
+1486,Ilumya,Tildrakizumab-Asmn
+1487,Imatinib Mesylate,Imatinib Mesylate
+1488,Imbruvica,Ibrutinib
+1489,Imdelltra,Tarlatamab-Dlle
+1490,Imfinzi,Durvalumab
+1491,Imipenem-Cilastatin Sodium,Imipenem/Cilastatin Sodium
+1492,Imipramine HCl,Imipramine HCl
+1493,Imipramine Pamoate,Imipramine Pamoate
+1494,Imiquimod,Imiquimod
+1495,Imitrex,Sumatriptan
+1496,Imitrex*,Sumatriptan Succinate
+1497,Imjudo,Tremelimumab-Actl
+1498,Imovax Rabies Vaccine,"Rabies Vacc, Human Diploid/PF"
+1499,Impavido,Miltefosine
+1500,Imuran,Azathioprine
+1501,Imvexxy,Estradiol
+1502,Inbrija,Levodopa
+1503,Incassia,Norethindrone
+1504,Incontrol Pen Needle,"Pen Needle, Diabetic"
+1505,Incruse Ellipta,Umeclidinium Bromide
+1506,Indapamide,Indapamide
+1507,Inderal La,Propranolol HCl
+1508,Inderal XL,Propranolol HCl
+1509,Indocin*,Indomethacin
+1510,Indomethacin ER,Indomethacin
+1511,Indomethacin*,Indomethacin
+1512,Infanrix DTaP,"Diph,Pertuss(Acell),Tet Ped/PF"
+1513,Inflectra,Infliximab-Dyyb
+1514,Infliximab,Infliximab
+1515,Ingrezza,Valbenazine Tosylate
+1516,Ingrezza Initiation Pk(Tardiv),Valbenazine Tosylate
+1517,Ingrezza Sprinkle,Valbenazine Tosylate
+1518,Inlyta,Axitinib
+1519,Innopran XL,Propranolol HCl
+1520,Inpefa,Sotagliflozin
+1521,Inpen (For Humalog),"Insulin Pen,Reusable,Bt Lispro"
+1522,Inpen (For Novolog Or Fiasp),"Insulin Pen,Reusable,Bt,Aspart"
+1523,Inqovi,Decitabine/Cedazuridine
+1524,Inrebic,Fedratinib Dihydrochloride
+1525,Inspra,Eplerenone
+1526,Insulin Aspart,Insulin Aspart
+1527,Insulin Aspart Flexpen,Insulin Aspart
+1528,Insulin Aspart Penfill,Insulin Aspart
+1529,Insulin Aspart Prot Mix 70-30,Insulin Aspart Prot/Insuln Asp
+1530,Insulin Degludec,Insulin Degludec
+1531,Insulin Degludec Pen (U-100),Insulin Degludec
+1532,Insulin Degludec Pen (U-200),Insulin Degludec
+1533,Insulin Glargine,"Insulin Glargine,Hum.Rec.Anlog"
+1534,Insulin Glargine Max Solostar,"Insulin Glargine,Hum.Rec.Anlog"
+1535,Insulin Glargine Solostar,"Insulin Glargine,Hum.Rec.Anlog"
+1536,Insulin Glargine-Yfgn,Insulin Glargine-Yfgn
+1537,Insulin Lispro,Insulin Lispro
+1538,Insulin Lispro Junior Kwikpen,Insulin Lispro
+1539,Insulin Lispro Kwikpen U-100,Insulin Lispro
+1540,Insulin Lispro Protamine Mix,Insulin Lispro Protamin/Lispro
+1541,Insulin Pen Needle,"Pen Needle, Diabetic"
+1542,Insulin Syringe,"Syrge-Ndl,Ins 0.3 Ml Half Mark"
+1543,Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+1544,Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+1545,Insulin Syringe,"Syringe,Insulin,Needless 1 Ml"
+1546,Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+1547,Insulin Syringe U-500,"Syringe,Insul U-500,Ndl,0.5ml"
+1548,Insumed,"Syring-Needl,Disp,Insul,0.3 Ml"
+1549,Insupen,"Pen Needle, Diabetic"
+1550,Insupen Pen Needle,"Pen Needle, Diabetic"
+1551,Intelence,Etravirine
+1552,Intralipid,Fat Emulsions
+1553,Intrarosa,Prasterone (Dhea)
+1554,Intuniv,Guanfacine HCl
+1555,Invanz,Ertapenem Sodium
+1556,Invega,Paliperidone
+1557,Invega Hafyera,Paliperidone Palmitate
+1558,Invega Sustenna,Paliperidone Palmitate
+1559,Invega Trinza,Paliperidone Palmitate
+1560,Inveltys,Loteprednol Etabonate
+1561,Invokamet,Canagliflozin/Metformin HCl
+1562,Invokamet XR,Canagliflozin/Metformin HCl
+1563,Invokana,Canagliflozin
+1564,Iopidine,Apraclonidine HCl
+1565,Ipol,"Poliomyelitis Vaccine, Killed"
+1566,Ipratropium Bromide*,Ipratropium Bromide
+1567,Ipratropium-Albuterol,Ipratropium/Albuterol Sulfate
+1568,Iqirvo,Elafibranor
+1569,Irbesartan,Irbesartan
+1570,Irbesartan-Hydrochlorothiazide,Irbesartan/Hydrochlorothiazide
+1571,Iressa,Gefitinib
+1572,Irinotecan HCl,Irinotecan HCl
+1573,Isentress,Raltegravir Potassium
+1574,Isentress Hd,Raltegravir Potassium
+1575,Isibloom,Desogestrel-Ethinyl Estradiol
+1576,Isoniazid,Isoniazid
+1577,Isordil,Isosorbide Dinitrate
+1578,Isordil Titradose,Isosorbide Dinitrate
+1579,Isosorbide Dinit-Hydralazine,Isosorbide Dinit/Hydralazine
+1580,Isosorbide Dinitrate,Isosorbide Dinitrate
+1581,Isosorbide Mononitrate,Isosorbide Mononitrate
+1582,Isosorbide Mononitrate ER,Isosorbide Mononitrate
+1583,Isotretinoin,Isotretinoin
+1584,Isradipine,Isradipine
+1585,Istalol,Timolol Maleate
+1586,Isturisa,Osilodrostat Phosphate
+1587,Itovebi,Inavolisib
+1588,Itraconazole,Itraconazole
+1589,Ixchiq,"Chikungunya Vaccine, Live/PF"
+1590,Ixiaro,Japanese Encephalitis Vacc/PF
+1591,Iyuzeh,Latanoprost/PF
+1592,Izervay,Avacincaptad PEGol Sodium/PF
+1593,Jadenu,Deferasirox
+1594,Jadenu Sprinkle,Deferasirox
+1595,Jaimiess,L-Norgest/E.Estradiol-E.Estrad
+1596,Jakafi,Ruxolitinib Phosphate
+1597,Jalyn,Dutasteride/Tamsulosin HCl
+1598,Jantoven,Warfarin Sodium
+1599,Janumet,Sitagliptin Phos/Metformin HCl
+1600,Janumet XR,Sitagliptin Phos/Metformin HCl
+1601,Januvia,Sitagliptin Phosphate
+1602,Jardiance,Empagliflozin
+1603,Jasmiel,Ethinyl Estradiol/Drospirenone
+1604,Jatenzo,Testosterone Undecanoate
+1605,Javygtor,Sapropterin Dihydrochloride
+1606,Jaypirca,Pirtobrutinib
+1607,Jemperli,Dostarlimab-Gxly
+1608,Jencycla,Norethindrone
+1609,Jentadueto,Linagliptin/Metformin HCl
+1610,Jentadueto XR,Linagliptin/Metformin HCl
+1611,Jesduvroq,Daprodustat
+1612,Jevtana,Cabazitaxel
+1613,Jinteli,Norethindrone Ac/Eth Estradiol
+1614,Joenja,Leniolisib Phosphate
+1615,Jolessa,Levonorgestrel/Ethin.Estradiol
+1616,Jornay PM,Methylphenidate HCl
+1617,Joyeaux,Levonorgest/Eth.Estradiol/Iron
+1618,Jublia,Efinaconazole
+1619,Juleber,Desogestrel-Ethinyl Estradiol
+1620,Juluca,Dolutegravir/Rilpivirine
+1621,Junel,Norethindrone Ac/Eth Estradiol
+1622,Junel Fe,Norethindrone-E.Estradiol-Iron
+1623,Junel Fe 24,Norethindrone-E.Estradiol-Iron
+1624,Just Right 5000,Fluoride (Sodium)
+1625,Juxtapid,Lomitapide Mesylate
+1626,Jynarque,Tolvaptan
+1627,Jynneos,Smallpox And Mpox Live Vacc/PF
+1628,Jynneos (National Stockpile),Smallpox And Mpox Live Vacc/PF
+1629,K-Phos No.2,"Sod Phos,M-B/K Phos,Monob"
+1630,K-Phos Original,"Potassium Phosphate,Monobasic"
+1631,K-Tab ER,Potassium Chloride
+1632,KCl-D5W-0.45% NaCl,Potassium Chloride/D5-0.45NaCl
+1633,KCl-D5W-0.9% NaCl,Potassium Chloride/D5-0.9%NaCl
+1634,Kadcyla,Ado-Trastuzumab Emtansine
+1635,Kaitlib Fe,Noreth-Ethinyl Estradiol/Iron
+1636,Kalbitor,Ecallantide
+1637,Kaletra,Lopinavir/Ritonavir
+1638,Kalydeco,IVacaftor
+1639,Kanjinti,Trastuzumab-Anns
+1640,Kapspargo Sprinkle,Metoprolol Succinate
+1641,Kariva,Desog-E.Estradiol/E.Estradiol
+1642,Katerzia,Amlodipine Benzoate
+1643,Kazano,Alogliptin Benz/Metformin HCl
+1644,Kelnor 1-35,Ethynodiol D-Ethinyl Estradiol
+1645,Kelnor 1-50,Ethynodiol D-Ethinyl Estradiol
+1646,Kenalog-10,Triamcinolone Acetonide
+1647,Kenalog-40,Triamcinolone Acetonide
+1648,Kenalog-80,Triamcinolone Acetonide
+1649,Keppra XR,Levetiracetam
+1650,Keppra*,Levetiracetam
+1651,Kerendia,Finerenone
+1652,Kesimpta Pen,Ofatumumab
+1653,Ketoconazole*,Ketoconazole
+1654,Ketodan,Ketoconazole
+1655,Ketoprofen,Ketoprofen
+1656,Ketorolac Tromethamine*,Ketorolac Tromethamine
+1657,Keveyis,Dichlorphenamide
+1658,Kevzara,Sarilumab
+1659,Keytruda,Pembrolizumab
+1660,Kimyrsa,Oritavancin Diphosphate
+1661,Kineret,Anakinra
+1662,Kinrix,"Diph,Pertus(Acel),Tet,Polio/PF"
+1663,Kionex,Sodium Polystyrene Sulfon/Sorb
+1664,Kisqali,Ribociclib Succinate
+1665,Kisqali Femara Co-Pack,Ribociclib Succinate/Letrozole
+1666,Kisunla,Donanemab-Azbt
+1667,Klayesta,Nystatin
+1668,Klisyri,Tirbanibulin
+1669,Klonopin,Clonazepam
+1670,Klor-Con,Potassium Chloride
+1671,Klor-Con 10,Potassium Chloride
+1672,Klor-Con 8,Potassium Chloride
+1673,Klor-Con M10,Potassium Chloride
+1674,Klor-Con M15,Potassium Chloride
+1675,Klor-Con M20,Potassium Chloride
+1676,Klor-Con-Ef,Potassium Bicarbonate/Cit Ac
+1677,Kloxxado,Naloxone HCl
+1678,Kombiglyze XR,Saxagliptin HCl/Metformin HCl
+1679,Konvomep,Omeprazole/Sodium Bicarbonate
+1680,Korlym,Mifepristone
+1681,Koselugo,Selumetinib Sulfate
+1682,Krazati,Adagrasib
+1683,Kristalose,Lactulose
+1684,Krystexxa,PEGloticase
+1685,Kurvelo,Levonorgestrel/Ethin.Estradiol
+1686,Kuvan,Sapropterin Dihydrochloride
+1687,Kyleena,Levonorgestrel
+1688,Kyprolis,Carfilzomib
+1689,L-Glutamine,Glutamine
+1690,Labetalol HCl*,Labetalol HCl
+1691,Lacosamide*,Lacosamide
+1692,Lactated Ringers*,"Ringer'S Solution,Lactated"
+1693,Lactulose,Lactulose
+1694,Lagevrio (Eua),Molnupiravir
+1695,Lamictal,Lamotrigine
+1696,Lamictal (Orange),Lamotrigine
+1697,Lamictal ODT,Lamotrigine
+1698,Lamictal XR,Lamotrigine
+1699,Lamivudine,Lamivudine
+1700,Lamivudine Hbv,Lamivudine
+1701,Lamivudine-Zidovudine,Lamivudine/Zidovudine
+1702,Lamotrigine,Lamotrigine
+1703,Lamotrigine (Blue),Lamotrigine
+1704,Lamotrigine (Green),Lamotrigine
+1705,Lamotrigine (Orange),Lamotrigine
+1706,Lamotrigine ER,Lamotrigine
+1707,Lamotrigine ODT,Lamotrigine
+1708,Lamotrigine ODT (Orange),Lamotrigine
+1709,Lanoxin*,Digoxin
+1710,Lanreotide Acetate,Lanreotide Acetate
+1711,Lansoprazol-Amoxicil-Clarithro,Lansoprazole/Amoxiciln/Clarith
+1712,Lansoprazole,Lansoprazole
+1713,Lanthanum Carbonate,Lanthanum Carbonate
+1714,Lantus,"Insulin Glargine,Hum.Rec.Anlog"
+1715,Lantus Solostar,"Insulin Glargine,Hum.Rec.Anlog"
+1716,Lapatinib,Lapatinib Ditosylate
+1717,Larin,Norethindrone Ac/Eth Estradiol
+1718,Larin 24 Fe,Norethindrone-E.Estradiol-Iron
+1719,Larin Fe,Norethindrone-E.Estradiol-Iron
+1720,Lasix,Furosemide
+1721,Latanoprost,Latanoprost
+1722,Latuda,Lurasidone HCl
+1723,Layolis Fe,Noreth-Ethinyl Estradiol/Iron
+1724,Lazcluze,Lazertinib Mesylate
+1725,Ledipasvir-Sofosbuvir,Ledipasvir/Sofosbuvir
+1726,Leflunomide,Leflunomide
+1727,Lenalidomide,Lenalidomide
+1728,Lenvima,Lenvatinib Mesylate
+1729,Leqembi,Lecanemab-Irmb
+1730,Leqvio,Inclisiran Sodium
+1731,Lescol XL,Fluvastatin Sodium
+1732,Lessina,Levonorgestrel/Ethin.Estradiol
+1733,Letairis,Ambrisentan
+1734,Letrozole,Letrozole
+1735,Leucovorin Calcium*,Leucovorin Calcium
+1736,Leukeran,Chlorambucil
+1737,Leukine,Sargramostim
+1738,Leuprolide Acetate,Leuprolide Acetate
+1739,Leuprolide Depot,Leuprolide Acetate
+1740,Levalbuterol Concentrate,Levalbuterol HCl
+1741,Levalbuterol HCl,Levalbuterol HCl
+1742,Levalbuterol Tartrate HFA,Levalbuterol Tartrate
+1743,Levemir,Insulin Detemir
+1744,Levemir Flexpen,Insulin Detemir
+1745,Levemir Flextouch,Insulin Detemir
+1746,Levetiracetam ER,Levetiracetam
+1747,Levetiracetam*,Levetiracetam
+1748,Levetiracetam-NaCl,Levetiracetam In NaCl (Iso-Os)
+1749,Levo-T,Levothyroxine Sodium
+1750,Levobunolol HCl,Levobunolol HCl
+1751,Levocarnitine,Levocarnitine (With Sugar)
+1752,Levocarnitine SF,Levocarnitine
+1753,Levocarnitine*,Levocarnitine
+1754,Levocetirizine Dihydrochloride,Levocetirizine Dihydrochloride
+1755,Levofloxacin*,Levofloxacin
+1756,Levofloxacin-D5W,Levofloxacin In Dextrose 5 %
+1757,Levoleucovorin Calcium,Levoleucovorin Calcium
+1758,Levonest,Levonorgestrel/Ethin.Estradiol
+1759,Levonorg-Eth Estrad Eth Estrad,L-Norgest/E.Estradiol-E.Estrad
+1760,Levonorgestrel-Eth Estradiol,Levonorgestrel/Ethin.Estradiol
+1761,Levora-28,Levonorgestrel/Ethin.Estradiol
+1762,Levorphanol Tartrate,Levorphanol Tartrate
+1763,Levothyroxine Sodium*,Levothyroxine Sodium
+1764,Levoxyl,Levothyroxine Sodium
+1765,Levsin*,Hyoscyamine Sulfate
+1766,Levsin-Sl,Hyoscyamine Sulfate
+1767,Levulan,Aminolevulinic Acid HCl
+1768,Lexapro,Escitalopram Oxalate
+1769,Lexiva,Fosamprenavir Calcium
+1770,Lialda,Mesalamine
+1771,Librax,Chlordiazepoxide/Clidinium Br
+1772,Libtayo,Cemiplimab-Rwlc
+1773,Licart,Diclofenac Epolamine
+1774,Lidocaine,Lidocaine
+1775,Lidocaine HCl Viscous,Lidocaine HCl
+1776,Lidocaine HCl*,Lidocaine HCl
+1777,Lidocaine HCl*,Lidocaine HCl/PF
+1778,Lidocaine HCl-Epinephrine,Lidocaine HCl/Epinephrine
+1779,Lidocaine-Hydrocortisone*,Lidocaine/Hydrocortisone Ac
+1780,Lidocaine-Prilocaine,Lidocaine/Prilocaine
+1781,Lidocan III,Lidocaine
+1782,Lidocan IV,Lidocaine
+1783,Lidocan V,Lidocaine
+1784,Lidoderm,Lidocaine
+1785,Liletta,Levonorgestrel
+1786,Lincocin,Lincomycin HCl
+1787,Lincomycin HCl,Lincomycin HCl
+1788,Linezolid,Linezolid
+1789,Linezolid-0.9% NaCl,Linezolid In 0.9% Sodium Chlor
+1790,Linezolid-D5W,Linezolid In Dextrose 5%
+1791,Linzess,Linaclotide
+1792,Lioresal Intrathecal,Baclofen
+1793,Liothyronine Sodium*,Liothyronine Sodium
+1794,Lipitor,Atorvastatin Calcium
+1795,Lipofen,Fenofibrate
+1796,Liraglutide,Liraglutide
+1797,Lisdexamfetamine Dimesylate,Lisdexamfetamine Dimesylate
+1798,Lisinopril,Lisinopril
+1799,Lisinopril-Hydrochlorothiazide,Lisinopril/Hydrochlorothiazide
+1800,Lite Touch,"Pen Needle, Diabetic"
+1801,Lite Touch,"Syring-Needl,Disp,Insul,0.3 Ml"
+1802,Lite Touch,"Syringe And Needle,Insulin,1ml"
+1803,Lite Touch,"Syringe-Needle,Insulin,0.5 Ml"
+1804,Litfulo,Ritlecitinib Tosylate
+1805,Lithium Carbonate,Lithium Carbonate
+1806,Lithium Carbonate ER,Lithium Carbonate
+1807,Lithium Citrate,Lithium Citrate
+1808,Lithobid,Lithium Carbonate
+1809,Lithostat,Acetohydroxamic Acid
+1810,Livalo,Pitavastatin Calcium
+1811,Livdelzi,Seladelpar Lysine
+1812,Livmarli,Maralixibat Chloride
+1813,Livtencity,Maribavir
+1814,Lo Loestrin Fe,Norethindrone-E.Estradiol-Iron
+1815,Lo-Zumandimine,Ethinyl Estradiol/Drospirenone
+1816,Lodoco,Colchicine
+1817,Loestrin,Norethindrone Ac/Eth Estradiol
+1818,Loestrin Fe,Norethindrone-E.Estradiol-Iron
+1819,Lofena,Diclofenac Potassium
+1820,Lofexidine HCl,Lofexidine HCl
+1821,Lojaimiess,L-Norgest/E.Estradiol-E.Estrad
+1822,Lokelma,Sodium Zirconium Cyclosilicate
+1823,Lomotil,Diphenoxylate HCl/Atropine
+1824,Lonsurf,Trifluridine/Tipiracil HCl
+1825,Loperamide,Loperamide HCl
+1826,Lopid,Gemfibrozil
+1827,Lopinavir-Ritonavir,Lopinavir/Ritonavir
+1828,Lopressor,Metoprolol Tartrate
+1829,Lorazepam Intensol,Lorazepam
+1830,Lorazepam*,Lorazepam
+1831,Lorbrena,Lorlatinib
+1832,Loreev XR,Lorazepam
+1833,Loryna,Ethinyl Estradiol/Drospirenone
+1834,Lorzone,Chlorzoxazone
+1835,Losartan Potassium,Losartan Potassium
+1836,Losartan-Hydrochlorothiazide,Losartan/Hydrochlorothiazide
+1837,Lotemax,Loteprednol Etabonate
+1838,Lotemax Sm,Loteprednol Etabonate
+1839,Lotensin HCT,Benazepril/Hydrochlorothiazide
+1840,Loteprednol Etabonate,Loteprednol Etabonate
+1841,Lotrel,Amlodipine Besylate/Benazepril
+1842,Lotronex,Alosetron HCl
+1843,Lovastatin,Lovastatin
+1844,Lovaza,Omega-3 Acid Ethyl Esters
+1845,Lovenox,Enoxaparin Sodium
+1846,Low-Ogestrel,Norgestrel-Ethinyl Estradiol
+1847,Loxapine,Loxapine Succinate
+1848,Lubiprostone,Lubiprostone
+1849,Lucemyra,Lofexidine HCl
+1850,Lucentis,Ranibizumab
+1851,Luer-Lok Syringe,"Syringe,Insulin,Needless 1 Ml"
+1852,Luliconazole,Luliconazole
+1853,Lumakras,Sotorasib
+1854,Lumigan,Bimatoprost
+1855,Lumizyme,Alglucosidase Alfa
+1856,Lumryz,Sodium Oxybate
+1857,Lunesta,Eszopiclone
+1858,Lunsumio,Mosunetuzumab-Axgb
+1859,Lupkynis,Voclosporin
+1860,Lupron Depot,Leuprolide Acetate
+1861,Lupron Depot-Ped,Leuprolide Acetate
+1862,Lurasidone HCl,Lurasidone HCl
+1863,Lutera,Levonorgestrel/Ethin.Estradiol
+1864,Luzu,Luliconazole
+1865,Lybalvi,Olanzapine/Samidorphan Malate
+1866,Lyleq,Norethindrone
+1867,Lyllana,Estradiol
+1868,Lynparza,Olaparib
+1869,Lyrica,Pregabalin
+1870,Lyrica Cr,Pregabalin
+1871,Lysodren,Mitotane
+1872,Lytgobi,Futibatinib
+1873,Lyumjev,Insulin Lispro-Aabc
+1874,Lyumjev Kwikpen U-100,Insulin Lispro-Aabc
+1875,Lyumjev Kwikpen U-200,Insulin Lispro-Aabc
+1876,Lyumjev Tempo Pen U-100,Insulin Lispro-Aabc
+1877,Lyvispah,Baclofen
+1878,M-M-R II Vaccine,"Measles,Mumps,Rubella Vacc/PF"
+1879,M-Natal Plus,"PNV,Calcium 72/Iron/Folic Acid"
+1880,Macrobid,Nitrofurantoin Monohyd/M-Cryst
+1881,Macrodantin,Nitrofurantoin Macrocrystal
+1882,Magellan Insulin Safety Syrng,"Syringe,Needle,Insuln,Safe,1ml"
+1883,Magnesium Sulfate,Magnesium Sulfate
+1884,Magnesium Sulfate,Magnesium Sulfate In Water
+1885,Magnesium Sulfate-D5W,Magnesium Sulfate/D5W
+1886,Malarone,Atovaquone/Proguanil HCl
+1887,Malathion,Malathion
+1888,Mannitol,Mannitol
+1889,Maraviroc,Maraviroc
+1890,Marcaine,Bupivacaine HCl
+1891,Marcaine,Bupivacaine HCl/PF
+1892,Marlissa,Levonorgestrel/Ethin.Estradiol
+1893,Marplan,Isocarboxazid
+1894,Matulane,Procarbazine HCl
+1895,Matzim La,Diltiazem HCl
+1896,Mavenclad,Cladribine
+1897,Mavyret,Glecaprevir/Pibrentasvir
+1898,Maxalt,Rizatriptan Benzoate
+1899,Maxalt Mlt,Rizatriptan Benzoate
+1900,Maxicomfort II Pen Needle,"Pen Needle, Diabetic"
+1901,Maxidex,Dexamethasone
+1902,Maxitrol,Neomycin/Polymyxin B/Dexametha
+1903,Mayzent,Siponimod
+1904,Me-Naphos-Mb-Hyo 1,Methenam/Sod Phos/Mblue/Hyoscy
+1905,Meclizine HCl,Meclizine HCl
+1906,Meclofenamate Sodium,Meclofenamate Sodium
+1907,Medrol,Methylprednisolone
+1908,Medroxyprogesterone Acetate*,Medroxyprogesterone Acetate
+1909,Mefenamic Acid,Mefenamic Acid
+1910,Mefloquine HCl,Mefloquine HCl
+1911,Megestrol Acetate,Megestrol Acetate
+1912,Mekinist,Trametinib Dimethyl Sulfoxide
+1913,Mektovi,Binimetinib
+1914,Meloxicam,Meloxicam
+1915,Meloxicam,"Meloxicam, Submicronized"
+1916,Memantine HCl,Memantine HCl
+1917,Memantine HCl ER,Memantine HCl
+1918,Menactra,"Mening Vac A,C,Y,W-135 Dip/PF"
+1919,Menest,"Estrogens,Esterified"
+1920,Menostar,Estradiol
+1921,Menquadfi,"Mening Vac A,C,Y,W135,C-Tet/PF"
+1922,Menveo A-C-Y-W-135-Dip,"Mening Vac A,C,Y,W-135 Dip/PF"
+1923,Meperidine HCl,Meperidine HCl
+1924,Meperidine HCl,Meperidine HCl/PF
+1925,Meprobamate,Meprobamate
+1926,Mepron,Atovaquone
+1927,Mepsevii,Vestronidase Alfa-Vjbk
+1928,Mercaptopurine,Mercaptopurine
+1929,Meropenem,Meropenem
+1930,Meropenem-0.9% NaCl,Meropenem-0.9% Sodium Chloride
+1931,Mesalamine,Mesalamine W/Cleansing Wipes
+1932,Mesalamine Dr,Mesalamine
+1933,Mesalamine ER,Mesalamine
+1934,Mesalamine*,Mesalamine
+1935,Mesna,Mesna
+1936,Mesnex*,Mesna
+1937,Mestinon,Pyridostigmine Bromide
+1938,Metaxalone,Metaxalone
+1939,Metformin ER Gastric,Metformin HCl
+1940,Metformin ER Osmotic,Metformin HCl
+1941,Metformin HCl,Metformin HCl
+1942,Metformin HCl ER,Metformin HCl
+1943,Methadone HCl*,Methadone HCl
+1944,Methadone Intensol,Methadone HCl
+1945,Methadose,Methadone HCl
+1946,Methamphetamine HCl,Methamphetamine HCl
+1947,Methazolamide,Methazolamide
+1948,Methenamine Hippurate,Methenamine Hippurate
+1949,Methenamine Mandelate,Methenamine Mandelate
+1950,Methimazole,Methimazole
+1951,Methitest,Methyltestosterone
+1952,Methocarbamol*,Methocarbamol
+1953,Methotrexate Sodium,Methotrexate Sodium/PF
+1954,Methotrexate*,Methotrexate Sodium
+1955,Methoxsalen,Methoxsalen
+1956,Methscopolamine Bromide,Methscopolamine Bromide
+1957,Methsuximide,Methsuximide
+1958,Methylergonovine Maleate*,Methylergonovine Maleate
+1959,Methylin,Methylphenidate HCl
+1960,Methylphenidate,Methylphenidate
+1961,Methylphenidate ER,Methylphenidate HCl
+1962,Methylphenidate ER (La),Methylphenidate HCl
+1963,Methylphenidate HCl,Methylphenidate HCl
+1964,Methylphenidate HCl CD,Methylphenidate HCl
+1965,Methylphenidate HCl ER (Cd),Methylphenidate HCl
+1966,Methylprednisolone,Methylprednisolone
+1967,Methylprednisolone Acetate,Methylprednisolone Acetate
+1968,Methylprednisolone Sodium Succ*,Methylprednisolone Sod Succ
+1969,Methyltestosterone,Methyltestosterone
+1970,Metoclopramide HCl*,Metoclopramide HCl
+1971,Metolazone,Metolazone
+1972,Metopirone,Metyrapone
+1973,Metoprolol Succinate,Metoprolol Succinate
+1974,Metoprolol Tartrate*,Metoprolol Tartrate
+1975,Metoprolol-Hydrochlorothiazide,Metoprolol/Hydrochlorothiazide
+1976,Metro IV,Metronidazole/Sodium Chloride
+1977,Metrogel,Metronidazole
+1978,Metronidazole,Metronidazole/Sodium Chloride
+1979,Metronidazole*,Metronidazole
+1980,Metyrosine,Metyrosine
+1981,Mexiletine HCl,Mexiletine HCl
+1982,Miacalcin,"Calcitonin,Salmon,Synthetic"
+1983,Mibelas 24 Fe,Norethindrone-E.Estradiol-Iron
+1984,Micafungin,Micafungin Sodium
+1985,Micafungin-0.9% NaCl,Micafungin In 0.9 % Sodium Chl
+1986,Micardis,Telmisartan
+1987,Micardis HCT,Telmisartan/Hydrochlorothiazid
+1988,Miconazole 3,Miconazole Nitrate
+1989,Miconazole-Zinc Oxide-Petroltm,Miconazole Nitrate/Zinc Ox/Pet
+1990,Microgestin,Norethindrone Ac/Eth Estradiol
+1991,Microgestin Fe,Norethindrone-E.Estradiol-Iron
+1992,Midazolam HCl,Midazolam HCl/PF
+1993,Midazolam HCl*,Midazolam HCl
+1994,Midodrine HCl,Midodrine HCl
+1995,Miebo,Perfluorohexyloctane/PF
+1996,Mifepristone,Mifepristone
+1997,Migergot,Ergotamine Tartrate/Caffeine
+1998,Miglitol,Miglitol
+1999,Miglustat,Miglustat
+2000,Migranal,Dihydroergotamine Mesylate
+2001,Mili,Norgestimate-Ethinyl Estradiol
+2002,Millipred,Prednisolone
+2003,Milrinone In 5% Dextrose,Milrinone Lactate/D5W
+2004,Milrinone Lactate,Milrinone Lactate
+2005,Mimvey,Estradiol/Norethindrone Acet
+2006,Mini Pen Needle,"Pen Needle, Diabetic"
+2007,Mini Ultra-Thin II,"Pen Needle, Diabetic"
+2008,Minivelle,Estradiol
+2009,Minocin*,Minocycline HCl
+2010,Minocycline HCl,Minocycline HCl
+2011,Minocycline HCl ER,Minocycline HCl
+2012,Minoxidil,Minoxidil
+2013,Miplyffa,Arimoclomol Citrate
+2014,Mirabegron ER,Mirabegron
+2015,Mirapex ER,Pramipexole Di-HCl
+2016,Mirena,Levonorgestrel
+2017,Mirtazapine,Mirtazapine
+2018,Mirvaso,Brimonidine Tartrate
+2019,Misoprostol,Misoprostol
+2020,Mitigare,Colchicine
+2021,Mitomycin,Mitomycin
+2022,Modafinil,Modafinil
+2023,Moexipril HCl,Moexipril HCl
+2024,Molindone HCl,Molindone HCl
+2025,Mometasone Furoate*,Mometasone Furoate
+2026,Monjuvi,Tafasitamab-Cxix
+2027,Mono-Linyah,Norgestimate-Ethinyl Estradiol
+2028,Monoject,"Syringe-Needle,Insulin,0.5 Ml"
+2029,Monoject Insulin Safety Syrng,"Syringe With Needle, Insulin"
+2030,Monoject Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+2031,Monoject Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+2032,Monoject Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+2033,Montelukast Sodium,Montelukast Sodium
+2034,Morphine Sulfate ER,Morphine Sulfate
+2035,Morphine Sulfate*,Morphine Sulfate
+2036,Motegrity,Prucalopride Succinate
+2037,Motofen,Difenoxin HCl/Atropine Sulfate
+2038,Motpoly XR,Lacosamide
+2039,Mounjaro,Tirzepatide
+2040,Movantik,Naloxegol Oxalate
+2041,Moviprep,PEG3350/Sod Sul/NaCl/KCl/Asb/C
+2042,Moxifloxacin,Moxifloxacin HCl
+2043,Moxifloxacin,Moxifloxacin-Sod.Chloride(Iso)
+2044,Moxifloxacin,"Moxifloxacin/Sod.Ace,Sul/Water"
+2045,Moxifloxacin HCl,Moxifloxacin HCl
+2046,Mresvia,"Rsv Vaccine, Pref, Mrna/PF"
+2047,Ms Contin,Morphine Sulfate
+2048,Mulpleta,Lusutrombopag
+2049,Multaq,Dronedarone HCl
+2050,Multi-Vitamin W-Fluoride-Iron,Pedi Multivit 45/Fluoride/Iron
+2051,Multivitamin With Fluoride,Pedi Multivit No.17 W-Fluoride
+2052,Multivitamin With Fluoride,Pedi Multivit No.2 W-Fluoride
+2053,Multivitamin With Fluoride,Pedi Multivit No.219/Fluoride
+2054,Mupirocin,Mupirocin
+2055,Mupirocin,Mupirocin Calcium
+2056,Mvasi,Bevacizumab-Awwb
+2057,Myalept,Metreleptin
+2058,Mycamine,Micafungin Sodium
+2059,Mycapssa,Octreotide Acetate
+2060,Mycobutin,Rifabutin
+2061,Mycophenolate Mofetil,Mycophenolate Mofetil
+2062,Mycophenolic Acid,Mycophenolate Sodium
+2063,Mydayis,Dextroamphetamine/Amphetamine
+2064,Myfembree,Relugolix/Estradiol/Norethindr
+2065,Myfortic,Mycophenolate Sodium
+2066,Myhibbin,Mycophenolate Mofetil
+2067,Myleran,Busulfan
+2068,Myobloc,Rimabotulinumtoxinb
+2069,Myrbetriq,Mirabegron
+2070,Mysoline,Primidone
+2071,Mytesi,Crofelemer
+2072,NP Thyroid,"Thyroid,Pork"
+2073,NPlate,Romiplostim
+2074,Nabi-Hb,Hepatitis B Immune Globulin
+2075,Nabumetone,Nabumetone
+2076,Nadolol,Nadolol
+2077,Nafcillin,"Nafcillin In Dextrose,Iso-Osm"
+2078,Nafcillin Sodium*,Nafcillin Sodium
+2079,Naftifine HCl,Naftifine HCl
+2080,Naftin,Naftifine HCl
+2081,Naglazyme,Galsulfase
+2082,Nalbuphine HCl,Nalbuphine HCl
+2083,Nalfon,Fenoprofen Calcium
+2084,Nalocet,Oxycodone HCl/Acetaminophen
+2085,Naloxone HCl*,Naloxone HCl
+2086,Naltrexone HCl,Naltrexone HCl
+2087,Namenda,Memantine HCl
+2088,Namenda XR,Memantine HCl
+2089,Namzaric,Memantine HCl/Donepezil HCl
+2090,Nano 2nd Gen Pen Needle,"Pen Needle, Diabetic"
+2091,Naprelan,Naproxen Sodium
+2092,Naproxen,Naproxen
+2093,Naproxen Sodium,Naproxen Sodium
+2094,Naproxen Sodium Cr,Naproxen Sodium
+2095,Naproxen Sodium ER,Naproxen Sodium
+2096,Naproxen-Esomeprazole Mag,Naproxen/Esomeprazole Mag
+2097,Naratriptan HCl,Naratriptan HCl
+2098,Narcan,Naloxone HCl
+2099,Nardil,Phenelzine Sulfate
+2100,Natacyn,Natamycin
+2101,Natazia,Estradiol Valerate/Dienogest
+2102,Nateglinide,Nateglinide
+2103,Natesto,Testosterone
+2104,Natroba,Spinosad
+2105,Nayzilam,Midazolam
+2106,Nebivolol HCl,Nebivolol HCl
+2107,Necon,Norethindrone-Ethin. Estradiol
+2108,Nefazodone HCl,Nefazodone HCl
+2109,Neffy,Epinephrine
+2110,Nemluvio,Nemolizumab-Ilto
+2111,Neo-Polycin,Neomycin/Bacitracin/Polymyxinb
+2112,Neo-Synalar,Neomycin Sulfate/Fluocinolone
+2113,Neomycin Sulfate,Neomycin Sulfate
+2114,Neomycin-Bacitracin-Poly-HC,Neomycin/Bacit/P-Myx/Hydrocort
+2115,Neomycin-Bacitracin-Polymyxin,Neomycin/Bacitracin/Polymyxinb
+2116,Neomycin-Polymyxin B,Neomycin Sulf/Polymyxin B Sulf
+2117,Neomycin-Polymyxin-Dexameth,Neomycin/Polymyxin B/Dexametha
+2118,Neomycin-Polymyxin-Gramicidin,Neomycin/Polymyxn B/Gramicidin
+2119,Neomycin-Polymyxin-HC*,Neomycin/Polymyxin B/Hydrocort
+2120,Neomycin-Polymyxin-Hydrocort,Neomycin/Polymyxin B/Hydrocort
+2121,Neoral,"Cyclosporine, Modified"
+2122,Nerlynx,Neratinib Maleate
+2123,Nesina,Alogliptin Benzoate
+2124,Neuac,Clindamycin Phos/Benzoyl Perox
+2125,Neulasta,PEGfilgrastim
+2126,Neulasta Onpro,PEGfilgrastim
+2127,Neupogen,Filgrastim
+2128,Neupro,Rotigotine
+2129,Neurontin,Gabapentin
+2130,Nevanac,Nepafenac
+2131,Nevirapine,Nevirapine
+2132,Nevirapine ER,Nevirapine
+2133,Nexavar,Sorafenib Tosylate
+2134,Nexium,Esomeprazole Magnesium
+2135,Nexletol,Bempedoic Acid
+2136,Nexlizet,Bempedoic Acid/Ezetimibe
+2137,Nexplanon,Etonogestrel
+2138,Nextstellis,Drospirenone/Estetrol
+2139,Nexviazyme,Avalglucosidase Alfa-Ngpt
+2140,Niacin,Niacin
+2141,Niacin ER,Niacin
+2142,Niacor,Niacin
+2143,Nicardipine HCl*,Nicardipine HCl
+2144,Nicotrol,Nicotine
+2145,Nicotrol Ns,Nicotine
+2146,Nifedipine,Nifedipine
+2147,Nifedipine ER,Nifedipine
+2148,Nikki,Ethinyl Estradiol/Drospirenone
+2149,Nilandron,Nilutamide
+2150,Nilutamide,Nilutamide
+2151,Nimodipine,Nimodipine
+2152,Ninlaro,Ixazomib Citrate
+2153,Nisoldipine,Nisoldipine
+2154,Nitazoxanide,Nitazoxanide
+2155,Nitisinone,Nitisinone
+2156,Nitro-Bid,Nitroglycerin
+2157,Nitro-Dur,Nitroglycerin
+2158,Nitrofurantoin,Nitrofurantoin
+2159,Nitrofurantoin,Nitrofurantoin Macrocrystal
+2160,Nitrofurantoin Mono-Macro,Nitrofurantoin Monohyd/M-Cryst
+2161,Nitroglycerin Patch,Nitroglycerin
+2162,Nitroglycerin*,Nitroglycerin
+2163,Nitrolingual,Nitroglycerin
+2164,Nitrostat,Nitroglycerin
+2165,Nityr,Nitisinone
+2166,Niva Thyroid,"Thyroid,Pork"
+2167,Niva-Plus,Multivit-Mins60/Iron Fum/Folic
+2168,Nivestym*,Filgrastim-Aafi
+2169,Nizatidine,Nizatidine
+2170,Nocdurna,Desmopressin Acetate
+2171,Nora-Be,Norethindrone
+2172,Norditropin Flexpro,Somatropin
+2173,Norelgestromin-Eth Estradiol,Norelgestromin/Ethin.Estradiol
+2174,Norethin-Eth Estra-Ferrous Fum,Noreth-Ethinyl Estradiol/Iron
+2175,Norethindron-Ethinyl Estradiol,Norethindrone Ac/Eth Estradiol
+2176,Norethindrone,Norethindrone
+2177,Norethindrone Acetate,Norethindrone Acetate
+2178,Norethindrone-E.Estradiol-Iron,Norethindrone-E.Estradiol-Iron
+2179,Norgesic Forte,Orphenadrine/Aspirin/Caffeine
+2180,Norgestimate-Ethinyl Estradiol,Norgestimate-Ethinyl Estradiol
+2181,Noritate,Metronidazole
+2182,Norliqva,Amlodipine Besylate
+2183,Norpace,Disopyramide Phosphate
+2184,Norpace Cr,Disopyramide Phosphate
+2185,Northera,Droxidopa
+2186,Nortrel,Norethindrone-Ethin. Estradiol
+2187,Nortriptyline HCl,Nortriptyline HCl
+2188,Norvasc,Amlodipine Besylate
+2189,Norvir,Ritonavir
+2190,Nourianz,Istradefylline
+2191,Novarel,"Chorionic Gonadotropin, Human"
+2192,Novofine 32,"Pen Needle, Diabetic"
+2193,Novofine Autocover,"Pen Needle, Diabetic, Safety"
+2194,Novofine Plus,"Pen Needle, Diabetic"
+2195,Novolin 70-30,Insulin NPh Hum/Reg Insulin Hm
+2196,Novolin 70-30 Flexpen,Insulin NPh Hum/Reg Insulin Hm
+2197,Novolin N,Insulin NPh Human Isophane
+2198,Novolin N Flexpen,Insulin NPh Human Isophane
+2199,Novolin R,"Insulin Regular, Human"
+2200,Novolin R Flexpen,"Insulin Regular, Human"
+2201,Novolog,Insulin Aspart
+2202,Novolog Flexpen,Insulin Aspart
+2203,Novolog Mix 70-30,Insulin Aspart Prot/Insuln Asp
+2204,Novolog Mix 70-30 Flexpen,Insulin Aspart Prot/Insuln Asp
+2205,Novolog Penfill,Insulin Aspart
+2206,Novopen Echo,Insulin Admin. Supplies
+2207,Novotwist,"Pen Needle, Diabetic"
+2208,Noxafil*,Posaconazole
+2209,Nubeqa,Darolutamide
+2210,Nucala,Mepolizumab
+2211,Nucynta,Tapentadol HCl
+2212,Nucynta ER,Tapentadol HCl
+2213,Nuedexta,Dextromethorphan HBr/Quinidine
+2214,Nulev,Hyoscyamine Sulfate
+2215,Nulojix,Belatacept
+2216,Nulytely,Sodium Chloride/NaHCO3/KCl/PEG
+2217,Nuplazid,Pimavanserin Tartrate
+2218,Nurtec ODT,Rimegepant Sulfate
+2219,Nutropin Aq Nuspin,Somatropin
+2220,Nuvaring,Etonogestrel/Ethinyl Estradiol
+2221,Nuvessa,Metronidazole
+2222,Nuvigil,Armodafinil
+2223,Nuzyra*,Omadacycline Tosylate
+2224,Nyamyc,Nystatin
+2225,Nylia,Norethindrone-Ethin. Estradiol
+2226,Nystatin*,Nystatin
+2227,Nystatin-Triamcinolone,Nystatin/Triamcinolone Acet
+2228,Nystop,Nystatin
+2229,Nyvepria,PEGfilgrastim-Apgf
+2230,Ocaliva,Obeticholic Acid
+2231,Ocella,Ethinyl Estradiol/Drospirenone
+2232,Ocrevus,Ocrelizumab
+2233,Octagam,Immun Globg(IgG)/Malt/IgA Ov50
+2234,Octreotide Acetate,Octreotide Acetate
+2235,Octreotide Acetate ER,"Octreotide Acetate,Mi-Spheres"
+2236,Ocuflox,Ofloxacin
+2237,Odactra,"Mite,D.Farinae-D.Pteronyssinus"
+2238,Odefsey,Emtricitab/Rilpiviri/Tenof Ala
+2239,Odomzo,Sonidegib Phosphate
+2240,Ofev,Nintedanib Esylate
+2241,Ofloxacin*,Ofloxacin
+2242,Ogivri,Trastuzumab-Dkst
+2243,Ogsiveo,Nirogacestat Hydrobromide
+2244,Ohtuvayre,Ensifentrine
+2245,Ojemda,Tovorafenib
+2246,Ojjaara,Momelotinib Dihydrochloride
+2247,Olanzapine ODT,Olanzapine
+2248,Olanzapine*,Olanzapine
+2249,Olanzapine-Fluoxetine HCl,Olanzapine/Fluoxetine HCl
+2250,Olmesartan Medoxomil,Olmesartan Medoxomil
+2251,Olmesartan-Amlodipine-HCTZ,Olmesartan/Amlodipin/HCThiazid
+2252,Olmesartan-Hydrochlorothiazide,Olmesartan/Hydrochlorothiazide
+2253,Olopatadine HCl*,Olopatadine HCl
+2254,Olpruva,Sodium Phenylbutyrate
+2255,Olumiant,Baricitinib
+2256,Omega-3 Acid Ethyl Esters,Omega-3 Acid Ethyl Esters
+2257,Omeprazole,Omeprazole
+2258,Omeprazole-Sodium Bicarbonate,Omeprazole/Sodium Bicarbonate
+2259,Omnaris,Ciclesonide
+2260,Omnipod 5 (G6/Libre 2 Plus),"Insulin Pump Cart,Auto,Bt,G6/L"
+2261,Omnipod 5 Dexg7g6 Intro(Gen 5),"Insulin PMp Cart,Aut,G6/7,Cntr"
+2262,Omnipod 5 Dexg7g6 Pods (Gen 5),"Insulin Pump Cart,Auto,Bt,G6/7"
+2263,Omnipod 5 G6-G7 Intro Kt(Gen5),"Insulin PMp Cart,Aut,G6/7,Cntr"
+2264,Omnipod 5 G6-G7 Pods (Gen 5),"Insulin Pump Cart,Auto,Bt,G6/7"
+2265,Omnipod 5 Intro(G6/Libre2plus),"Insulin PMp Cart,Bt,G6/L2/Cntr"
+2266,Omnipod Classic Pods (Gen 3),"Insulin Pump Cart,Cont Inf,Rf"
+2267,Omnipod Dash Pods (Gen 4),"Insulin Pump Cart,Cont Inf,Bt"
+2268,Omnipod Go Pods,"Insulin Pump Cart,30 Units/Day"
+2269,Omnitrope,Somatropin
+2270,Omvoh Pen,Mirikizumab-Mrkz
+2271,Omvoh*,Mirikizumab-Mrkz
+2272,Ondansetron HCl,Ondansetron HCl/PF
+2273,Ondansetron HCl*,Ondansetron HCl
+2274,Ondansetron ODT,Ondansetron
+2275,Onexton,Clindamycin Phos/Benzoyl Perox
+2276,Onfi,Clobazam
+2277,Ongentys,Opicapone
+2278,Onglyza,Saxagliptin HCl
+2279,Onivyde,Irinotecan Liposomal
+2280,Onpattro,"Patisiran Sodium,Lipid Complex"
+2281,Ontruzant,Trastuzumab-Dttb
+2282,Onureg,Azacitidine
+2283,Onzetra Xsail,Sumatriptan Succinate
+2284,Opdivo,Nivolumab
+2285,Opdualag,Nivolumab-Relatlimab-Rmbw
+2286,Opfolda,Miglustat
+2287,Opium Tincture,Opium Tincture
+2288,Opsumit,Macitentan
+2289,Opsynvi,Macitentan/Tadalafil
+2290,Opvee,Nalmefene HCl
+2291,Opzelura,Ruxolitinib Phosphate
+2292,Oracea,Doxycycline Monohydrate
+2293,Oracit,Citric Acid/Sodium Citrate
+2294,Oralair,Gr Pol-Orc/Sw Ver/Rye/Kent/Tim
+2295,Oralone,Triamcinolone Acetonide
+2296,Orbactiv,Oritavancin Diphosphate
+2297,Orencia,Abatacept
+2298,Orencia,Abatacept/Maltose
+2299,Orencia Clickject,Abatacept
+2300,Orenitram ER,Treprostinil Diolamine
+2301,Orenitram Month 1 Titration Kt,Treprostinil Diolamine
+2302,Orenitram Month 2 Titration Kt,Treprostinil Diolamine
+2303,Orenitram Month 3 Titration Kt,Treprostinil Diolamine
+2304,Orfadin,Nitisinone
+2305,Orgovyx,Relugolix
+2306,Oriahnn,Elagolix/Estradiol/Norethindrn
+2307,Orilissa,Elagolix Sodium
+2308,Orkambi,Lumacaftor/IVacaftor
+2309,Orladeyo,Berotralstat Hydrochloride
+2310,Orlistat,Orlistat
+2311,Orphenadrine Citrate,Orphenadrine Citrate
+2312,Orphenadrine Citrate ER,Orphenadrine Citrate
+2313,Orphenadrine-Aspirin-Caffeine,Orphenadrine/Aspirin/Caffeine
+2314,Orphengesic Forte,Orphenadrine/Aspirin/Caffeine
+2315,Orserdu,Elacestrant HCl
+2316,Oscimin,Hyoscyamine Sulfate
+2317,Oscimin Sl,Hyoscyamine Sulfate
+2318,Oseltamivir Phosphate,Oseltamivir Phosphate
+2319,Oseni,Alogliptin Benz/Pioglitazone
+2320,Osmolex ER,Amantadine HCl
+2321,Osphena,Ospemifene
+2322,Otezla,Apremilast
+2323,Otrexup,Methotrexate/PF
+2324,Oxacillin,Oxacillin In Dextrose(Iso-Osm)
+2325,Oxacillin Sodium,Oxacillin Sodium
+2326,Oxaliplatin,Oxaliplatin
+2327,Oxaprozin,Oxaprozin
+2328,Oxaydo,Oxycodone HCl
+2329,Oxazepam,Oxazepam
+2330,Oxbryta,Voxelotor
+2331,Oxcarbazepine,Oxcarbazepine
+2332,Oxcarbazepine ER,Oxcarbazepine
+2333,Oxervate,Cenegermin-Bkbj
+2334,Oxiconazole Nitrate,Oxiconazole Nitrate
+2335,Oxistat,Oxiconazole Nitrate
+2336,Oxlumo,Lumasiran Sodium
+2337,Oxtellar XR,Oxcarbazepine
+2338,Oxybutynin Chloride,Oxybutynin Chloride
+2339,Oxybutynin Chloride ER,Oxybutynin Chloride
+2340,Oxycodone HCl,Oxycodone HCl
+2341,Oxycodone HCl ER,Oxycodone HCl
+2342,Oxycodone-Acetaminophen,Oxycodone HCl/Acetaminophen
+2343,Oxycontin,Oxycodone HCl
+2344,Oxymorphone HCl,Oxymorphone HCl
+2345,Oxymorphone HCl ER,Oxymorphone HCl
+2346,Oxytrol,Oxybutynin
+2347,Ozempic,Semaglutide
+2348,Ozobax Ds,Baclofen
+2349,Ozurdex,Dexamethasone
+2350,PEG 3350-Electrolyte,Sodium Chloride/NaHCO3/KCl/PEG
+2351,PEG-3350 And Electrolytes,"PEG3350/Sod Sulf,Bicarb,Cl/KCl"
+2352,PEG3350-Sod Sul-NaCl-KCl-Asb-C,PEG3350/Sod Sul/NaCl/KCl/Asb/C
+2353,PEGasys,PEGinterferon Alfa-2a
+2354,PNV-DHA,Multivit 47/Iron/Folate 1/DHA
+2355,PNV-Omega,Mv-Mins 71/Iron/Folic No.1/DHA
+2356,PNV-Select,"Prenatal,Calc.40/Iron/Folate 1"
+2357,Pacerone,Amiodarone HCl
+2358,Paclitaxel,Paclitaxel
+2359,Paclitaxel Protein-Bound,Paclitaxel Protein-Bound
+2360,Padcev,Enfortumab Vedotin-Ejfv
+2361,Paliperidone ER,Paliperidone
+2362,Palonosetron HCl,Palonosetron HCl
+2363,Palynziq,PEGvaliase-Pqpz
+2364,Pamelor,Nortriptyline HCl
+2365,Pamidronate Disodium,Pamidronate Disodium
+2366,Pancreaze,Lipase/Protease/Amylase
+2367,Pandel,Hydrocortisone Probutate
+2368,Panretin,Alitretinoin
+2369,Pantoprazole Sodium*,Pantoprazole Sodium
+2370,Panzyga,Immun Glob G(IgG)-Ifas/Glycine
+2371,Paricalcitol*,Paricalcitol
+2372,Parnate,Tranylcypromine Sulfate
+2373,Paroxetine Cr,Paroxetine HCl
+2374,Paroxetine ER,Paroxetine HCl
+2375,Paroxetine HCl,Paroxetine HCl
+2376,Paroxetine Mesylate,Paroxetine Mesylate
+2377,Paxil,Paroxetine HCl
+2378,Paxil Cr,Paroxetine HCl
+2379,Paxlovid,Nirmatrelvir/Ritonavir
+2380,Paxlovid (Eua),Nirmatrelvir/Ritonavir
+2381,Pazopanib HCl,Pazopanib HCl
+2382,Pediarix,Hep B Vaccine/Dp(A)t-Polio/PF
+2383,Pedvaxhib,Haemph B Polysac Conj-Menin/PF
+2384,Pemazyre,Pemigatinib
+2385,Pemetrexed,Pemetrexed
+2386,Pemetrexed Disodium,Pemetrexed Disodium
+2387,Pen Needle,"Pen Needle, Diabetic"
+2388,Pen Needles,"Pen Needle, Diabetic"
+2389,Penbraya,"Mening A,C,Y,W Comp/N.Men B/PF"
+2390,Penciclovir,Penciclovir
+2391,Penicillamine,Penicillamine
+2392,Penicillin G Potassium,Penicillin G Potassium
+2393,Penicillin G Sodium,Penicillin G Sodium
+2394,Penicillin Gk-Iso-Osm Dextrose,Pen G Pot/Dextrose-Water
+2395,Penicillin V Potassium,Penicillin V Potassium
+2396,Pennsaid,Diclofenac Sodium
+2397,Pentacel,"Dipht,Pert(A),Tet-Polio/Hib/PF"
+2398,Pentamidine Isethionate*,Pentamidine Isethionate
+2399,Pentasa,Mesalamine
+2400,Pentazocine-Naloxone HCl,Pentazocine HCl/Naloxone HCl
+2401,Pentips,"Pen Needle, Diabetic"
+2402,Pentips Pen Needle,"Pen Needle, Diabetic"
+2403,Pentoxifylline,Pentoxifylline
+2404,Pepcid,Famotidine
+2405,Percocet,Oxycodone HCl/Acetaminophen
+2406,Perforomist,Formoterol Fumarate
+2407,Perindopril Erbumine,Perindopril Erbumine
+2408,Periogard,Chlorhexidine Gluconate
+2409,Perjeta,Pertuzumab
+2410,Permethrin,Permethrin
+2411,Perphenazine,Perphenazine
+2412,Perphenazine-Amitriptyline,Perphenazine/Amitriptyline HCl
+2413,Perseris,Risperidone
+2414,Pertzye,Lipase/Protease/Amylase
+2415,Pfizerpen,Penicillin G Potassium
+2416,Pheburane,Sodium Phenylbutyrate
+2417,Phenazopyridine HCl,Phenazopyridine HCl
+2418,Phenelzine Sulfate,Phenelzine Sulfate
+2419,Phenergan,Promethazine HCl
+2420,Phenobarbital,Phenobarbital
+2421,Phenobarbital Sodium,Phenobarbital Sodium
+2422,Phenoxybenzamine HCl,Phenoxybenzamine HCl
+2423,Phentermine HCl,Phentermine HCl
+2424,Phenylephrine HCl*,Phenylephrine HCl
+2425,Phenytek,Phenytoin Sodium Extended
+2426,Phenytoin,Phenytoin
+2427,Phenytoin Sodium,Phenytoin Sodium
+2428,Phenytoin Sodium Extended,Phenytoin Sodium Extended
+2429,Phesgo,Pertuzumab-Trastuzumab-Hy-Zzxf
+2430,Phexxi,Lactic Acid/Citric/Potassium
+2431,Philith,Norethindrone-Ethin. Estradiol
+2432,Phospha 250 Neutral,"Sod Phos Di, Mono/K Phos Mono"
+2433,Phospholine Iodide,Echothiophate Iodide
+2434,Phytonadione*,Phytonadione (Vit K1)
+2435,Pifeltro,Doravirine
+2436,Pilocarpine HCl*,Pilocarpine HCl
+2437,Pimecrolimus,Pimecrolimus
+2438,Pimozide,Pimozide
+2439,Pimtrea,Desog-E.Estradiol/E.Estradiol
+2440,Pindolol,Pindolol
+2441,Pioglitazone HCl,Pioglitazone HCl
+2442,Pioglitazone-Glimepiride,Pioglitazone HCl/Glimepiride
+2443,Pioglitazone-Metformin,Pioglitazone HCl/Metformin HCl
+2444,Pip Pen Needle,"Pen Needle, Diabetic"
+2445,Piperacillin-Tazobactam,Piperacillin Sodium/Tazobactam
+2446,Piqray,Alpelisib
+2447,Pirfenidone,Pirfenidone
+2448,Piroxicam,Piroxicam
+2449,Pitavastatin Calcium,Pitavastatin Calcium
+2450,Plaquenil,Hydroxychloroquine Sulfate
+2451,Plasma-Lyte A pH 7.4,Electrolyte-A Solution
+2452,Plavix,Clopidogrel Bisulfate
+2453,Plegridy Pen,PEGinterferon Beta-1a
+2454,Plegridy*,PEGinterferon Beta-1a
+2455,Plenamine,Parenteral Amino Acid 15% No.6
+2456,Plenvu,PEG3350/Sod Sul/NaCl/KCl/Asb/C
+2457,Plerixafor,Plerixafor
+2458,Podofilox,Podofilox
+2459,Polivy,Polatuzumab Vedotin-Piiq
+2460,Polycin,Bacitracin/Polymyxin B Sulfate
+2461,Polymyxin B Sul-Trimethoprim,Polymyxin B Sulf/Trimethoprim
+2462,Polymyxin B Sulfate,Polymyxin B Sulfate
+2463,Pomalyst,Pomalidomide
+2464,Pombiliti,Cipaglucosidase Alfa-Atga
+2465,Ponvory,Ponesimod
+2466,Portia,Levonorgestrel/Ethin.Estradiol
+2467,Posaconazole*,Posaconazole
+2468,Potassium Acetate,Potassium Acetate
+2469,Potassium Chloride,Potassium Chloride In Water
+2470,Potassium Chloride*,Potassium Chloride
+2471,Potassium Chloride-0.45% NaCl,Potassium Chloride-0.45% NaCl
+2472,Potassium Chloride-0.9% NaCl,Potassium Chloride In 0.9%NaCl
+2473,Potassium Chloride-Dextrose 5%,Potassium Chloride In D5W
+2474,Potassium Citrate ER,Potassium Citrate
+2475,Potassium Citrate-Citric Acid,Potassium Citrate/Citric Acid
+2476,Potassium Phosphate,"Potassium Phos,M-Basic-D-Basic"
+2477,Poteligeo,Mogamulizumab-Kpkc
+2478,Pradaxa,Dabigatran Etexilate Mesylate
+2479,Praluent Pen,Alirocumab
+2480,Pramipexole Dihydrochloride,Pramipexole Di-HCl
+2481,Pramipexole ER,Pramipexole Di-HCl
+2482,Pramosone,Hydrocortisone/Pramoxine
+2483,Prasugrel HCl,Prasugrel HCl
+2484,Pravastatin Sodium,Pravastatin Sodium
+2485,Praziquantel,Praziquantel
+2486,Prazosin HCl,Prazosin HCl
+2487,Pred Forte,Prednisolone Acetate
+2488,Pred Mild,Prednisolone Acetate
+2489,Prednicarbate,Prednicarbate
+2490,Prednisolone,Prednisolone
+2491,Prednisolone Acetate,Prednisolone Acetate
+2492,Prednisolone Sodium Phos ODT,Prednisolone Sodium Phosphate
+2493,Prednisolone Sodium Phosphate*,Prednisolone Sodium Phosphate
+2494,Prednisone,Prednisone
+2495,Prednisone Intensol,Prednisone
+2496,Prefest,Estradiol/Norgestimate
+2497,Pregabalin,Pregabalin
+2498,Pregabalin ER,Pregabalin
+2499,Pregnyl,"Chorionic Gonadotropin, Human"
+2500,Prehevbrio,"Hepatitis B Virus Vac S,M,L/PF"
+2501,Premarin*,"Estrogens, Conjugated"
+2502,Premasol,Parenteral Amino Acid 10% No.7
+2503,Premphase,"Estrogen,Con/M-Progest Acet"
+2504,Prempro,"Estrogen,Con/M-Progest Acet"
+2505,Prenatal Plus,"PNV,Calcium 72/Iron/Folic Acid"
+2506,Prenatal Plus Vitamin-Mineral,Prenatal Vit No.180/Iron/Folic
+2507,Prenatal Vitamin Plus Low Iron,"PNV,Calcium 72/Iron/Folic Acid"
+2508,Prenate DHA,Prenatal 78/Iron/Folate 1/DHA
+2509,Prenate Elite,Prenatal 114/Iron A-G/Folate 1
+2510,Prenate Mini,Prenatal Vit 87/Iron/Folic/DHA
+2511,Prenate Pixie,Prenatal Vit 85/Iron/FA 1/DHA
+2512,Pretomanid,Pretomanid
+2513,Prevacid,Lansoprazole
+2514,Prevalite,Cholestyramine
+2515,Prevent Dropsafe Pen Needle,"Pen Needle, Diabetic, Safety"
+2516,Prevident,Fluoride (Sodium)
+2517,Prevident 5000 Dry Mouth,Fluoride (Sodium)
+2518,Prevident 5000 Enamel Protect,Sodium Fluoride/Potassium Nit
+2519,Prevident 5000 Ortho Defense,Fluoride (Sodium)
+2520,Prevident 5000 Plus,Fluoride (Sodium)
+2521,Prevident 5000 Sensitive,Sodium Fluoride/Potassium Nit
+2522,Prevident Kids,Fluoride (Sodium)
+2523,Prevymis*,Letermovir
+2524,Prezcobix,Darunavir/Cobicistat
+2525,Prezista,Darunavir
+2526,Prialt,Ziconotide Acetate
+2527,Priftin,Rifapentine
+2528,Prilosec,Omeprazole Magnesium
+2529,Primaquine,Primaquine Phosphate
+2530,Primaxin,Imipenem/Cilastatin Sodium
+2531,Primidone,Primidone
+2532,Priorix,"Measles,Mumps,Rubella Vacc/PF"
+2533,Pristiq,Desvenlafaxine Succinate
+2534,Privigen,Immun Glob G(IgG)/Pro/IgA 0-50
+2535,Pro Comfort Alcohol Pads,Alcohol Antiseptic Pads
+2536,Pro Comfort Pen Needle,"Pen Needle, Diabetic"
+2537,Proair Digihaler,Albuterol Sulfate
+2538,Proair HFA,Albuterol Sulfate
+2539,Proair Respiclick,Albuterol Sulfate
+2540,Probenecid,Probenecid
+2541,Probenecid-Colchicine,Probenecid/Colchicine
+2542,Procardia XL,Nifedipine
+2543,Prochlorperazine,Prochlorperazine
+2544,Prochlorperazine Edisylate,Prochlorperazine Edisylate
+2545,Prochlorperazine Maleate,Prochlorperazine Maleate
+2546,Procrit,Epoetin Alfa
+2547,Procto-Med HC,Hydrocortisone
+2548,Proctocort,Hydrocortisone
+2549,Proctofoam-HC,Hydrocortisone/Pramoxine
+2550,Proctosol-HC,Hydrocortisone
+2551,Proctozone-HC,Hydrocortisone
+2552,Procysbi,Cysteamine Bitartrate
+2553,Prodigy Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+2554,Progesterone,Progesterone
+2555,Progesterone,"Progesterone, Micronized"
+2556,Proglycem,Diazoxide
+2557,Prograf*,Tacrolimus
+2558,Prolastin C,Alpha-1-Proteinase Inhibitor
+2559,Prolate,Oxycodone HCl/Acetaminophen
+2560,Prolensa,Bromfenac Sodium
+2561,Prolia,Denosumab
+2562,Promacta,Eltrombopag Olamine
+2563,Promethazine HCl*,Promethazine HCl
+2564,Promethazine Vc,Phenylephrine HCl/Prometh HCl
+2565,Promethazine-Codeine,Promethazine HCl/Codeine
+2566,Promethazine-DM,Promethazine/Dextromethorphan
+2567,Promethazine-Phenylephrine HCl,Phenylephrine HCl/Prometh HCl
+2568,Promethegan,Promethazine HCl
+2569,Prometrium,"Progesterone, Micronized"
+2570,Propafenone HCl,Propafenone HCl
+2571,Propafenone HCl ER,Propafenone HCl
+2572,Proparacaine HCl,Proparacaine HCl
+2573,Propranolol HCl ER,Propranolol HCl
+2574,Propranolol HCl*,Propranolol HCl
+2575,Propylthiouracil,Propylthiouracil
+2576,Proquad,"Measles,Mumps,Rub,Varicella/PF"
+2577,Proscar,Finasteride
+2578,Prosol,Parenteral Amino Acid 20% No.1
+2579,Protonix,Pantoprazole Sodium
+2580,Protonix IV,Pantoprazole Sodium
+2581,Protriptyline HCl,Protriptyline HCl
+2582,Proventil HFA,Albuterol Sulfate
+2583,Provera,Medroxyprogesterone Acetate
+2584,Provigil,Modafinil
+2585,Prozac,Fluoxetine HCl
+2586,Pulmicort,Budesonide
+2587,Pulmicort Flexhaler,Budesonide
+2588,Pulmozyme,Dornase Alfa
+2589,Pure Comfort Alcohol Pad,Alcohol Antiseptic Pads
+2590,Pure Comfort Pen Needle,"Pen Needle, Diabetic"
+2591,Pure Comfort Safety Pen Needle,"Pen Needle, Diabetic, Safety"
+2592,Purixan,Mercaptopurine
+2593,Pylera,Bismuth/Metronid/Tetracycline
+2594,Pyrazinamide,Pyrazinamide
+2595,Pyridium,Phenazopyridine HCl
+2596,Pyridostigmine Bromide,Pyridostigmine Bromide
+2597,Pyridostigmine Bromide ER,Pyridostigmine Bromide
+2598,Pyrimethamine,Pyrimethamine
+2599,Pyrukynd,Mitapivat Sulfate
+2600,Qalsody,Tofersen
+2601,Qbrelis,Lisinopril
+2602,Qbrexza,Glycopyrronium Tosylate
+2603,Qelbree,Viloxazine HCl
+2604,Qinlock,Ripretinib
+2605,Qnasl,Beclomethasone Dipropionate
+2606,Qnasl Children,Beclomethasone Dipropionate
+2607,Qtern,Dapagliflozin/Saxagliptin HCl
+2608,Qudexy XR,Topiramate
+2609,Questran,Cholestyramine (With Sugar)
+2610,Quetiapine Fumarate,Quetiapine Fumarate
+2611,Quetiapine Fumarate ER,Quetiapine Fumarate
+2612,Quillichew ER,Methylphenidate HCl
+2613,Quillivant XR,Methylphenidate HCl
+2614,Quinapril HCl,Quinapril HCl
+2615,Quinapril-Hydrochlorothiazide,Quinapril/Hydrochlorothiazide
+2616,Quinidine Gluconate,Quinidine Gluconate
+2617,Quinidine Sulfate,Quinidine Sulfate
+2618,Quinine Sulfate,Quinine Sulfate
+2619,Qulipta,Atogepant
+2620,Qutenza,Capsaicin/Skin Cleanser
+2621,Quviviq,Daridorexant HCl
+2622,Quzyttir,Cetirizine HCl
+2623,Qvar Redihaler,Beclomethasone Dipropionate
+2624,Rabavert,Rabies Vaccine (Pcec)/PF
+2625,Rabeprazole Sodium,Rabeprazole Sodium
+2626,Radicava,Edaravone
+2627,Radicava Ors,Edaravone
+2628,Ragwitek,Weed Pollen-Short Ragweed
+2629,Raloxifene HCl,Raloxifene HCl
+2630,Ramelteon,Ramelteon
+2631,Ramipril,Ramipril
+2632,Ranolazine ER,Ranolazine
+2633,Rapaflo,Silodosin
+2634,Rapamune,Sirolimus
+2635,Rasagiline Mesylate,Rasagiline Mesylate
+2636,Rasuvo,Methotrexate/PF
+2637,Ravicti,Glycerol Phenylbutyrate
+2638,Raya Sure Pen Needle,"Pen Needle, Diabetic"
+2639,Rayaldee,Calcifediol
+2640,Rayos,Prednisone
+2641,Rebif,Interferon Beta-1a/Albumin
+2642,Rebif Rebidose,Interferon Beta-1a/Albumin
+2643,Reblozyl,Luspatercept-Aamt
+2644,Rebyota,"Fecal Microbiota, Live-Jslm"
+2645,Recarbrio,Imipenem/Cilastatin/Relebactam
+2646,Reclast,Zoledronic Acid/Mannitol-Water
+2647,Reclipsen,Desogestrel-Ethinyl Estradiol
+2648,Recombivax Hb,Hepatitis B Virus Vaccine/PF
+2649,Recorlev,Levoketoconazole
+2650,Rectiv,Nitroglycerin
+2651,Reglan,Metoclopramide HCl
+2652,Regonol,Pyridostigmine Bromide
+2653,Regranex,Becaplermin
+2654,Relafen Ds,Nabumetone
+2655,Relenza,Zanamivir
+2656,Releuko*,Filgrastim-Ayow
+2657,Relexxii,Methylphenidate HCl
+2658,Relistor*,Methylnaltrexone Bromide
+2659,Relpax,Eletriptan Hydrobromide
+2660,Reltone,Ursodiol
+2661,Relyvrio,Sod Phenylbutyrat/Taurursodiol
+2662,Remeron,Mirtazapine
+2663,Remicade,Infliximab
+2664,Remifentanil HCl,Remifentanil HCl
+2665,Remodulin,Treprostinil Sodium
+2666,Rena-Vite Rx,Vit B Comp No.3/Folic/C/Biotin
+2667,Renacidin,Citric Ac/Gluconolact/Mag Carb
+2668,Renal Caps,B Complex W-C No.20/Folic Acid
+2669,Renflexis,Infliximab-Abda
+2670,Renvela,Sevelamer Carbonate
+2671,Repaglinide,Repaglinide
+2672,Repatha Pushtronex,Evolocumab
+2673,Repatha Sureclick,Evolocumab
+2674,Repatha Syringe,Evolocumab
+2675,Restasis,Cyclosporine
+2676,Restasis Multidose,Cyclosporine
+2677,Restoril,Temazepam
+2678,Retacrit,Epoetin Alfa-Epbx
+2679,Retevmo,Selpercatinib
+2680,Retin-A,Tretinoin
+2681,Retin-A Micro,Tretinoin Microspheres
+2682,Retin-A Micro Pump,Tretinoin Microspheres
+2683,Revatio,Sildenafil Citrate
+2684,Revcovi,Elapegademase-Lvlr
+2685,Revlimid,Lenalidomide
+2686,Revuforj,Revumenib Citrate
+2687,Rexulti,Brexpiprazole
+2688,Reyataz,Atazanavir Sulfate
+2689,Reyvow,Lasmiditan Succinate
+2690,Rezdiffra,Resmetirom
+2691,Rezlidhia,Olutasidenib
+2692,Rezurock,Belumosudil Mesylate
+2693,Rezvoglar Kwikpen,Insulin Glargine-Aglr
+2694,Rezzayo,Rezafungin Acetate
+2695,Rhofade,Oxymetazoline HCl
+2696,Rhopressa,Netarsudil Mesylate
+2697,Riabni,Rituximab-Arrx
+2698,Ribavirin*,Ribavirin
+2699,Ridaura,Auranofin
+2700,Rifabutin,Rifabutin
+2701,Rifadin,Rifampin
+2702,Rifampin*,Rifampin
+2703,Riluzole,Riluzole
+2704,Rimantadine HCl,Rimantadine HCl
+2705,Rimso-50,Dimethyl Sulfoxide
+2706,Rinvoq,Upadacitinib
+2707,Rinvoq Lq,Upadacitinib
+2708,Risedronate Sodium,Risedronate Sodium
+2709,Risedronate Sodium Dr,Risedronate Sodium
+2710,Risperdal,Risperidone
+2711,Risperdal Consta,Risperidone Microspheres
+2712,Risperidone,Risperidone
+2713,Risperidone ER,Risperidone Microspheres
+2714,Risperidone ODT,Risperidone
+2715,Ritalin,Methylphenidate HCl
+2716,Ritalin La,Methylphenidate HCl
+2717,Ritonavir,Ritonavir
+2718,Rituxan,Rituximab
+2719,Rituxan Hycela,"Rituximab/Hyaluronidase,Human"
+2720,Rivastigmine,Rivastigmine
+2721,Rivastigmine,Rivastigmine Tartrate
+2722,Rivelsa,L-Norgest/E.Estradiol-E.Estrad
+2723,Rizatriptan,Rizatriptan Benzoate
+2724,Rocaltrol,Calcitriol
+2725,Rocklatan,Netarsudil Mesylat/Latanoprost
+2726,Roflumilast,Roflumilast
+2727,Rolvedon,Eflapegrastim-Xnst
+2728,Romidepsin,Romidepsin
+2729,Ropinirole ER,Ropinirole HCl
+2730,Ropinirole HCl,Ropinirole HCl
+2731,Ropivacaine HCl,Ropivacaine HCl/PF
+2732,Rosuvastatin Calcium,Rosuvastatin Calcium
+2733,Rowasa,Mesalamine W/Cleansing Wipes
+2734,Roweepra,Levetiracetam
+2735,Roxicodone,Oxycodone HCl
+2736,Roxybond,Oxycodone HCl
+2737,Rozerem,Ramelteon
+2738,Rozlytrek,Entrectinib
+2739,Rubraca,Rucaparib Camsylate
+2740,Ruconest,"C1 Esterase Inhibitor, Recomb"
+2741,Rufinamide,Rufinamide
+2742,Rukobia,Fostemsavir Tromethamine
+2743,Ruxience,Rituximab-Pvvr
+2744,Ryaltris,Olopatadine HCl/Mometasone
+2745,Rybelsus,Semaglutide
+2746,Rybrevant,Amivantamab-Vmjw
+2747,Ryclora,Dexchlorpheniramine Maleate
+2748,Rydapt,Midostaurin
+2749,Rystiggo,Rozanolixizumab-Noli
+2750,Rytary,Carbidopa/Levodopa
+2751,Rytelo,Imetelstat Sodium
+2752,Ryvent,Carbinoxamine Maleate
+2753,Sabril,Vigabatrin
+2754,Safety Pen Needle,"Pen Needle, Diabetic, Safety"
+2755,Safetyglide Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+2756,Safetyglide Insulin Syringe,"Syringe,Needle,Insuln,Safe,1ml"
+2757,Safetyglide Insulin Syringe,"Syringe,Needle,Insuln,Sf 0.5ml"
+2758,Safetyglide Insulin Syringe,"Syringe,Needle,Insuln,Sf,0.3ml"
+2759,Safetyglide Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+2760,Safetyglide Syringe,"Syringe And Needle,Insulin,1ml"
+2761,Safyral,Drospir/Eth Estra/Levomefol Ca
+2762,Sajazir,Icatibant Acetate
+2763,Salagen,Pilocarpine HCl
+2764,Salicylic Acid,Salicylic Acid
+2765,Salsalate,Salsalate
+2766,Samsca,Tolvaptan
+2767,Sancuso,Granisetron
+2768,Sandimmune*,Cyclosporine
+2769,Sandostatin,Octreotide Acetate
+2770,Sandostatin Lar Depot,"Octreotide Acetate,Mi-Spheres"
+2771,Santyl,Collagenase Clostridium Hist.
+2772,Saphnelo,Anifrolumab-Fnia
+2773,Saphris,Asenapine Maleate
+2774,Sapropterin Dihydrochloride,Sapropterin Dihydrochloride
+2775,Sarclisa,Isatuximab-Irfc
+2776,Savaysa,Edoxaban Tosylate
+2777,Savella,Milnacipran HCl
+2778,Saxagliptin HCl,Saxagliptin HCl
+2779,Saxagliptin-Metformin ER,Saxagliptin HCl/Metformin HCl
+2780,Scemblix,Asciminib Hydrochloride
+2781,Scopolamine,Scopolamine
+2782,Se-Natal 19,PNV 119/Iron Fum/Folic Acid
+2783,Se-Natal 19,PNV No.118/Iron Fumarate/FA
+2784,Seasonique,L-Norgest/E.Estradiol-E.Estrad
+2785,Secuado,Asenapine
+2786,Securesafe Insulin Syringe,"Syringe,Needle,Insuln,Sf 0.5ml"
+2787,Securesafe Pen Needle,"Pen Needle, Diabetic, Safety"
+2788,Seglentis,Tramadol HCl/Celecoxib
+2789,Segluromet,Ertugliflozin/Metformin
+2790,Select-Ob + DHA,Prenatal Vit 33/Iron/Folic/DHA
+2791,Selegiline HCl,Selegiline HCl
+2792,Selenium Sulfide,Selenium Sulfide
+2793,Selzentry,Maraviroc
+2794,Semglee (Yfgn),Insulin Glargine-Yfgn
+2795,Semglee (Yfgn) Pen,Insulin Glargine-Yfgn
+2796,Sensipar,Cinacalcet HCl
+2797,Sensorcaine,Bupivacaine HCl
+2798,Sensorcaine-MPF,Bupivacaine HCl/PF
+2799,Serevent Diskus,Salmeterol Xinafoate
+2800,Seroquel,Quetiapine Fumarate
+2801,Seroquel XR,Quetiapine Fumarate
+2802,Serostim,Somatropin
+2803,Sertraline HCl,Sertraline HCl
+2804,Setlakin,Levonorgestrel/Ethin.Estradiol
+2805,Sevelamer Carbonate,Sevelamer Carbonate
+2806,Sevelamer HCl,Sevelamer HCl
+2807,Seysara,Sarecycline HCl
+2808,Sf,Fluoride (Sodium)
+2809,Sf 5000 Plus,Fluoride (Sodium)
+2810,Sfrowasa,Mesalamine
+2811,Sharobel,Norethindrone
+2812,Shingrix,Varicella-Zoster Ge/As01b/PF
+2813,Signifor,Pasireotide Diaspartate
+2814,Signifor Lar,Pasireotide Pamoate
+2815,Siklos,Hydroxyurea
+2816,Sildenafil Citrate,Sildenafil Citrate
+2817,Silenor,Doxepin HCl
+2818,Siliq,Brodalumab
+2819,Silodosin,Silodosin
+2820,Silvadene,Silver Sulfadiazine
+2821,Silver Nitrate,Silver Nitrate
+2822,Silver Nitrate Applicator,Silver Nitrate Applicator
+2823,Silver Sulfadiazine,Silver Sulfadiazine
+2824,Simbrinza,Brinzolamide/Brimonidine Tart
+2825,Simlandi(Cf) Autoinjector,Adalimumab-Ryvk
+2826,Simpesse,L-Norgest/E.Estradiol-E.Estrad
+2827,Simponi,Golimumab
+2828,Simponi Aria,Golimumab
+2829,Simvastatin,Simvastatin
+2830,Sinemet,Carbidopa/Levodopa
+2831,Single Use Swab,Alcohol Antiseptic Pads
+2832,Singulair,Montelukast Sodium
+2833,Sirolimus,Sirolimus
+2834,Sirturo,Bedaquiline Fumarate
+2835,Sitagliptin,Sitagliptin
+2836,Sitagliptin-Metformin,Sitagliptin/Metformin HCl
+2837,Sivextro*,Tedizolid Phosphate
+2838,Sky Safety Pen Needle,"Pen Needle, Diabetic, Safety"
+2839,Skyclarys,Omaveloxolone
+2840,Skyla,Levonorgestrel
+2841,Skyrizi On-Body,Risankizumab-Rzaa
+2842,Skyrizi Pen,Risankizumab-Rzaa
+2843,Skyrizi*,Risankizumab-Rzaa
+2844,Skytrofa,Lonapegsomatropin-Tcgd
+2845,Slynd,Drospirenone
+2846,Smoflipid,Fat Emul/Soy/Mct/Oliv/Fish Oil
+2847,Soaanz,Torsemide
+2848,Sod Sulf-Potass Sulf-Mag Sulf,"Sodium, Potassium,Mag Sulfates"
+2849,Sodium Acetate,Sodium Acetate
+2850,Sodium Bicarbonate,Sodium Bicarbonate
+2851,Sodium Chloride,Sodium Chloride
+2852,Sodium Chloride,Sodium Chloride 0.45 %
+2853,Sodium Chloride,Sodium Chloride 3 %
+2854,Sodium Chloride,Sodium Chloride For Inhalation
+2855,Sodium Chloride,Sodium Chloride Irrig Solution
+2856,Sodium Chloride*,0.9 % Sodium Chloride
+2857,Sodium Citrate-Citric Acid,Citric Acid/Sodium Citrate
+2858,Sodium Fluoride 5000 Dry Mouth,Fluoride (Sodium)
+2859,Sodium Fluoride 5000 Plus,Fluoride (Sodium)
+2860,Sodium Fluoride Enamel Protect,Sodium Fluoride/Potassium Nit
+2861,Sodium Fluoride Sensitive,Sodium Fluoride/Potassium Nit
+2862,Sodium Fluoride*,Fluoride (Sodium)
+2863,Sodium Fluoride-Potassium Nitr,Sodium Fluoride/Potassium Nit
+2864,Sodium Oxybate,Sodium Oxybate
+2865,Sodium Phenylbutyrate,Sodium Phenylbutyrate
+2866,Sodium Phosphate,"Sod Phosphate,Monobasic-Dibas"
+2867,Sodium Polystyrene Sulfonate*,Sodium Polystyrene Sulfonate
+2868,Sodium Sulfacetamide-Sulfur,Sulfacetamide Sodium/Sulfur
+2869,Sofosbuvir-Velpatasvir,Sofosbuvir/Velpatasvir
+2870,Sogroya,Somapacitan-Beco
+2871,Sohonos,Palovarotene
+2872,Solifenacin Succinate,Solifenacin Succinate
+2873,Soliqua 100-33,Insulin Glargine/Lixisenatide
+2874,Soliris,Eculizumab
+2875,Solosec,Secnidazole
+2876,Soltamox,Tamoxifen Citrate
+2877,Solu-Cortef,Hydrocortisone Sod Succinate
+2878,Solu-Cortef,Hydrocortisone Sodium Succ/PF
+2879,Solu-Medrol,Methylprednisolone Sod Succ
+2880,Solu-Medrol*,Methylprednisolone Sod Succ/PF
+2881,Soma,Carisoprodol
+2882,Somatuline Depot,Lanreotide Acetate
+2883,Somavert,PEGvisomant
+2884,Soolantra,IVermectin
+2885,Sorafenib,Sorafenib Tosylate
+2886,Sorilux,Calcipotriene
+2887,Sotalol,Sotalol HCl
+2888,Sotalol Af,Sotalol HCl
+2889,Sotyktu,Deucravacitinib
+2890,Sotylize,Sotalol HCl
+2891,Sovaldi,Sofosbuvir
+2892,Sovuna,Hydroxychloroquine Sulfate
+2893,Spevigo*,Spesolimab-Sbzo
+2894,Spinosad,Spinosad
+2895,Spinraza,Nusinersen Sodium/PF
+2896,Spiriva Handihaler,Tiotropium Bromide
+2897,Spiriva Respimat,Tiotropium Bromide
+2898,Spironolactone,Spironolactone
+2899,Spironolactone-HCTZ,Spironolact/Hydrochlorothiazid
+2900,Sporanox,Itraconazole
+2901,Spravato,Esketamine HCl
+2902,Sprintec,Norgestimate-Ethinyl Estradiol
+2903,Spritam,Levetiracetam
+2904,Sprix,Ketorolac Tromethamine
+2905,Sprycel,Dasatinib
+2906,Sps*,Sodium Polystyrene Sulfon/Sorb
+2907,Sronyx,Levonorgestrel/Ethin.Estradiol
+2908,Ssd,Silver Sulfadiazine
+2909,Stalevo 100,Carbidopa/Levodopa/Entacapone
+2910,Stalevo 150,Carbidopa/Levodopa/Entacapone
+2911,Stalevo 200,Carbidopa/Levodopa/Entacapone
+2912,Steglatro,Ertugliflozin Pidolate
+2913,Steglujan,Ertugliflozin/Sitagliptin Phos
+2914,Stelara*,Ustekinumab
+2915,Sterile Pads,Gauze Bandage
+2916,Stiolto Respimat,Tiotropium Br/Olodaterol HCl
+2917,Stivarga,Regorafenib
+2918,Strattera,Atomoxetine HCl
+2919,Strensiq,Asfotase Alfa
+2920,Streptomycin Sulfate,Streptomycin Sulfate
+2921,Stribild,Elviteg/Cob/Emtri/Tenofo Disop
+2922,Striverdi Respimat,Olodaterol HCl
+2923,Stromectol,IVermectin
+2924,Sublocade,Buprenorphine
+2925,Suboxone,Buprenorphine HCl/Naloxone HCl
+2926,Subvenite,Lamotrigine
+2927,Subvenite (Blue),Lamotrigine
+2928,Subvenite (Green),Lamotrigine
+2929,Subvenite (Orange),Lamotrigine
+2930,Sucraid,Sacrosidase
+2931,Sucralfate,Sucralfate
+2932,Suflave,"PEG 3350/Sod Sulf,Chlr/Pot/Mag"
+2933,Sular,Nisoldipine
+2934,Sulfacetamide Sodium*,Sulfacetamide Sodium
+2935,Sulfacetamide-Prednisolone,Sulfacetamide/Prednisolone Sp
+2936,Sulfadiazine,Sulfadiazine
+2937,Sulfamethoxazole-Trimethoprim*,Sulfamethoxazole/Trimethoprim
+2938,Sulfamylon,Mafenide Acetate
+2939,Sulfasalazine,Sulfasalazine
+2940,Sulfasalazine Dr,Sulfasalazine
+2941,Sulindac,Sulindac
+2942,Sumatriptan,Sumatriptan
+2943,Sumatriptan Succ-Naproxen Sod,Sumatriptan Succ/Naproxen Sod
+2944,Sumatriptan Succinate*,Sumatriptan Succinate
+2945,Sunitinib Malate,Sunitinib Malate
+2946,Sunlenca*,Lenacapavir Sodium
+2947,Sunosi,Solriamfetol HCl
+2948,Suprep,"Sodium, Potassium,Mag Sulfates"
+2949,Sure Comfort,"Pen Needle, Diabetic"
+2950,Sure Comfort,"Syring-Needl,Disp,Insul,0.3 Ml"
+2951,Sure Comfort,"Syringe And Needle,Insulin,1ml"
+2952,Sure Comfort,"Syringe-Needle,Insulin,0.5 Ml"
+2953,Sure Comfort Alcohol,Alcohol Antiseptic Pads
+2954,Sure Comfort Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+2955,Sure Comfort Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+2956,Sure Comfort Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+2957,Sure Comfort Pen Needle,"Pen Needle, Diabetic"
+2958,Sure Comfort Safety Pen Needle,"Pen Needle, Diabetic, Safety"
+2959,Sure-Fine Pen Needles,"Pen Needle, Diabetic"
+2960,Sure-Ject Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+2961,Sure-Ject Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+2962,Sure-Ject Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+2963,Sure-Prep Alcohol Prep Pads,Alcohol Antiseptic Pads
+2964,Sustol,Granisetron
+2965,Sutab,Sod Sulf/Pot Chloride/Mag Sulf
+2966,Sutent,Sunitinib Malate
+2967,Syeda,Ethinyl Estradiol/Drospirenone
+2968,Syfovre,PEGcetacoplan/PF
+2969,Symbicort,Budesonide/Formoterol Fumarate
+2970,Symbyax,Olanzapine/Fluoxetine HCl
+2971,Symdeko,Tezacaftor/IVacaftor
+2972,Symfi,Efavirenz/Lamivu/Tenofov Disop
+2973,Symfi Lo,Efavirenz/Lamivu/Tenofov Disop
+2974,Symlinpen 120,Pramlintide Acetate
+2975,Symlinpen 60,Pramlintide Acetate
+2976,Sympazan,Clobazam
+2977,Symproic,Naldemedine Tosylate
+2978,Symtuza,Darunavir/Cob/Emtri/Tenof Alaf
+2979,Synarel,Nafarelin Acetate
+2980,Synjardy,Empagliflozin/Metformin HCl
+2981,Synjardy XR,Empagliflozin/Metformin HCl
+2982,Synthroid,Levothyroxine Sodium
+2983,Syprine,Trientine HCl
+2984,Tabloid,Thioguanine
+2985,Tabrecta,Capmatinib Hydrochloride
+2986,Taclonex,Calcipotriene/Betamethasone
+2987,Tacrolimus*,Tacrolimus
+2988,Tadalafil,Tadalafil
+2989,Tadliq,Tadalafil
+2990,Tafinlar,Dabrafenib Mesylate
+2991,Tafluprost,Tafluprost/PF
+2992,Tagrisso,Osimertinib Mesylate
+2993,Takhzyro,Lanadelumab-Flyo
+2994,Talicia,Omeprazole/Amoxicill/Rifabutin
+2995,Taltz Autoinjector,Ixekizumab
+2996,Taltz Autoinjector (2 Pack),Ixekizumab
+2997,Taltz Autoinjector (3 Pack),Ixekizumab
+2998,Taltz Syringe,Ixekizumab
+2999,Talvey,Talquetamab-Tgvs
+3000,Talzenna,Talazoparib Tosylate
+3001,Tamiflu,Oseltamivir Phosphate
+3002,Tamoxifen Citrate,Tamoxifen Citrate
+3003,Tamsulosin HCl,Tamsulosin HCl
+3004,Tanlor,Methocarbamol
+3005,Targadox,Doxycycline Hyclate
+3006,Targretin*,Bexarotene
+3007,Tarina 24 Fe,Norethindrone-E.Estradiol-Iron
+3008,Tarina Fe 1-20 Eq,Norethindrone-E.Estradiol-Iron
+3009,Taron-C DHA,Mvn-Min75/Iron/Iron Ps/Om3/DHA
+3010,Tarpeyo,Budesonide
+3011,Tascenso ODT,Fingolimod Lauryl Sulfate
+3012,Tasigna,Nilotinib HCl
+3013,Tasimelteon,Tasimelteon
+3014,Tasmar,Tolcapone
+3015,Tavaborole,Tavaborole
+3016,Tavalisse,Fostamatinib Disodium
+3017,Tavneos,Avacopan
+3018,Taytulla,Norethindrone-E.Estradiol-Iron
+3019,Tazarotene,Tazarotene
+3020,Tazicef*,Ceftazidime
+3021,Tazorac,Tazarotene
+3022,Taztia Xt,Diltiazem HCl
+3023,Tazverik,Tazemetostat Hydrobromide
+3024,Tdvax,"Tetanus, Diphtheria Tox,Adult"
+3025,Tecentriq,Atezolizumab
+3026,Tecfidera,Dimethyl Fumarate
+3027,Techlite Insulin Syringe,"Syrge-Ndl,Ins 0.3 Ml Half Mark"
+3028,Techlite Insulin Syringe,"Syrge-Ndl,Ins 0.5 Ml Half Mark"
+3029,Techlite Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+3030,Techlite Pen Needle,"Pen Needle, Diabetic"
+3031,Techlite Plus Pen Needle,"Pen Needle, Diabetic"
+3032,Tecvayli,Teclistamab-Cqyv
+3033,Teflaro,Ceftaroline Fosamil Acetate
+3034,Teglutik,Riluzole
+3035,Tegretol,Carbamazepine
+3036,Tegretol XR,Carbamazepine
+3037,Tegsedi,Inotersen Sodium
+3038,Tekturna,Aliskiren Hemifumarate
+3039,Telmisartan,Telmisartan
+3040,Telmisartan-Amlodipine,Telmisartan/Amlodipine
+3041,Telmisartan-Hydrochlorothiazid,Telmisartan/Hydrochlorothiazid
+3042,Temazepam,Temazepam
+3043,Temozolomide,Temozolomide
+3044,Tencon,Butalbital/Acetaminophen
+3045,Tenivac,Tetanus-Diphtheria Toxoids/PF
+3046,Tenofovir Disoproxil Fumarate,Tenofovir Disoproxil Fumarate
+3047,Tenoretic 50,Atenolol/Chlorthalidone
+3048,Tenormin,Atenolol
+3049,Tepezza,Teprotumumab-Trbw
+3050,Tepmetko,Tepotinib HCl
+3051,Terazosin HCl,Terazosin HCl
+3052,Terbinafine HCl,Terbinafine HCl
+3053,Terbutaline Sulfate*,Terbutaline Sulfate
+3054,Terconazole,Terconazole
+3055,Teriflunomide,Teriflunomide
+3056,Teriparatide,Teriparatide
+3057,Terumo Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+3058,Testim,Testosterone
+3059,Testopel,Testosterone
+3060,Testosterone,Testosterone
+3061,Testosterone Cypionate,Testosterone Cypionate
+3062,Testosterone Enanthate,Testosterone Enanthate
+3063,Tetrabenazine,Tetrabenazine
+3064,Tetracaine HCl,Tetracaine HCl
+3065,Tetracaine HCl*,Tetracaine HCl/PF
+3066,Tetracycline HCl,Tetracycline HCl
+3067,Texacort,Hydrocortisone
+3068,Tezspire,Tezepelumab-Ekko
+3069,Thalitone,Chlorthalidone
+3070,Thalomid,Thalidomide
+3071,Theo-24,Theophylline Anhydrous
+3072,Theophylline,Theophylline Anhydrous
+3073,Theophylline ER,Theophylline Anhydrous
+3074,Thiola,Tiopronin
+3075,Thiola EC,Tiopronin
+3076,Thioridazine HCl,Thioridazine HCl
+3077,Thiothixene,Thiothixene
+3078,Thrivite Rx,"Prenatal Vit,Calc76/Iron/Folic"
+3079,Thyquidity,Levothyroxine Sodium
+3080,Thyrogen,Thyrotropin Alfa
+3081,Thyroid,"Thyroid,Pork"
+3082,Tiadylt ER,Diltiazem HCl
+3083,Tiagabine HCl,Tiagabine HCl
+3084,Tiazac,Diltiazem HCl
+3085,Tibsovo,IVosidenib
+3086,Ticovac,Tick-Borne Encephalitis Vaccin
+3087,Tigan*,Trimethobenzamide HCl
+3088,Tigecycline,Tigecycline
+3089,Tikosyn,Dofetilide
+3090,Tilia Fe,Norethindrone-E.Estradiol-Iron
+3091,Timolol Maleate,Timolol Maleate/PF
+3092,Timolol Maleate*,Timolol Maleate
+3093,Timoptic Ocudose,Timolol Maleate/PF
+3094,Tinidazole,Tinidazole
+3095,Tiopronin,Tiopronin
+3096,Tiotropium Bromide,Tiotropium Bromide
+3097,Tirosint,Levothyroxine Sodium
+3098,Tirosint-Sol,Levothyroxine Sodium
+3099,Tivdak,Tisotumab Vedotin-Tftv
+3100,Tivicay,Dolutegravir Sodium
+3101,Tivicay Pd,Dolutegravir Sodium
+3102,Tizanidine HCl,Tizanidine HCl
+3103,Tlando,Testosterone Undecanoate
+3104,Tobi,Tobramycin In 0.225% Sod Chlor
+3105,Tobi Podhaler,Tobramycin
+3106,Tobradex,Tobramycin/Dexamethasone
+3107,Tobradex St,Tobramycin/Dexamethasone
+3108,Tobramycin,Tobramycin In 0.225% Sod Chlor
+3109,Tobramycin Sulfate,Tobramycin Sulfate
+3110,Tobramycin*,Tobramycin
+3111,Tobramycin-Dexamethasone,Tobramycin/Dexamethasone
+3112,Tobrex,Tobramycin
+3113,Tolak,Fluorouracil
+3114,Tolcapone,Tolcapone
+3115,Tolectin 600,Tolmetin Sodium
+3116,Tolmetin Sodium,Tolmetin Sodium
+3117,Tolsura,Itraconazole
+3118,Tolterodine Tartrate,Tolterodine Tartrate
+3119,Tolterodine Tartrate ER,Tolterodine Tartrate
+3120,Tolvaptan,Tolvaptan
+3121,Topamax,Topiramate
+3122,Topcare Clickfine,"Pen Needle, Diabetic"
+3123,Topiramate,Topiramate
+3124,Topiramate ER,Topiramate
+3125,Topotecan HCl,Topotecan HCl
+3126,Toprol XL,Metoprolol Succinate
+3127,Toremifene Citrate,Toremifene Citrate
+3128,Torsemide,Torsemide
+3129,Tosymra,Sumatriptan
+3130,Toujeo Max Solostar,"Insulin Glargine,Hum.Rec.Anlog"
+3131,Toujeo Solostar,"Insulin Glargine,Hum.Rec.Anlog"
+3132,Tovet Emollient,Clobetasol Propionate/Emoll
+3133,Toviaz,Fesoterodine Fumarate
+3134,Tracleer,Bosentan
+3135,Tradjenta,Linagliptin
+3136,Tramadol HCl,Tramadol HCl
+3137,Tramadol HCl ER,Tramadol HCl
+3138,Tramadol HCl-Acetaminophen,Tramadol HCl/Acetaminophen
+3139,Trandolapril,Trandolapril
+3140,Trandolapril-Verapamil ER,Trandolapril/Verapamil HCl
+3141,Tranexamic Acid*,Tranexamic Acid
+3142,Transderm-Scop,Scopolamine
+3143,Tranylcypromine Sulfate,Tranylcypromine Sulfate
+3144,Travasol,Parenteral Amino Acid 10% No.6
+3145,Travatan Z,Travoprost
+3146,Travoprost,Travoprost
+3147,Trazimera,Trastuzumab-Qyyp
+3148,Trazodone HCl,Trazodone HCl
+3149,Treanda,Bendamustine HCl
+3150,Trelegy Ellipta,Fluticasone/Umeclidin/Vilanter
+3151,Trelstar,Triptorelin Pamoate
+3152,Tremfya Pen,Guselkumab
+3153,Tremfya*,Guselkumab
+3154,Treprostinil,Treprostinil Sodium
+3155,Tresiba,Insulin Degludec
+3156,Tresiba Flextouch U-100,Insulin Degludec
+3157,Tresiba Flextouch U-200,Insulin Degludec
+3158,Tretinoin Microsphere,Tretinoin Microspheres
+3159,Tretinoin*,Tretinoin
+3160,Trexall,Methotrexate Sodium
+3161,Treximet,Sumatriptan Succ/Naproxen Sod
+3162,Trezix,Acetaminophen/Caff/Dihydrocod
+3163,Tri-Estarylla,Norgestimate-Ethinyl Estradiol
+3164,Tri-Legest Fe,Norethindrone-E.Estradiol-Iron
+3165,Tri-Linyah,Norgestimate-Ethinyl Estradiol
+3166,Tri-Lo-Estarylla,Norgestimate-Ethinyl Estradiol
+3167,Tri-Lo-Marzia,Norgestimate-Ethinyl Estradiol
+3168,Tri-Lo-Mili,Norgestimate-Ethinyl Estradiol
+3169,Tri-Lo-Sprintec,Norgestimate-Ethinyl Estradiol
+3170,Tri-Mili,Norgestimate-Ethinyl Estradiol
+3171,Tri-Sprintec,Norgestimate-Ethinyl Estradiol
+3172,Tri-Vylibra,Norgestimate-Ethinyl Estradiol
+3173,Tri-Vylibra Lo,Norgestimate-Ethinyl Estradiol
+3174,Triamcinolone Acetonide*,Triamcinolone Acetonide
+3175,Triamterene,Triamterene
+3176,Triamterene-Hydrochlorothiazid,Triamterene/Hydrochlorothiazid
+3177,Triazolam,Triazolam
+3178,Tribenzor,Olmesartan/Amlodipin/HCThiazid
+3179,Tricare,Prenatal Vit103/Iron Fum/Folic
+3180,Tricitrates,Sod/Pot/K Cit/Sod Cit/Cit Acid
+3181,Tricor,Fenofibrate Nanocrystallized
+3182,Tridacaine III,Lidocaine
+3183,Trientine HCl,Trientine HCl
+3184,Trifluoperazine HCl,Trifluoperazine HCl
+3185,Trifluridine,Trifluridine
+3186,Trihexyphenidyl HCl,Trihexyphenidyl HCl
+3187,Trijardy XR,Empaglifloz/Linaglip/Metformin
+3188,Trikafta,Elexacaftor/Tezacaftor/IVacaft
+3189,Trileptal,Oxcarbazepine
+3190,Trilipix,Fenofibric Acid (Choline)
+3191,Trimethobenzamide HCl,Trimethobenzamide HCl
+3192,Trimethoprim,Trimethoprim
+3193,Trimipramine Maleate,Trimipramine Maleate
+3194,Trimo-San,Oxyquinoline/Sod.Lauryl Sulfat
+3195,Trinatal Rx 1,"Prenatal Vit27,Calcium/Iron/FA"
+3196,Trintellix,Vortioxetine Hydrobromide
+3197,Triumeq,Abacavir/Dolutegravir/Lamivudi
+3198,Trivora-28,Levonorgestrel/Ethin.Estradiol
+3199,Trizivir,Abacavir/Lamivudine/Zidovudine
+3200,Trodelvy,Sacituzumab Govitecan-Hziy
+3201,Trogarzo,Ibalizumab-Uiyk
+3202,Trokendi XR,Topiramate
+3203,Tropicamide,Tropicamide
+3204,Trospium Chloride,Trospium Chloride
+3205,Trospium Chloride ER,Trospium Chloride
+3206,Trudhesa,Dihydroergotamine Mesylate
+3207,True Comfort Alcohol Pads,Alcohol Antiseptic Pads
+3208,True Comfort Pro Alcohol Pads,Alcohol Antiseptic Pads
+3209,True Comfort Pro Ins Syringe,"Syringe And Needle,Insulin,1ml"
+3210,True Comfort Pro Ins Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+3211,True Comfort Pro Pen Needle,"Pen Needle, Diabetic"
+3212,True Comfort Safe Insulin Syrg,"Syringe,Needle,Insuln,Safe,1ml"
+3213,True Comfort Safe Insulin Syrg,"Syringe,Needle,Insuln,Sf 0.5ml"
+3214,True Comfort Safety Pen Needle,"Pen Needle, Diabetic, Safety"
+3215,Trueplus Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+3216,Trueplus Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+3217,Trueplus Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+3218,Trueplus Pen Needle,"Pen Needle, Diabetic"
+3219,Trulance,Plecanatide
+3220,Trulicity,Dulaglutide
+3221,Trumenba,"N.Meningitidis B,Lipid Fhbp Rc"
+3222,Truqap,Capivasertib
+3223,Truvada,Emtricitabine/Tenofovir (Tdf)
+3224,Truxima,Rituximab-Abbs
+3225,Tudorza Pressair,Aclidinium Bromide
+3226,Tukysa,Tucatinib
+3227,Turalio,Pexidartinib Hydrochloride
+3228,Turqoz,Norgestrel-Ethinyl Estradiol
+3229,Twinrix,Hepatitis A And B Vaccine/PF
+3230,Twyneo,Tretinoin/Benzoyl Peroxide
+3231,Tyblume,Levonorgestrel/Ethin.Estradiol
+3232,Tybost,Cobicistat
+3233,Tyenne Autoinjector,Tocilizumab-Aazg
+3234,Tyenne*,Tocilizumab-Aazg
+3235,Tygacil,Tigecycline
+3236,Tykerb,Lapatinib Ditosylate
+3237,Tymlos,Abaloparatide
+3238,Typhim Vi,Typhoid Vi Polysacch Vaccine
+3239,Tyrvaya,Varenicline Tartrate
+3240,Tysabri,Natalizumab
+3241,Tyvaso Dpi,Treprostinil
+3242,Tyvaso Refill Kit,Treprostinil/Neb Accessories
+3243,Tyvaso Starter Kit,Treprostinil/Nebulizer/Accesor
+3244,Ubrelvy,Ubrogepant
+3245,Uceris*,Budesonide
+3246,Udenyca,PEGfilgrastim-Cbqv
+3247,Udenyca Autoinjector,PEGfilgrastim-Cbqv
+3248,Udenyca Onbody,PEGfilgrastim-Cbqv
+3249,Uloric,Febuxostat
+3250,Ulticare,"Syring-Needl,Disp,Insul,0.3 Ml"
+3251,Ulticare,"Syringe And Needle,Insulin,1ml"
+3252,Ulticare,"Syringe-Needle,Insulin,0.5 Ml"
+3253,Ulticare Insulin Syringe,"Syrge-Ndl,Ins 0.3 Ml Half Mark"
+3254,Ulticare Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+3255,Ulticare Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+3256,Ulticare Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+3257,Ulticare Pen Needle,"Pen Needle, Diabetic"
+3258,Ulticare Safety Pen Needle,"Pen Needle, Diabetic, Safety"
+3259,Ultiguard Safepack-Insulin Syr,"Syr,Ndl,Insulin,1ml-Sharps Bin"
+3260,Ultiguard Safepack-Insulin Syr,"Syr-Nd,Ins,0.5/Container,Empty"
+3261,Ultiguard Safepack-Pen Needle,"Pen Needle, Diabetic,Disp Unit"
+3262,Ultomiris,Ravulizumab-Cwvz
+3263,Ultra Comfort,"Syrge-Ndl,Ins 0.3 Ml Half Mark"
+3264,Ultra Comfort,"Syring-Needl,Disp,Insul,0.3 Ml"
+3265,Ultra Comfort,"Syringe And Needle,Insulin,1ml"
+3266,Ultra Comfort,"Syringe-Needle,Insulin,0.5 Ml"
+3267,Ultra Flo Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+3268,Ultra Flo Pen Needle,"Pen Needle, Diabetic"
+3269,Ultra Thin,"Pen Needle, Diabetic"
+3270,Ultra-Fine Micro Pen Needle,"Pen Needle, Diabetic"
+3271,Ultra-Fine Mini Pen Needle,"Pen Needle, Diabetic"
+3272,Ultra-Fine Nano Pen Needle,"Pen Needle, Diabetic"
+3273,Ultra-Fine Original Pen Needle,"Pen Needle, Diabetic"
+3274,Ultra-Fine Short Pen Needle,"Pen Needle, Diabetic"
+3275,Ultra-Thin II,"Pen Needle, Diabetic"
+3276,Ultra-Thin II,"Syring-Needl,Disp,Insul,0.3 Ml"
+3277,Ultra-Thin II,"Syringe And Needle,Insulin,1ml"
+3278,Ultra-Thin II,"Syringe-Needle,Insulin,0.5 Ml"
+3279,Ultracare Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+3280,Ultracare Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+3281,Ultracare Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+3282,Ultracare Pen Needle,"Pen Needle, Diabetic"
+3283,Unasyn,Ampicillin Sod/Sulbactam Sod
+3284,Unifine Pentips,"Pen Needle, Diabetic"
+3285,Unifine Pentips Maxflow,"Pen Needle, Diabetic"
+3286,Unifine Pentips Plus,"Pen Needle, Diabetic"
+3287,Unifine Pentips Plus Maxflow,"Pen Needle, Diabetic"
+3288,Unifine Safecontrol Pen Needle,"Pen Needle, Diabetic"
+3289,Unifine Safecontrol Pen Needle,"Pen Needle,Dual Safety,Diabetc"
+3290,Unifine Ultra Pen Needle,"Pen Needle, Diabetic"
+3291,Unithroid,Levothyroxine Sodium
+3292,Uplizna,Inebilizumab-Cdon
+3293,Uptravi*,Selexipag
+3294,Urea,Urea
+3295,Uro-Mp,Meth/Meblue/Sod Phos/Psal/Hyos
+3296,Urocit-K,Potassium Citrate
+3297,Urogesic-Blue,Methenam/Sod Phos/Mblue/Hyoscy
+3298,Uroxatral,Alfuzosin HCl
+3299,Urso,Ursodiol
+3300,Urso Forte,Ursodiol
+3301,Ursodiol,Ursodiol
+3302,Uzedy,Risperidone
+3303,V-Go 20,"Sub-Q Insulin Device, 20 Unit"
+3304,V-Go 30,"Sub-Q Insulin Device, 30 Unit"
+3305,V-Go 40,"Sub-Q Insulin Device, 40 Unit"
+3306,Vabomere,Meropenem/Vaborbactam
+3307,Vabysmo,Faricimab-Svoa
+3308,Vagifem,Estradiol
+3309,Valacyclovir,Valacyclovir HCl
+3310,Valchlor,Mechlorethamine HCl
+3311,Valcyte,Valganciclovir HCl
+3312,Valganciclovir HCl,Valganciclovir HCl
+3313,Valium,Diazepam
+3314,Valproate Sodium,Valproic Acid (As Sodium Salt)
+3315,Valproic Acid,Valproic Acid
+3316,Valproic Acid,Valproic Acid (As Sodium Salt)
+3317,Valsartan,Valsartan
+3318,Valsartan-Hydrochlorothiazide,Valsartan/Hydrochlorothiazide
+3319,Valtoco,Diazepam
+3320,Valtrex,Valacyclovir HCl
+3321,Vancocin HCl,Vancomycin HCl
+3322,Vancomycin,Vancomycin HCl In 5 % Dextrose
+3323,Vancomycin HCl,Vancomycin HCl In 5 % Dextrose
+3324,Vancomycin HCl,Vancomycin/Water For Inj (PEG)
+3325,Vancomycin HCl*,Vancomycin HCl
+3326,Vancomycin HCl-0.9% NaCl,Vancomycin/0.9 % Sod Chloride
+3327,Vancomycin HCl-D5W,Vancomycin HCl In 5 % Dextrose
+3328,Vandazole,Metronidazole
+3329,Vanflyta,Quizartinib Dihydrochloride
+3330,Vanishpoint,"Syringe And Needle,Insulin,1ml"
+3331,Vanishpoint,"Syringe-Needle,Insulin,0.5 Ml"
+3332,Vanos,Fluocinonide
+3333,Vaqta,Hepatitis A Virus Vaccine/PF
+3334,Vardenafil HCl,Vardenafil HCl
+3335,Varenicline Tartrate,Varenicline Tartrate
+3336,Varivax Vaccine,Varicella Vaccine Live/PF
+3337,Varubi,Rolapitant HCl
+3338,Vascepa,Icosapent Ethyl
+3339,Vaseretic,Enalapril/Hydrochlorothiazide
+3340,Vasotec,Enalapril Maleate
+3341,Vaxchora Vaccine,"Cholera Vaccine, Live"
+3342,Vectibix,Panitumumab
+3343,Vectical,Calcitriol
+3344,Vegzelma,Bevacizumab-Adcd
+3345,Veklury,Remdesivir
+3346,Velcade,Bortezomib
+3347,Veletri,Epoprostenol Sodium
+3348,Velivet,Desogestrel-Ethinyl Estradiol
+3349,Velphoro,Sucroferric Oxyhydroxide
+3350,Velsipity,Etrasimod Arginine
+3351,Veltassa,Patiromer Calcium Sorbitex
+3352,Vemlidy,Tenofovir Alafenamide
+3353,Venclexta,Venetoclax
+3354,Venclexta Starting Pack,Venetoclax
+3355,Venlafaxine Besylate ER,Venlafaxine Besylate
+3356,Venlafaxine HCl,Venlafaxine HCl
+3357,Venlafaxine HCl ER,Venlafaxine HCl
+3358,Venofer,Iron Sucrose Complex
+3359,Ventolin HFA,Albuterol Sulfate
+3360,Veo Insulin Syringe,"Syrge-Ndl,Ins 0.3 Ml Half Mark"
+3361,Veo Insulin Syringe,"Syring-Needl,Disp,Insul,0.3 Ml"
+3362,Veo Insulin Syringe,"Syringe And Needle,Insulin,1ml"
+3363,Veo Insulin Syringe,"Syringe-Needle,Insulin,0.5 Ml"
+3364,Veozah,Fezolinetant
+3365,Verapamil ER,Verapamil HCl
+3366,Verapamil ER PM,Verapamil HCl
+3367,Verapamil HCl*,Verapamil HCl
+3368,Verapamil SR,Verapamil HCl
+3369,Veregen,Sinecatechins
+3370,Verelan PM,Verapamil HCl
+3371,Verifine Pen Needle,"Pen Needle, Diabetic"
+3372,Verifine Plus Pen Needle,"Pen Needle, Diabetic"
+3373,Verkazia,Cyclosporine
+3374,Verquvo,Vericiguat
+3375,Versacloz,Clozapine
+3376,Verzenio,Abemaciclib
+3377,Vesicare,Solifenacin Succinate
+3378,Vesicare Ls,Solifenacin Succinate
+3379,Vestura,Ethinyl Estradiol/Drospirenone
+3380,Vevye,Cyclosporine
+3381,Vfend,Voriconazole
+3382,Vfend IV,Voriconazole
+3383,Viagra,Sildenafil Citrate
+3384,Vibativ,Telavancin HCl
+3385,Viberzi,Eluxadoline
+3386,Vibramycin,Doxycycline Hyclate
+3387,Victoza 2-Pak,Liraglutide
+3388,Victoza 3-Pak,Liraglutide
+3389,Vienva,Levonorgestrel/Ethin.Estradiol
+3390,Vigabatrin,Vigabatrin
+3391,Vigadrone,Vigabatrin
+3392,Vigamox,Moxifloxacin HCl
+3393,Viibryd,Vilazodone HCl
+3394,Vijoice,Alpelisib
+3395,Vilazodone HCl,Vilazodone HCl
+3396,Viltepso,Viltolarsen
+3397,Vimizim,Elosulfase Alfa
+3398,Vimovo,Naproxen/Esomeprazole Mag
+3399,Vimpat*,Lacosamide
+3400,Vinblastine Sulfate,Vinblastine Sulfate
+3401,Vincristine Sulfate,Vincristine Sulfate
+3402,Vinorelbine Tartrate,Vinorelbine Tartrate
+3403,Viokace,Lipase/Protease/Amylase
+3404,Viorele,Desog-E.Estradiol/E.Estradiol
+3405,Viracept,Nelfinavir Mesylate
+3406,Viread,Tenofovir Disoproxil Fumarate
+3407,Virt-C DHA,Mvn-Min75/Iron/Iron Ps/Om3/DHA
+3408,Virt-Caps,B Complex W-C No.20/Folic Acid
+3409,Vistaril,Hydroxyzine Pamoate
+3410,Vitafol Fe Plus,PNV 102/Iron/Folate/DHA
+3411,Vitafol Gummies,PNV 112/Iron/Folic/Om3/DHA/EPA
+3412,Vitafol Ultra,PNV 67/Iron Ps/Folate No.1/DHA
+3413,Vitafol-Ob,Prenatal Vit 10/Iron Fum/Folic
+3414,Vitafol-Ob+DHA,Prenatal Vit 10/Iron/Folic/DHA
+3415,Vitafol-One,Prenatal 26/Iron Ps/Folic/DHA
+3416,Vitamin B-1,Thiamine HCl
+3417,Vitamin D2,Ergocalciferol (Vitamin D2)
+3418,Vitrakvi,Larotrectinib Sulfate
+3419,Vivelle-Dot,Estradiol
+3420,Vivitrol,Naltrexone Microspheres
+3421,Vivjoa,Oteseconazole
+3422,Vizimpro,Dacomitinib
+3423,Volnea,Desog-E.Estradiol/E.Estradiol
+3424,Vonjo,Pacritinib Citrate
+3425,Voquezna,Vonoprazan Fumarate
+3426,Voquezna Dual Pak,Vonoprazan/Amoxicillin
+3427,Voquezna Triple Pak,Vonoprazan/Amoxicillin/Clarith
+3428,Voranigo,Vorasidenib Citrate
+3429,Voriconazole*,Voriconazole
+3430,Vosevi,Sofosbuvir/Velpatas/Voxilaprev
+3431,Votrient,Pazopanib HCl
+3432,Vowst,"Fecal Microbio Spore,Live-Brpk"
+3433,Voydeya,Danicopan
+3434,Vpriv,Velaglucerase Alfa
+3435,Vraylar,Cariprazine HCl
+3436,Vtama,Tapinarof
+3437,Vuity,Pilocarpine HCl
+3438,Vumerity,Diroximel Fumarate
+3439,Vusion,Miconazole Nitrate/Zinc Ox/Pet
+3440,Vyepti,Eptinezumab-Jjmr
+3441,Vyfemla,Norethindrone-Ethin. Estradiol
+3442,Vyjuvek,Beremagene Geperpavec-Svdt
+3443,Vylibra,Norgestimate-Ethinyl Estradiol
+3444,Vyndamax,Tafamidis
+3445,Vyndaqel,Tafamidis Meglumine
+3446,Vyondys-53,Golodirsen
+3447,Vytorin,Ezetimibe/Simvastatin
+3448,Vyvanse,Lisdexamfetamine Dimesylate
+3449,Vyvgart,Efgartigimod Alfa-Fcab
+3450,Vyvgart Hytrulo,Efgartigimod-Hyaluronidas-Qvfc
+3451,Vyzulta,Latanoprostene Bunod
+3452,Wainua,Eplontersen Sodium
+3453,Wakix,Pitolisant HCl
+3454,Warfarin Sodium,Warfarin Sodium
+3455,Water,"Water For Irrigation,Sterile"
+3456,Webcol,Alcohol Antiseptic Pads
+3457,Wegovy,Semaglutide
+3458,Welchol,Colesevelam HCl
+3459,Welireg,Belzutifan
+3460,Wellbutrin SR,Bupropion HCl
+3461,Wellbutrin XL,Bupropion HCl
+3462,Wera,Norethindrone-Ethin. Estradiol
+3463,Wescap-Pn DHA,Multivit 47/Iron/Folate 1/DHA
+3464,Wescaps,B Complex W-C No.20/Folic Acid
+3465,Wesnate DHA,PNV 11/Iron Fum/Folic Acid/Om3
+3466,Westab Plus,"PNV,Calcium 72/Iron/Folic Acid"
+3467,Westgel DHA,Prenatal 93/Iron/Folate 9/DHA
+3468,Winlevi,Clascoterone
+3469,Winrevair,Sotatercept-Csrk
+3470,Winrevair (2 Pack),Sotatercept-Csrk
+3471,Wixela Inhub,Fluticasone Propion/Salmeterol
+3472,Wymzya Fe,Noreth-Ethinyl Estradiol/Iron
+3473,Xaciato,Clindamycin Phosphate
+3474,Xadago,Safinamide Mesylate
+3475,Xalatan,Latanoprost
+3476,Xalkori,Crizotinib
+3477,Xanax,Alprazolam
+3478,Xanax XR,Alprazolam
+3479,Xarelto,Rivaroxaban
+3480,Xatmep,Methotrexate
+3481,Xcopri,Cenobamate
+3482,Xdemvy,Lotilaner
+3483,Xeljanz,Tofacitinib Citrate
+3484,Xeljanz XR,Tofacitinib Citrate
+3485,Xelstrym,Dextroamphetamine
+3486,Xembify,"Immune Globulin,Gamma(IgG)klhw"
+3487,Xenazine,Tetrabenazine
+3488,Xenical,Orlistat
+3489,Xenpozyme,Olipudase Alfa-Rpcp
+3490,Xeomin,Incobotulinumtoxina
+3491,Xerava,Eravacycline Di-Hydrochloride
+3492,Xerese,Acyclovir/Hydrocortisone
+3493,Xermelo,Telotristat Etiprate
+3494,Xgeva,Denosumab
+3495,Xhance,Fluticasone Propionate
+3496,Xiaflex,Collagenase Clostridium Hist.
+3497,Xifaxan,Rifaximin
+3498,Xigduo XR,Dapaglifloz Propaned/Metformin
+3499,Xiidra,Lifitegrast
+3500,Xipere,Triamcinolone Acetonide/PF
+3501,Xofluza,Baloxavir Marboxil
+3502,Xolair,Omalizumab
+3503,Xopenex HFA,Levalbuterol Tartrate
+3504,Xospata,Gilteritinib Fumarate
+3505,Xphozah,Tenapanor HCl
+3506,Xpovio,Selinexor
+3507,Xtampza ER,Oxycodone Myristate
+3508,Xtandi,Enzalutamide
+3509,Xulane,Norelgestromin/Ethin.Estradiol
+3510,Xultophy 100-3.6,Insulin Degludec/Liraglutide
+3511,Xylocaine,Lidocaine HCl
+3512,Xylocaine With Epinephrine,Lidocaine HCl/Epinephrine
+3513,Xylocaine-MPF,Lidocaine HCl/PF
+3514,Xylocaine-MPF With Epinephrine,Lidocaine HCl/Epinephrine/PF
+3515,Xyosted,Testosterone Enanthate
+3516,Xyrem,Sodium Oxybate
+3517,Xywav,"Sodium,Calcium,Mag,Pot Oxybate"
+3518,Yasmin 28,Ethinyl Estradiol/Drospirenone
+3519,Yaz,Ethinyl Estradiol/Drospirenone
+3520,Ycanth,Cantharidin
+3521,Yervoy,Ipilimumab
+3522,Yf-Vax,Yellow Fever Vaccine Live/PF
+3523,Yondelis,Trabectedin
+3524,Yonsa,"Abiraterone Acet,Submicronized"
+3525,Yuflyma(Cf) (2 Pack),Adalimumab-Aaty
+3526,Yuflyma(Cf) Ai Crohn'S-Uc-Hs,Adalimumab-Aaty
+3527,Yuflyma(Cf) Autoinject (2 Pck),Adalimumab-Aaty
+3528,Yuflyma(Cf) Autoinjector,Adalimumab-Aaty
+3529,Yupelri,Revefenacin
+3530,Yusimry(Cf) Pen,Adalimumab-Aqvh
+3531,Yuvafem,Estradiol
+3532,Zafemy,Norelgestromin/Ethin.Estradiol
+3533,Zafirlukast,Zafirlukast
+3534,Zaleplon,Zaleplon
+3535,Zaltrap,Ziv-Aflibercept
+3536,Zanaflex,Tizanidine HCl
+3537,Zarontin,Ethosuximide
+3538,Zarxio,Filgrastim-Sndz
+3539,Zavesca,Miglustat
+3540,Zavzpret,Zavegepant HCl
+3541,Zegalogue Autoinjector,Dasiglucagon HCl
+3542,Zegalogue Syringe,Dasiglucagon HCl
+3543,Zegerid,Omeprazole/Sodium Bicarbonate
+3544,Zejula,Niraparib Tosylate
+3545,Zelapar,Selegiline HCl
+3546,Zelboraf,Vemurafenib
+3547,Zemaira,Alpha-1-Proteinase Inhibitor
+3548,Zembrace Symtouch,Sumatriptan Succinate
+3549,Zemplar*,Paricalcitol
+3550,Zenatane,Isotretinoin
+3551,Zenpep,Lipase/Protease/Amylase
+3552,Zenzedi,Dextroamphetamine Sulfate
+3553,Zepatier,Elbasvir/Grazoprevir
+3554,Zepbound,Tirzepatide
+3555,Zeposia,Ozanimod Hydrochloride
+3556,Zepzelca,Lurbinectedin
+3557,Zerbaxa,Ceftolozane/Tazobactam
+3558,Zerviate,Cetirizine HCl
+3559,Zestoretic,Lisinopril/Hydrochlorothiazide
+3560,Zestril,Lisinopril
+3561,Zetia,Ezetimibe
+3562,Zetonna,Ciclesonide
+3563,Ziac,Bisoprolol/Hydrochlorothiazide
+3564,Ziagen,Abacavir Sulfate
+3565,Ziana,Clindamycin/Tretinoin
+3566,Zidovudine,Zidovudine
+3567,Ziextenzo,PEGfilgrastim-Bmez
+3568,Zilbrysq,Zilucoplan Sodium
+3569,Zileuton ER,Zileuton
+3570,Zilretta,Triamcinolone Acetonide
+3571,Zilxi,Minocycline HCl
+3572,Zimhi,Naloxone HCl
+3573,Zinplava,Bezlotoxumab
+3574,Zioptan,Tafluprost/PF
+3575,Ziphex,Prenatal 147/Iron/Folic Acid
+3576,Ziprasidone HCl,Ziprasidone HCl
+3577,Ziprasidone Mesylate,Ziprasidone Mesylate
+3578,Zipsor,Diclofenac Potassium
+3579,Zirabev,Bevacizumab-Bvzr
+3580,Zirgan,Ganciclovir
+3581,Zithromax*,Azithromycin
+3582,Zocor,Simvastatin
+3583,Zoladex,Goserelin Acetate
+3584,Zoledronic Acid,Zoledronic Ac/Mannitol/0.9nacl
+3585,Zoledronic Acid,Zoledronic Acid
+3586,Zoledronic Acid,Zoledronic Acid/Mannitol-Water
+3587,Zolinza,Vorinostat
+3588,Zolmitriptan ODT,Zolmitriptan
+3589,Zolmitriptan*,Zolmitriptan
+3590,Zoloft,Sertraline HCl
+3591,Zolpidem Tartrate ER,Zolpidem Tartrate
+3592,Zolpidem Tartrate*,Zolpidem Tartrate
+3593,Zomacton,Somatropin
+3594,Zomig*,Zolmitriptan
+3595,Zonalon,Doxepin HCl
+3596,Zonegran,Zonisamide
+3597,Zonisade,Zonisamide
+3598,Zonisamide,Zonisamide
+3599,Zontivity,Vorapaxar Sulfate
+3600,Zortress,Everolimus
+3601,Zoryve,Roflumilast
+3602,Zosyn,"Piperacillin-Tazo-Dextrose,Iso"
+3603,Zovia 1-35,Ethynodiol D-Ethinyl Estradiol
+3604,Zovirax*,Acyclovir
+3605,Ztalmy,Ganaxolone
+3606,Ztlido,Lidocaine
+3607,Zubsolv,Buprenorphine HCl/Naloxone HCl
+3608,Zumandimine,Ethinyl Estradiol/Drospirenone
+3609,Zurzuvae,Zuranolone
+3610,Zyclara,Imiquimod
+3611,Zydelig,Idelalisib
+3612,Zyflo,Zileuton
+3613,Zykadia,Ceritinib
+3614,Zylet,Tobramycin/Lotepred Etab
+3615,Zymfentra,Infliximab-Dyyb
+3616,Zymfentra (2 Pack),Infliximab-Dyyb
+3617,Zymfentra Pen (2 Pack),Infliximab-Dyyb
+3618,Zynlonta,Loncastuximab Tesirine-Lpyl
+3619,Zypitamag,Pitavastatin Magnesium
+3620,Zyprexa Relprevv,Olanzapine Pamoate
+3621,Zyprexa Zydis,Olanzapine
+3622,Zyprexa*,Olanzapine
+3623,Zytiga,Abiraterone Acetate
+3624,Zyvox,Linezolid
+3625,Zyvox,Linezolid In Dextrose 5%

@@ -1,4 +1,5 @@
-# Medicare-Part-D-Drug-Performance-Analytics
+# Medicare Part D Drug Performance Analytics
+
 **SQL · SQLite · Python · pandas · NumPy · Power BI · Power Query · DAX**
 
 A portfolio case study of reported US Medicare Part D drug spending and prescription activity, 2020–2024.
@@ -24,8 +25,14 @@ These results were checked in the executed notebook and dashboard during project
 A practical next investigation would compare the largest spenders' claims trends and coverage changes, then obtain appropriate rebate, formulary, treatment and competitive information before recommending a commercial action.
 
 ## Dashboard
+Upload the overview and trend screenshots to `dashboard/` with the filenames below. Once uploaded, these links show the report without requiring Power BI Desktop.
 
 [2024 overview](dashboard/overview.png) · [2020–2024 trends](dashboard/trends.png)
+
+<!-- After both screenshots exist, replace the links above with:
+![2024 overview](dashboard/overview.png)
+![2020–2024 trends](dashboard/trends.png)
+-->
 
 ## Skills and evidence
 | Skill | Evidence |
@@ -76,3 +83,8 @@ The exact package versions used by the script are written to `outputs/run_enviro
 - Gross spending is before undisclosed rebates and is not net manufacturer revenue or the entire pharmaceutical market.
 - The reported brand-name field is not a validated brand/generic classification. There is no patient, state, provider or promotional-campaign dataset in this analysis.
 - Five annual observations per continuously reported drug do not support strong forecasting claims. No campaign ROI, causal effects or production forecasts were established.
+
+## Project status and learning context
+The analytics notebook and dashboard were built through guided, AI-assisted development and checked against displayed outputs. This repository documents the work and its assumptions. Course completion and independent proficiency should be demonstrated separately through exercises, explanations and reproducible changes.
+
+Logistic regression and random forest belong to the separate predictive-maintenance project; they were not used to create these drug segments.
